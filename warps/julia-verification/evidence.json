@@ -5,7 +5,7 @@
   "project": "graph2",
   "configuration": "Julia 1.12.0 stdlib only; exact Rational{BigInt}; --failure-demo observed exit 1",
   "platform": "Windows x64",
-  "executed_at_unix": 1795363562,
+  "executed_at_unix": 1795364986,
   "result_artifact": "warps/julia-verification/result.json",
   "result_fingerprint": "fnv1a64:97108573b5e010f0",
   "source": {
