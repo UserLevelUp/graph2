@@ -149,7 +149,7 @@ namespace Graphics
             runIt = true;
         }
 
-        private void performFormula(double zoom)
+        private void performFormula(double zoom, Point origin)
         {
             Point? previousPoint = null;
             Color previousColor = Color.Empty;
@@ -166,16 +166,12 @@ namespace Graphics
                     System.Threading.Thread.Sleep(100);
                 if (this.breakOut) break;
 
-                // the current offset uses the center of screen plus some number
-                var ox = this.panel4.Width / 2;
-                var oy = this.panel4.Height /2;
-
                 var sample = DemoGraph.Sample(x, zoom);
-                if (sample.X < int.MinValue || sample.X > int.MaxValue - (double)ox ||
-                    sample.Y < int.MinValue || sample.Y > int.MaxValue - (double)oy)
+                if (sample.X < int.MinValue || sample.X > int.MaxValue - (double)origin.X ||
+                    sample.Y < int.MinValue || sample.Y > int.MaxValue - (double)origin.Y)
                     throw new ArithmeticException("The graph exceeds the supported pixel coordinates. Reduce the zoom.");
 
-                var pt = new Point((int)sample.X + ox, (int)sample.Y + oy);
+                var pt = new Point((int)sample.X + origin.X, (int)sample.Y + origin.Y);
                 var color = SlopeColor.FromScreenTangent(sample.TangentX, sample.TangentY) ?? Color.Gray;
                 if (previousPoint == pt && previousColor.ToArgb() == color.ToArgb() &&
                     previousVersion == Volatile.Read(ref surfaceVersion)) continue;
@@ -238,10 +234,11 @@ namespace Graphics
             this.currentGraphingState = GraphingState.graphing;
             this.toolStripStatusLabel1.Text = "Graphing";
             btnGraph.Text = "Stop Graphing";
+            var origin = new Point(panel4.Width / 2, panel4.Height / 2);
 
             try
             {
-                await Task.Run(() => performFormula(zoom));
+                await Task.Run(() => performFormula(zoom, origin));
             }
             catch (ArithmeticException error)
             {

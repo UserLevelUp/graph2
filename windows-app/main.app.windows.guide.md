@@ -38,8 +38,9 @@ tangent is used; at the demo's origin that tangent is horizontal.
 Opposite directions have the same color, so this palette does not encode
 orientation or winding. The palette has at most 1,530 distinct 8-bit RGB
 colors, and points can overwrite one another; the picture is not an exact
-numerical record. Points are retained when the graph window repaints or
-resizes. The calculations use floating-point arithmetic, not certified error
+numerical record. Visible points are retained when the graph window repaints or
+resizes; each graph run keeps its original pixel origin rather than recentering
+on resize. The calculations use floating-point arithmetic, not certified error
 bounds. The separate zeta labs retain their existing phase/quadrant colors.
 Neither display establishes a zero or proves the Riemann hypothesis.
 
