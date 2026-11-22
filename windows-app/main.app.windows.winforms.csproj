@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <NoWin32Manifest>true</NoWin32Manifest>
+    <AssemblyName>Graph2</AssemblyName>
+    <RootNamespace>Graphics</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Update="main.app.windows.graph.form.designer.cs">
+      <DependentUpon>main.app.windows.graph.form.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="main.app.windows.graph.form.resources.resx">
+      <DependentUpon>main.app.windows.graph.form.cs</DependentUpon>
+      <LogicalName>Graphics.GraphForm.resources</LogicalName>
+    </EmbeddedResource>
+    <Compile Update="main.app.windows.settings.designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>main.app.windows.settings.settings</DependentUpon>
+    </Compile>
+    <None Update="main.app.windows.settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>main.app.windows.settings.designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+
+</Project>

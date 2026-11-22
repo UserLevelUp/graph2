@@ -6,7 +6,7 @@ sep = "."
 
 [recur-trace-id]
 scope = "**"
-extensions = ".md,.recur,.jl,.rs"
+extensions = ".md,.recur,.jl,.rs,.cs"
 
 [warps]
 dir = "warps/"
