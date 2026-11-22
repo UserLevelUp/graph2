@@ -41,8 +41,7 @@ passed = failed = errored = broken = 0
 outcome_ok = true
 try
     ts = @testset "main.maths.riemann" begin
-        include("main.maths.riemann.quartic.test.jl")
-        include("main.maths.riemann.certificate.test.jl")
+        include("main.maths.riemann.exact.test.jl")
         if failure_demo
             @testset "failure-demo" begin
                 # False on purpose: a lower guarantee must not reach the exact collision.
