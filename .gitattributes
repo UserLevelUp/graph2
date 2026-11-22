@@ -1,0 +1,3 @@
+# Preserve the bytes used by Recur's evidence fingerprints.
+julia-tests/*.jl -text
+warps/julia-verification/result.json -text

@@ -1,0 +1,15 @@
+{
+  "schema": "warp-slice-layer-v1",
+  "warp_id": "main.maths.riemann",
+  "slice_id": "julia-verification",
+  "contract_hash": "contract:main.maths.riemann.julia-verification:v1",
+  "attempt_id": "julia-checks-20261122",
+  "result_state": "accepted",
+  "result_hash": "fnv1a64:97108573b5e010f0",
+  "evidence": {
+    "julia-checks": [
+      "evidence:warps/julia-verification/evidence.json"
+    ]
+  },
+  "reason": null
+}

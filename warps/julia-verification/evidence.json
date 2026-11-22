@@ -1,0 +1,21 @@
+{
+  "schema": "warp-external-evidence-v1",
+  "kind": "test",
+  "producer": "julia julia-tests/runtests.jl --result warps/julia-verification/result.json",
+  "project": "graph2",
+  "configuration": "Julia 1.12.0 stdlib only; exact Rational{BigInt}; --failure-demo observed exit 1",
+  "platform": "Windows x64",
+  "executed_at_unix": 1795363562,
+  "result_artifact": "warps/julia-verification/result.json",
+  "result_fingerprint": "fnv1a64:97108573b5e010f0",
+  "source": {
+    "revision": null,
+    "dirty": true,
+    "files": {
+      "julia-tests/runtests.jl": "fnv1a64:36f39bae0a1b8a63",
+      "julia-tests/main.maths.riemann.exact.jl": "fnv1a64:d515903a2099d779",
+      "julia-tests/main.maths.riemann.quartic.test.jl": "fnv1a64:a4ed37272c376c81",
+      "julia-tests/main.maths.riemann.certificate.test.jl": "fnv1a64:40bf3ac8815f1b41"
+    }
+  }
+}

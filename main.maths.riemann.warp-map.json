@@ -1,0 +1,66 @@
+{
+  "schema": "warp-bubble-map-v1",
+  "warp_id": "main.maths.riemann",
+  "bubble_uuid": "01a203fb-75bf-73b5-aa25-df4fca14ebdf",
+  "current_slice": "priority",
+  "goal": "Turn the existing Riemann research into a discoverable, independently verifiable finite-polynomial research handoff.",
+  "intelligence_baseline": "host-current",
+  "invariants": [
+    "Use main.maths.riemann for new Eventness filenames; keep topic trace IDs independent of filename prefixes.",
+    "Preserve historical graph.* names, accepted layers, UUIDs, and evidence paths.",
+    "Do not treat a filename, finite test, or unverified external report as a proof or as accepted evidence.",
+    "This bubble does not prove RH, authorize submission, or replace the historical proof and submission gates."
+  ],
+  "origin": {
+    "project": "C:\\src\\graph",
+    "description": "The graph.riemann baseline is accepted under its own contract; its global proof slice is pending. The working paper separates finite results C2-C8 from RH transfer and publication claims C9-C10."
+  },
+  "final_state": {
+    "description": "A reader entering through the main Eventness lane can recover the research baseline, find evidence by topic, run the focused Julia checks, and see what is established, conditional, or deferred.",
+    "required_observations": [
+      "Eventness discovery finds the handoff, and topic traces link to the original evidence without renaming it.",
+      "The Julia entry point runs the selected finite-maths verification and propagates failures.",
+      "The publication decision records priority and scope; the historical RH and submission gates are not silently closed."
+    ]
+  },
+  "required_slices": [
+    {
+      "slice_id": "slice-0",
+      "slice_uuid": "01a203fb-75bf-766a-afad-accc5f993d58",
+      "contract_hash": "contract:main.maths.riemann.slice-0:v1",
+      "depends_on": [],
+      "evidence_mode": "declared",
+      "evidence_gates": ["baseline-review"]
+    },
+    {
+      "slice_id": "julia-verification",
+      "contract_hash": "contract:main.maths.riemann.julia-verification:v1",
+      "depends_on": ["slice-0"],
+      "evidence_mode": "checked",
+      "evidence_gates": ["julia-checks"],
+      "gate_rules": {"julia-checks": {"kind": "test", "allow_skipped": false}}
+    },
+    {
+      "slice_id": "priority",
+      "contract_hash": "contract:main.maths.riemann.priority:v1",
+      "depends_on": ["slice-0"],
+      "evidence_mode": "declared",
+      "evidence_gates": ["prior-art-comparison"]
+    },
+    {
+      "slice_id": "paper-scope",
+      "contract_hash": "contract:main.maths.riemann.paper-scope:v1",
+      "depends_on": ["priority", "julia-verification"],
+      "evidence_mode": "declared",
+      "evidence_gates": ["publication-decision"]
+    },
+    {
+      "slice_id": "slice-final",
+      "slice_uuid": "01a203fb-75bf-7cf0-a58d-2b84c39f92db",
+      "contract_hash": "contract:main.maths.riemann.slice-final:v1",
+      "depends_on": ["paper-scope"],
+      "evidence_mode": "declared",
+      "evidence_gates": ["integrated-handoff"]
+    }
+  ]
+}
