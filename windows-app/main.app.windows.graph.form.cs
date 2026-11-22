@@ -109,7 +109,7 @@ namespace Graphics
         // private variables ... make this more extensible and functional and testable
         private ReadOnlySequence<Point> spts = new ReadOnlySequence<Point>();
         private List<Point> pts = new List<Point>();
-        private static Queue<Point> qpts = new System.Collections.Generic.Queue<Point>();
+        private static Queue<(Point Point, Color Color)> qpts = new Queue<(Point Point, Color Color)>();
         private int maxX = 1;
         private int maxY = 0;
         private int minX = 0;
@@ -119,12 +119,6 @@ namespace Graphics
         private PaintCommand currentPaintCommand = PaintCommand.opaque;
         Formula f = new Formula();
 
-
-        // Green paint brush... TODO: build based on user selection
-        private System.Drawing.SolidBrush myBrush1 = new System.Drawing.SolidBrush(System.Drawing.Color.DeepSkyBlue);
-        private System.Drawing.SolidBrush myBrush2 = new System.Drawing.SolidBrush(System.Drawing.Color.DeepPink);
-        private System.Drawing.SolidBrush myBrush4 = new System.Drawing.SolidBrush(System.Drawing.Color.Gold);
-        private System.Drawing.SolidBrush myBrush3 = new System.Drawing.SolidBrush(System.Drawing.Color.Green);
 
         // flags
         private Boolean runIt = false;
@@ -143,25 +137,9 @@ namespace Graphics
                 {
                     while (qpts.Count > 0)
                     {
-                        var pt = qpts.Dequeue();
-
-                        //e.Graphics.DrawLine(new Pen(myBrush1), pt, new Point(pt.X - 1, pt.Y));
-                        //e.Graphics.DrawLine(new Pen(myBrush2), pt, new Point(pt.X, pt.Y - 1));
-                        //e.Graphics.DrawLine(new Pen(myBrush3), pt, new Point(pt.X, pt.Y));
-                        //e.Graphics.DrawLine(new Pen(myBrush4), pt, new Point(pt.X - 1, pt.Y - 1));
-
-                        //e.Graphics.DrawLine(new Pen(myBrush3), pt.X, pt.Y, pt.X + 1, pt.Y + 1);
-
-                        e.Graphics.FillRectangle(myBrush3, pt.X, pt.Y, 1, 1);
-                        e.Graphics.FillRectangle(myBrush4, pt.X + 1, pt.Y + 1, 1, 1);
-                        e.Graphics.FillRectangle(myBrush1, pt.X + 1, pt.Y,  1,  1);
-                        e.Graphics.FillRectangle(myBrush2, pt.X, pt.Y + 1,  1,  1);
-
-                        //e.Graphics.DrawLine(new Pen(myBrush4),
-                        //    pt,
-                        //    new Point(pt.X + 1, pt.Y + 1)
-                        //);
-
+                        var (pt, color) = qpts.Dequeue();
+                        using var brush = new SolidBrush(color);
+                        e.Graphics.FillRectangle(brush, pt.X, pt.Y, 2, 2);
                     }
                     this.dequeing_flag = false;
                 }
@@ -175,6 +153,7 @@ namespace Graphics
         }
 
         private static Point plotPoint;
+        private static bool hasPlotPoint;
 
         private async Task performFormula()
         {
@@ -247,14 +226,12 @@ namespace Graphics
                 if (plotPoint.X == pt.X && plotPoint.Y == pt.Y)
                     continue;
 
-                // save the current point after testing if it was already plotted last
-                // TODO: perhaps store points in a key value pair where the key is a plotted point... if it was already plotted for a given color then move on
-                plotPoint.X = pt.X;
-                plotPoint.Y = pt.Y;
+                // color by the slope of the segment from the previously plotted point
+                var color = hasPlotPoint ? SlopeColor.FromSegment(plotPoint, pt) : SlopeColor.FromHue(0);
+                plotPoint = pt;
+                hasPlotPoint = true;
 
-                // uses a Queue property to save a point 
-                // currently its global on this form ... should be more functional
-                qpts.Enqueue(new Point(pt.X, pt.Y));
+                qpts.Enqueue((pt, color));
 
 
                 if (x % 2000 == 0)
