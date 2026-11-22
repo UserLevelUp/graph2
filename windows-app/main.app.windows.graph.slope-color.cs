@@ -3,23 +3,22 @@ using System.Drawing;
 
 namespace Graphics
 {
-    /// <summary>
-    /// Colors a plotted point by the slope of the segment that reached it.
-    /// The segment angle (folded into [0, 180) degrees, so direction of travel is ignored)
-    /// maps directly to hue: flat = red, rising 45 = yellow-green, vertical = cyan, falling 45 = violet.
-    /// </summary>
     internal static class SlopeColor
     {
-        public static Color FromSegment(Point from, Point to)
+        internal static Color? FromScreenTangent(double dx, double dy)
         {
-            // Screen Y grows downward; negate it so a rising graph has a positive slope.
-            double angle = Math.Atan2(-(to.Y - from.Y), to.X - from.X);
+            if (!double.IsFinite(dx)) throw new ArgumentOutOfRangeException(nameof(dx));
+            if (!double.IsFinite(dy)) throw new ArgumentOutOfRangeException(nameof(dy));
+            if (dx == 0 && dy == 0) return null;
+
+            // Screen Y points down; a slope is an unoriented line, so fold by pi.
+            double angle = Math.Atan2(-dy, dx);
             if (angle < 0) angle += Math.PI;
             if (angle >= Math.PI) angle -= Math.PI;
             return FromHue(angle / Math.PI * 360.0);
         }
 
-        public static Color FromHue(double hue)
+        private static Color FromHue(double hue)
         {
             double h = ((hue % 360.0) + 360.0) % 360.0 / 60.0;
             double x = 1.0 - Math.Abs(h % 2.0 - 1.0);

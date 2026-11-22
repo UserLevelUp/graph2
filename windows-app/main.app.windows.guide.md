@@ -15,6 +15,40 @@ dotnet run --project .\windows-app\main.app.windows.winforms.csproj
 Add `-- --prime-lab`, `-- --prime-quadrant-lab`, `-- --zero-lab`,
 `-- --switch-lab`, or `-- --continuation-lab` to open a specific lab.
 
+## Main graph colors
+
+The **Graph** button plots the historical demo curve, not the Riemann zeta
+function. Its screen offsets and color rule are:
+
+```text
+S(u) = CopySign(Sqrt(Abs(u)), u)
+X(t) = 42 * S(zoom * t * Cos(t))
+Y(t) = 42 * S(zoom * t * Sin(t))
+angle = Atan2(-Y'(t), X'(t)) folded into [0, pi)
+hue = 360 * angle / pi
+```
+
+At each parameter sample (spaced one unit apart), color uses the analytic
+tangent before pixel rounding, with screen Y inverted so that upward is
+positive. Horizontal is red, rising passes through yellow and green, vertical
+is cyan, and falling passes through blue and violet. A zero or numerically
+unavailable direction is gray. Where a component crosses zero, its limiting
+tangent is used; at the demo's origin that tangent is horizontal.
+
+Opposite directions have the same color, so this palette does not encode
+orientation or winding. The palette has at most 1,530 distinct 8-bit RGB
+colors, and points can overwrite one another; the picture is not an exact
+numerical record. Points are retained when the graph window repaints or
+resizes. The calculations use floating-point arithmetic, not certified error
+bounds. The separate zeta labs retain their existing phase/quadrant colors.
+Neither display establishes a zero or proves the Riemann hypothesis.
+
+Run the slope-color and demo-tangent checks with:
+
+```powershell
+dotnet run --project .\windows-app\tests\main.app.windows.graph.tests.csproj -c Release
+```
+
 Search the app source without including generated build files:
 
 ```powershell

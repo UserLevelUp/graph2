@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\main.app.windows.graph.slope-color.cs" Link="main.app.windows.graph.slope-color.cs" />
+    <Compile Include="..\main.app.windows.graph.demo.cs" Link="main.app.windows.graph.demo.cs" />
+    <Compile Include="..\main.app.windows.graph.surface.cs" Link="main.app.windows.graph.surface.cs" />
+  </ItemGroup>
+</Project>

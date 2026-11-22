@@ -8,11 +8,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Numerics;
 using System.Buffers;
 using System.Threading;
 using Graphics.lib.enums;
-using Graphics.lib.formulas;
 using System.Runtime.CompilerServices;
 
 namespace Graphics
@@ -22,6 +20,14 @@ namespace Graphics
         public GraphForm()
         {
             InitializeComponent();
+            Disposed += (sender, args) => graphSurface.Dispose();
+            panel3.Controls.Add(new Label
+            {
+                Dock = DockStyle.Fill,
+                AutoEllipsis = true,
+                TextAlign = ContentAlignment.MiddleLeft,
+                Text = "Demo, not zeta: flat red; rising yellow/green; vertical cyan; falling blue/violet; unavailable gray"
+            });
             int spacing = Math.Max(6, btnGraph.Height / 3);
             var zetaButtons = new FlowLayoutPanel
             {
@@ -109,20 +115,17 @@ namespace Graphics
         // private variables ... make this more extensible and functional and testable
         private ReadOnlySequence<Point> spts = new ReadOnlySequence<Point>();
         private List<Point> pts = new List<Point>();
-        private static Queue<(Point Point, Color Color)> qpts = new Queue<(Point Point, Color Color)>();
+        private readonly GraphSurface graphSurface = new();
         private int maxX = 1;
         private int maxY = 0;
         private int minX = 0;
         private int minY = 0;
-        private bool dequeing_flag = false;
+        private int surfaceVersion;
         private GraphingState currentGraphingState = GraphingState.stopped;
-        private PaintCommand currentPaintCommand = PaintCommand.opaque;
-        Formula f = new Formula();
-
-
+        private bool closing;
         // flags
-        private Boolean runIt = false;
-        private Boolean breakOut = true; // when set to true it should break out of the next iteration and stop the current plot.  This is not very functional but works
+        private volatile bool runIt = false;
+        private volatile bool breakOut = true;
 
         /// <summary>
         /// panel4_Paint ... change name to GraphicPaint or Layer Paint etc...
@@ -131,136 +134,77 @@ namespace Graphics
         /// <param name="e"></param>
         private void panel4_Paint(object sender, PaintEventArgs e)
         {
-            if (this.currentPaintCommand == PaintCommand.opaque)
-            {
-                if (this.runIt == true)
-                {
-                    while (qpts.Count > 0)
-                    {
-                        var (pt, color) = qpts.Dequeue();
-                        using var brush = new SolidBrush(color);
-                        e.Graphics.FillRectangle(brush, pt.X, pt.Y, 2, 2);
-                    }
-                    this.dequeing_flag = false;
-                }
-            } 
-            else if (this.currentPaintCommand == PaintCommand.clear)
-            {
-                this.panel4.Invalidate();
-                this.currentPaintCommand = PaintCommand.opaque;
-                this.toolStripStatusLabel2.Text = "Opaque";
-            }
+            int width = panel4.ClientSize.Width, height = panel4.ClientSize.Height;
+            if (width <= 0 || height <= 0) return;
+            graphSurface.EnsureSize(width, height, panel4.BackColor);
+            graphSurface.Draw(e.Graphics);
         }
 
-        private static Point plotPoint;
-        private static bool hasPlotPoint;
-
-        private async Task performFormula()
+        protected override void OnFormClosing(FormClosingEventArgs e)
         {
-            // load parameters from form
-            // zoom
-            var zoom = Convert.ToDouble(this.txtZoom.Text);
+            base.OnFormClosing(e);
+            if (e.Cancel) return;
+            closing = true;
+            breakOut = true;
+            runIt = true;
+        }
 
-            // this is the current graphing state...  when it uses threads each thread should show its own graphing state
-            this.currentGraphingState = GraphingState.graphing;
-            this.toolStripStatusLabel1.Text = "Graphing";
-
-            // create some arbitrary function now
-            if (!f.formulas.ContainsKey("test"))
-            {
-                f["test"] = new Func<double, double, double, double, Point>((x, y, z, t) => {
-
-                    // notice it doesn't care about y, z, or t... just returns a point for x which is fine as its a simple algorithm
-
-                    // Equations - not very extensible... move equations into a text string then figure out a way to generate these equations dynamically during a plot
-                    var cos = Complex.Sqrt(zoom * x * 1.00 * Math.Cos(x * 1.00));
-                    var sin = Complex.Sqrt(zoom * x * 1.00 * Math.Sin(x * 1.00));
-
-                    // convert the plot during each iteration to a single point to be rendered
-                    return new Point(
-                            (cos.Imaginary == 0 ? (int)(cos.Real * 42) : (int)(cos.Imaginary * 42) * -1),
-                            (sin.Imaginary == 0 ? (int)(sin.Real * 42) : (int)(sin.Imaginary * 42) * -1));
-
-                });
-            }
+        private void performFormula(double zoom)
+        {
+            Point? previousPoint = null;
+            Color previousColor = Color.Empty;
+            int previousVersion = -1;
 
             // iterates over some plot or formula ... may need to change this to x, y, z etc...
             // needs to use smarter iteration and plots by placing in a thread or threads
             for (int x = 0; x < 1_500_000_000; x++)
             {
-                if (this.breakOut == true)
-                {
-                    this.currentGraphingState = GraphingState.stopped;
-                    this.toolStripStatusLabel1.Text = "Stopped";
-                    break;
-                }
+                if (this.breakOut) break;
 
                 // while pause is pressed loop here waiting for it to be unpressed
-                while (this.runIt == false)
-                {
-                    this.currentGraphingState = GraphingState.paused;
-                    this.toolStripStatusLabel1.Text = "Paused";
+                while (!this.runIt && !this.breakOut)
                     System.Threading.Thread.Sleep(100);
-                }
-
-                this.currentGraphingState = GraphingState.graphing;
+                if (this.breakOut) break;
 
                 // the current offset uses the center of screen plus some number
                 var ox = this.panel4.Width / 2;
                 var oy = this.panel4.Height /2;
 
-                //// Equations - not very extensible... move equations into a text string then figure out a way to generate these equations dynamically during a plot
-                //var cos = Complex.Sqrt(200 + zoom * x * 0.0001 * Math.Cos(x * 0.0001));
-                //var sin = Complex.Sqrt(3.141433434133413 + zoom * x * 0.0001 * Math.Sin(x * 0.0001));
+                var sample = DemoGraph.Sample(x, zoom);
+                if (sample.X < int.MinValue || sample.X > int.MaxValue - (double)ox ||
+                    sample.Y < int.MinValue || sample.Y > int.MaxValue - (double)oy)
+                    throw new ArithmeticException("The graph exceeds the supported pixel coordinates. Reduce the zoom.");
 
-                //// convert the plot during each iteration to a single point to be rendered
-                //var pt = new Point(
-                //        ox + (cos.Imaginary == 0 ? (int)(cos.Real * 42) : (int)(cos.Imaginary * 42) * -1),
-                //        oy + (sin.Imaginary == 0 ? (int)(sin.Real * 42) : (int)(sin.Imaginary * 42) * -1));
-                var pt = f["test"](x, 0, 0, 0);
-
-                // add offset
-                pt = new Point(pt.X + ox, pt.Y + oy);
-
-                // check that the plot has not already been plotted, otherwise skip or continue to next iteration
-                if (plotPoint.X == pt.X && plotPoint.Y == pt.Y)
-                    continue;
-
-                // color by the slope of the segment from the previously plotted point
-                var color = hasPlotPoint ? SlopeColor.FromSegment(plotPoint, pt) : SlopeColor.FromHue(0);
-                plotPoint = pt;
-                hasPlotPoint = true;
-
-                qpts.Enqueue((pt, color));
-
+                var pt = new Point((int)sample.X + ox, (int)sample.Y + oy);
+                var color = SlopeColor.FromScreenTangent(sample.TangentX, sample.TangentY) ?? Color.Gray;
+                if (previousPoint == pt && previousColor.ToArgb() == color.ToArgb() &&
+                    previousVersion == Volatile.Read(ref surfaceVersion)) continue;
 
                 if (x % 2000 == 0)
                 {
                     System.Threading.Thread.Sleep(100);
                 }
+                if (this.breakOut) break;
 
-                // after every single iteration that wasn't already plotted it will cause plot to invalidated and updated
-                if (x%1 == 0)
+                bool plotted = false;
+                int plottedVersion = -1;
+                this.panel4.Invoke(new Action(() =>
                 {
-                    this.dequeing_flag = true;
-
-                    // move back to the windows form thread to perform windows form operations using the drawing area and the invoke command
-                    this.panel4.Invoke(new Action(() =>
-                        {
-                            //panel4.Invalidate(new Rectangle(new Point(pt.X - 1, pt.Y - 1), new Size(2, 2)));
-
-                            //panel4.Invalidate(new Rectangle(new Point(pt.X - 1, pt.Y + 1), new Size(2, 2)));
-
-                            //panel4.Invalidate(new Rectangle(new Point(pt.X + 1, pt.Y - 1), new Size(2, 2)));
-
-                            panel4.Invalidate(new Rectangle(new Point(pt.X+1, pt.Y+1), new Size(1, 1)));
-                            panel4.Invalidate(new Rectangle(new Point(pt.X+1, pt.Y), new Size(1, 1)));
-                            panel4.Invalidate(new Rectangle(new Point(pt.X, pt.Y+1), new Size(1, 1)));
-                            panel4.Invalidate(new Rectangle(new Point(pt.X, pt.Y), new Size(1, 1)));
-
-
-                            panel4.Update();
-                        }));
+                    int width = panel4.ClientSize.Width, height = panel4.ClientSize.Height;
+                    if (width <= 0 || height <= 0) return;
+                    graphSurface.EnsureSize(width, height, panel4.BackColor);
+                    graphSurface.Plot(pt, color);
+                    panel4.Invalidate(new Rectangle(pt, new Size(2, 2)));
+                    panel4.Update();
+                    plottedVersion = surfaceVersion;
+                    plotted = true;
+                }));
+                if (plotted)
+                {
+                    previousPoint = pt;
+                    previousColor = color;
+                    previousVersion = plottedVersion;
+                    if (zoom == 0) break;
                 }
             }
 
@@ -271,32 +215,53 @@ namespace Graphics
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
-        private void btnGraph_Click(object sender, EventArgs e)
+        private async void btnGraph_Click(object sender, EventArgs e)
         {
-            if (this.currentGraphingState == GraphingState.stopped)
-            {
-                this.breakOut = false;
-                btnGraph.Text = "Stop Graphing";
-            }
-            else if (this.currentGraphingState == GraphingState.graphing)
+            if (this.currentGraphingState != GraphingState.stopped)
             {
                 this.breakOut = true;
-                btnGraph.Text = "Graphing";
+                this.runIt = true;
+                btnPause.Text = "Pause";
+                btnGraph.Text = "Stopping...";
+                btnGraph.Enabled = false;
+                return;
             }
-            else
+
+            if (!double.TryParse(this.txtZoom.Text, out double zoom) || !double.IsFinite(zoom))
             {
-                return; // do not try and start another graph
+                MessageBox.Show(this, "Enter a finite zoom value.", "Graphing error");
+                return;
             }
 
-            // TODO: Check to see if it broke out.  Create a nother parameter to check...
-            System.Threading.Thread.Sleep(1000);
-
+            this.breakOut = false;
             this.runIt = true;
-            _ = Task.Run(async () =>
-              {
-                  await performFormula();
-              });
-            
+            this.currentGraphingState = GraphingState.graphing;
+            this.toolStripStatusLabel1.Text = "Graphing";
+            btnGraph.Text = "Stop Graphing";
+
+            try
+            {
+                await Task.Run(() => performFormula(zoom));
+            }
+            catch (ArithmeticException error)
+            {
+                if (!closing) MessageBox.Show(this, error.Message, "Graphing error");
+            }
+            catch (InvalidOperationException) when (closing)
+            {
+                // The drawing control can be disposed while the worker is stopping.
+            }
+            finally
+            {
+                if (!closing)
+                {
+                    this.currentGraphingState = GraphingState.stopped;
+                    this.toolStripStatusLabel1.Text = "Stopped";
+                    btnGraph.Text = "Graph";
+                    btnGraph.Enabled = true;
+                    btnPause.Text = "Pause";
+                }
+            }
         }
 
         private void txtZoom_KeyPress(object sender, KeyPressEventArgs e)
@@ -314,15 +279,18 @@ namespace Graphics
 
         private void btnPause_Click(object sender, EventArgs e)
         {
+            if (this.currentGraphingState == GraphingState.stopped || this.breakOut) return;
             if (this.runIt == true)
             {
                 this.runIt = false;
+                this.currentGraphingState = GraphingState.paused;
                 this.btnPause.Text = "Continue";
                 this.toolStripStatusLabel1.Text = "Paused";
             }
             else
             {
                 this.runIt = true;
+                this.currentGraphingState = GraphingState.graphing;
                 this.btnPause.Text = "Pause";
                 this.toolStripStatusLabel1.Text = "Graphing";
             }
@@ -330,10 +298,12 @@ namespace Graphics
 
         private void btnClear_Click(object sender, EventArgs e)
         {
-            this.currentPaintCommand = PaintCommand.clear;
+            this.graphSurface.Clear(this.panel4.BackColor);
+            Interlocked.Increment(ref surfaceVersion);
             this.toolStripStatusLabel2.Text = "Clear";
             this.panel4.Invalidate();
             this.panel4.Update();
+            this.toolStripStatusLabel2.Text = "Opaque";
         }
 
     }

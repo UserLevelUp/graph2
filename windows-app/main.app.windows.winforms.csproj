@@ -20,6 +20,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="tests\**\*.cs" />
     <Compile Update="main.app.windows.graph.form.designer.cs">
       <DependentUpon>main.app.windows.graph.form.cs</DependentUpon>
     </Compile>
