@@ -46,6 +46,38 @@ integer heights in the visible range. For exports, append `true` after the
 output-scale comparison argument. The guides are visual references, not
 zeta zeros or evidence of a prime alignment.
 
+Enter a height from 10 to 100 and select **Find nearest Z=0** to find the
+nearest detected unshifted Hardy-Z sign crossing in that interval. The result
+shows the approximate complex zero, its height difference from the input, and
+the Hardy-Z slope. It always searches unshifted Z, regardless of the graph's
+selected function or range. The input need not be prime, and different inputs
+can select the same crossing; this is a numerical lookup, not a prime-to-zero
+formula. The 0.005-step sign-change scan can miss zeros without a sign change
+or crossings too close to distinguish, and is not certified.
+
+## Zero-density exponents
+
+`--zero-density <png>` graphs published exponents E(σ) in
+N(σ,T) ≤ T^(E(σ)+o(1)), the count of zeros with real part ≥ σ up to height T:
+Ingham (1940), Huxley (1972), Guth–Maynard (2024, arXiv:2405.20552), and the
+conjectured density hypothesis. Lines use the slope palette, so a straight bound
+E = A(1−σ) has one color that encodes A. The shaded region is the gap between
+the best proven bound and the density hypothesis; Guth–Maynard improves on
+Ingham for σ > 0.7. These are zero-density estimates, not a proof of RH, and
+the colors are a visual aid only.
+
+## Complex phase and slope colors
+
+`--complex-phase-slope <png>` renders one zeta window (σ from −0.5 to 1.5,
+t from 12 to 26) three ways: the original four sign quadrants, continuous phase
+arg ζ as hue, and the slope color of isophase lines (direction conj(ζ′/ζ)).
+On the displayed axes the legend includes the colors for isophase slopes
+dt/dσ of +π and −π; the colors depend on the axis scales. Around a simple
+zero, phase makes one turn and the folded slope hue makes two. The plotted
+controls have zero turns on the sampled contours; a nonzero point alone does
+not ensure this, since ζ′ can also vanish. This is a numerical visualization,
+not a proof of RH.
+
 ## Main graph colors
 
 The **Graph** button plots the historical demo curve, not the Riemann zeta
@@ -87,6 +119,7 @@ Search the app source without including generated build files:
 recur tree main.app.windows -d .\windows-app
 recur files 'main.app.windows.primes.**' -d .\windows-app --ext .cs
 recur files 'main.app.windows.riemann.**' -d .\windows-app --ext .cs
+recur tree main.app.windows.complex -d .\windows-app
 ```
 
 For a repository-wide tree that includes the solution but excludes build

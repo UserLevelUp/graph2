@@ -100,6 +100,18 @@ namespace Graphics
                 ZetaCriticalLine.Export(args[1], frame);
                 return;
             }
+            // produces: graph.complex.phase_slope.export
+            if (args.Length == 2 && args[0] == "--complex-phase-slope")
+            {
+                ComplexPhaseSlope.Export(args[1]);
+                return;
+            }
+            // produces: graph.riemann.zero_density.export
+            if (args.Length == 2 && args[0] == "--zero-density")
+            {
+                ZetaZeroDensity.Export(args[1]);
+                return;
+            }
             if (args.Length == 2 && args[0] == "--verify-switch")
             {
                 System.IO.File.WriteAllText(args[1], ZetaSwitchExperiment.Verify());

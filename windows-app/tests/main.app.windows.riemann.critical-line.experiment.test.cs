@@ -16,6 +16,24 @@ namespace Graphics
             SlopeColorTests.Check(analysis.Zeros.Zip(known).All(p => Math.Abs(p.First - p.Second) < 1e-9),
                 "Critical-line zeros match published values.");
 
+            var lookup11 = ZetaCriticalLine.FindNearestCrossing(11);
+            var lookup13 = ZetaCriticalLine.FindNearestCrossing(13);
+            var lookup23 = ZetaCriticalLine.FindNearestCrossing(23);
+            SlopeColorTests.Check(Math.Abs(lookup11.Height - known[0]) < 1e-9
+                && Math.Abs(lookup13.Height - known[0]) < 1e-9,
+                "Different input heights can select the same nearest unshifted crossing.");
+            SlopeColorTests.Check(Math.Abs(lookup23.Height - known[1]) < 1e-9
+                && Math.Abs(lookup23.Slope - ZetaCriticalLine.ZPrime(known[1])) < 1e-9,
+                "The lookup returns the nearest unshifted crossing and its slope.");
+            SlopeColorTests.Check(Math.Abs(ZetaCriticalLine.FindNearestCrossing(23.05).Height - known[2]) < 1e-9,
+                "The lookup switches to the closer crossing across the midpoint.");
+            SlopeColorTests.Check(Math.Abs(ZetaCriticalLine.FindNearestCrossing(100).Height - 98.8311942181937) < 1e-9,
+                "The lookup includes the upper supported height.");
+            SlopeColorTests.Throws<ArgumentOutOfRangeException>(() => ZetaCriticalLine.FindNearestCrossing(double.NaN),
+                "Non-finite lookup heights are rejected.");
+            SlopeColorTests.Throws<ArgumentOutOfRangeException>(() => ZetaCriticalLine.FindNearestCrossing(9),
+                "Lookup heights outside the supported range are rejected.");
+
             const double h = 1e-5;
             foreach (double t in new[] { 14.134725141734694, 18.0, 33.3 })
             {

@@ -10,6 +10,8 @@
     <Compile Include="..\main.app.windows.graph.surface.cs" Link="main.app.windows.graph.surface.cs" />
     <Compile Include="..\main.app.windows.riemann.switch.experiment.cs" Link="main.app.windows.riemann.switch.experiment.cs" />
     <Compile Include="..\main.app.windows.riemann.critical-line.experiment.cs" Link="main.app.windows.riemann.critical-line.experiment.cs" />
+    <Compile Include="..\main.app.windows.riemann.zero-density.experiment.cs" Link="main.app.windows.riemann.zero-density.experiment.cs" />
+    <Compile Include="..\main.app.windows.complex.zeta.phase-slope.experiment.cs" Link="main.app.windows.complex.zeta.phase-slope.experiment.cs" />
     <Compile Include="..\main.app.windows.primes.phase.experiment.cs" Link="main.app.windows.primes.phase.experiment.cs" />
   </ItemGroup>
 </Project>

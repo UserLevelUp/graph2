@@ -59,7 +59,9 @@ namespace Graphics
             DemoGraphTests.Run();
             GraphSurfaceTests.Run();
             ZetaCriticalLineTests.Run();
-            Console.WriteLine($"{checks} slope-color, demo-tangent, graph-surface, and critical-line checks passed.");
+            ZetaZeroDensityTests.Run();
+            ComplexPhaseSlopeTests.Run();
+            Console.WriteLine($"{checks} slope-color, demo-tangent, graph-surface, critical-line, zero-density, and complex phase-slope checks passed.");
         }
     }
 }

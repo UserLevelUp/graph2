@@ -22,6 +22,8 @@ namespace Graphics
         private static readonly Color Background = Color.FromArgb(13, 18, 30);
         private static readonly Color Ink = Color.FromArgb(237, 242, 251);
         private static readonly Color Muted = Color.FromArgb(174, 188, 208);
+        private static readonly Lazy<double[]> UnshiftedCrossings =
+            new Lazy<double[]>(() => SignChanges(t => Z(t), MinT, MaxT).ToArray());
 
         internal sealed class Analysis
         {
@@ -113,6 +115,17 @@ namespace Graphics
             }
             if (previous == 0) roots.Add(previousT);
             return roots;
+        }
+
+        internal static (double Height, double Slope) FindNearestCrossing(double height)
+        {
+            CheckHeight(height);
+            double[] crossings = UnshiftedCrossings.Value;
+            if (crossings.Length == 0) throw new ArithmeticException("No unshifted Z sign crossings were found.");
+            double nearest = crossings[0];
+            foreach (double crossing in crossings.Skip(1))
+                if (Math.Abs(crossing - height) < Math.Abs(nearest - height)) nearest = crossing;
+            return (nearest, ZPrime(nearest));
         }
 
         internal static Analysis Analyze(double minT, double maxT, double zetaOffset = 0, bool compareScales = false)
