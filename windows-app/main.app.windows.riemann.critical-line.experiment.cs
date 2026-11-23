@@ -26,6 +26,7 @@ namespace Graphics
         internal sealed class Analysis
         {
             internal double MinT, MaxT;
+            internal double ZetaOffset;
             internal List<double> Zeros = new List<double>();
             internal List<double> ZeroSlopes = new List<double>();
             internal List<double> Turns = new List<double>();
@@ -57,27 +58,31 @@ namespace Graphics
         }
 
         // Hardy Z(t) = e^{i theta(t)} zeta(1/2 + it) is real on the critical line.
-        internal static double Z(double t)
+        internal static double Z(double t, double zetaOffset = 0)
         {
             CheckHeight(t);
-            return (Complex.FromPolarCoordinates(1, Theta(t)) * ZetaSwitchExperiment.Evaluate(new Complex(0.5, t))).Real;
+            if (!double.IsFinite(zetaOffset)) throw new ArgumentOutOfRangeException(nameof(zetaOffset));
+            Complex phase = Complex.FromPolarCoordinates(1, Theta(t));
+            return (phase * (ZetaSwitchExperiment.Evaluate(new Complex(0.5, t)) + zetaOffset)).Real;
         }
 
         // First derivative: d/dt [e^{i theta} zeta(1/2+it)] = i e^{i theta} (theta' zeta + zeta').
-        internal static double ZPrime(double t)
+        internal static double ZPrime(double t, double zetaOffset = 0)
         {
             CheckHeight(t);
+            if (!double.IsFinite(zetaOffset)) throw new ArgumentOutOfRangeException(nameof(zetaOffset));
             var s = new Complex(0.5, t);
             Complex value = ZetaSwitchExperiment.Evaluate(s), derivative = ZetaSwitchExperiment.Derivative(s);
-            return (Complex.FromPolarCoordinates(1, Theta(t)) * Complex.ImaginaryOne
-                * (ThetaPrime(t) * value + derivative)).Real;
+            double theta = Theta(t), thetaPrime = ThetaPrime(t);
+            Complex phase = Complex.FromPolarCoordinates(1, theta);
+            return (phase * Complex.ImaginaryOne * (thetaPrime * (value + zetaOffset) + derivative)).Real;
         }
 
-        internal static double ZSecond(double t)
+        internal static double ZSecond(double t, double zetaOffset = 0)
         {
             CheckHeight(t);
             double lo = Math.Max(MinT, t - SecondStep), hi = Math.Min(MaxT, t + SecondStep);
-            return (ZPrime(hi) - ZPrime(lo)) / (hi - lo);
+            return (ZPrime(hi, zetaOffset) - ZPrime(lo, zetaOffset)) / (hi - lo);
         }
 
         private static List<double> SignChanges(Func<double, double> f, double minT, double maxT)
@@ -105,14 +110,17 @@ namespace Graphics
             return roots;
         }
 
-        internal static Analysis Analyze(double minT, double maxT)
+        internal static Analysis Analyze(double minT, double maxT, double zetaOffset = 0)
         {
             CheckHeight(minT); CheckHeight(maxT);
             if (maxT <= minT) throw new ArgumentOutOfRangeException(nameof(maxT), "Upper height must exceed lower height.");
-            var analysis = new Analysis { MinT = minT, MaxT = maxT };
-            analysis.Zeros = SignChanges(Z, minT, maxT);
-            analysis.ZeroSlopes = analysis.Zeros.Select(ZPrime).ToList();
-            analysis.Turns = SignChanges(ZPrime, minT, maxT);
+            if (!double.IsFinite(zetaOffset)) throw new ArgumentOutOfRangeException(nameof(zetaOffset));
+            var analysis = new Analysis { MinT = minT, MaxT = maxT, ZetaOffset = zetaOffset };
+            double Function(double t) => Z(t, zetaOffset);
+            double Derivative(double t) => ZPrime(t, zetaOffset);
+            analysis.Zeros = SignChanges(Function, minT, maxT);
+            analysis.ZeroSlopes = analysis.Zeros.Select(Derivative).ToList();
+            analysis.Turns = SignChanges(Derivative, minT, maxT);
             for (int i = 0; i + 1 < analysis.Zeros.Count; i++)
             {
                 double left = analysis.Zeros[i], right = analysis.Zeros[i + 1];
@@ -121,14 +129,14 @@ namespace Graphics
                 if (turns != 1) analysis.CrowdedGaps.Add((left, right, turns));
             }
             foreach (double turn in analysis.Turns)
-                if (Math.Abs(Z(turn)) < 0.25) analysis.NearMisses.Add(turn);
+                if (Math.Abs(Function(turn)) < 0.25) analysis.NearMisses.Add(turn);
             return analysis;
         }
 
         // defines: graph.riemann.critical_line.render
-        internal static Frame Compute(double minT, double maxT, bool overlay)
+        internal static Frame Compute(double minT, double maxT, bool overlay, double zetaOffset = 0)
         {
-            Analysis analysis = Analyze(minT, maxT);
+            Analysis analysis = Analyze(minT, maxT, zetaOffset);
             Bitmap image = Render(analysis, overlay);
             return new Frame(image, Report(analysis, overlay), analysis, overlay);
         }
@@ -136,16 +144,17 @@ namespace Graphics
         internal static string Report(Analysis a, bool overlay)
         {
             var text = new StringBuilder();
-            text.AppendLine(FormattableString.Invariant($"Critical line t = {a.MinT:G6} … {a.MaxT:G6}: {a.Zeros.Count} Z sign changes, {a.Turns.Count} Z′ sign changes (turning points). Z′ overlay {(overlay ? "on" : "off")}."));
+            string functionName = FunctionName(a.ZetaOffset);
+            text.AppendLine(FormattableString.Invariant($"Critical line t = {a.MinT:G6} … {a.MaxT:G6}: {a.Zeros.Count} {functionName} sign changes, {a.Turns.Count} derivative sign changes. F′ overlay {(overlay ? "on" : "off")}."));
             double minSlope = a.ZeroSlopes.Count == 0 ? double.NaN : a.ZeroSlopes.Min(Math.Abs);
-            text.AppendLine(FormattableString.Invariant($"Smallest |Z′| at a zero: {minSlope:G4}. Gaps with more than one Z′ turn: {a.CrowdedGaps.Count}. Turns with |Z| < 0.25: {a.NearMisses.Count}."));
+            text.AppendLine(FormattableString.Invariant($"Smallest absolute derivative at a zero: {minSlope:G4}. Gaps with other than one turn: {a.CrowdedGaps.Count}. Turns with |F| < 0.25: {a.NearMisses.Count}."));
             for (int i = 0; i < a.Zeros.Count; i++)
-                text.AppendLine(FormattableString.Invariant($"zero {i + 1}: t={a.Zeros[i]:F9}, Z′={a.ZeroSlopes[i]:+0.0000;-0.0000}"));
+                text.AppendLine(FormattableString.Invariant($"zero {i + 1}: t={a.Zeros[i]:F9}, F′={a.ZeroSlopes[i]:+0.0000;-0.0000}"));
             foreach (var gap in a.CrowdedGaps)
-                text.AppendLine(FormattableString.Invariant($"crowded gap: t={gap.Left:F4} … {gap.Right:F4} has {gap.Turns} Z′ turns"));
+                text.AppendLine(FormattableString.Invariant($"crowded gap: t={gap.Left:F4} … {gap.Right:F4} has {gap.Turns} turns"));
             foreach (double turn in a.NearMisses)
-                text.AppendLine(FormattableString.Invariant($"near miss: Z′=0 at t={turn:F6} where Z={Z(turn):+0.0000;-0.0000}"));
-            text.Append("Sampled floating-point Euler–Maclaurin values every 0.005; not a certified zero count and not an RH proof.");
+                text.AppendLine(FormattableString.Invariant($"near miss: F′=0 at t={turn:F6} where F={Z(turn, a.ZetaOffset):+0.0000;-0.0000}"));
+            text.Append("F_c(t)=Re(e^(iθ(t))(ζ(1/2+it)+c)); c is added to ζ before rotation. Sampled floating-point Euler–Maclaurin values every 0.005; not a certified zero count or an RH proof.");
             return text.ToString();
         }
 
@@ -154,6 +163,7 @@ namespace Graphics
             const int width = 1600, height = 900, left = 90, right = 1570;
             const int plotTop = 110, plotBottom = 600, stripTop = 650, stripHeight = 46, stripGap = 22;
             double minT = a.MinT, maxT = a.MaxT;
+            double zetaOffset = a.ZetaOffset;
             int samples = right - left;
             var ts = new double[samples + 1];
             var z = new double[samples + 1];
@@ -162,10 +172,11 @@ namespace Graphics
             for (int i = 0; i <= samples; i++)
             {
                 ts[i] = minT + (maxT - minT) * i / samples;
-                z[i] = Z(ts[i]); zp[i] = ZPrime(ts[i]); zpp[i] = ZSecond(ts[i]);
+                z[i] = Z(ts[i], zetaOffset); zp[i] = ZPrime(ts[i], zetaOffset); zpp[i] = ZSecond(ts[i], zetaOffset);
             }
+            double[] baseline = zetaOffset == 0 ? z : ts.Select(t => Z(t)).ToArray();
             // One shared scale for both curves, so toggling the overlay never recolors Z.
-            double yLimit = Math.Max(z.Max(Math.Abs), zp.Max(Math.Abs)) * 1.08;
+            double yLimit = Math.Max(Math.Max(z.Max(Math.Abs), zp.Max(Math.Abs)), baseline.Max(Math.Abs)) * 1.08;
             double pixelsPerT = (right - left) / (maxT - minT);
             double pixelsPerUnit = (plotBottom - plotTop) / (2 * yLimit);
             float X(double t) => (float)(left + (t - minT) * pixelsPerT);
@@ -183,10 +194,11 @@ namespace Graphics
             using var ink = new SolidBrush(Ink);
             using var muted = new SolidBrush(Muted);
             using var frame = new Pen(Color.FromArgb(83, 99, 123));
-            g.DrawString(FormattableString.Invariant($"Critical line σ = ½,  t = {minT:G6} … {maxT:G6}"), title, ink, left, 18);
+            string functionName = FunctionName(zetaOffset);
+            g.DrawString(FormattableString.Invariant($"Critical line σ = ½,  {functionName},  t = {minT:G6} … {maxT:G6}"), title, ink, left, 18);
             g.DrawString(overlay
-                ? "Thick: Hardy Z(t) colored by its slope Z′.  Thin: first derivative Z′(t) colored by its own slope Z″.  ◇ = Z′ = 0 (turning point of Z)."
-                : "Hardy Z(t) colored by its on-screen slope Z′.  Turn on the Z′ overlay to draw the first derivative and its slope colors.", body, muted, left, 60);
+                ? "Thick: selected F colored by F′. Thin: F′ colored by F″. Gray: original Hardy Z. ◇ = F′ = 0 (turning point of F)."
+                : "Selected F colored by F′. Gray: original Hardy Z for comparison. Turn on the derivative overlay to compare F′ and its slope colors.", body, muted, left, 60);
             g.DrawRectangle(frame, left, plotTop, right - left, plotBottom - plotTop);
             g.DrawLine(frame, left, Y(0), right, Y(0));
             foreach (double v in new[] { -yLimit / 1.08, 0, yLimit / 1.08 })
@@ -203,6 +215,12 @@ namespace Graphics
                 g.DrawString(label, small, muted, X(t) - size.Width / 2, plotBottom + 6);
             }
 
+            if (zetaOffset != 0)
+            {
+                using var baselinePen = new Pen(Color.FromArgb(110, 150, 165, 185), 1.2f);
+                for (int i = 1; i <= samples; i++)
+                    g.DrawLine(baselinePen, X(ts[i - 1]), Y(baseline[i - 1]), X(ts[i]), Y(baseline[i]));
+            }
             if (overlay)
                 for (int i = 1; i <= samples; i++)
                 {
@@ -223,7 +241,7 @@ namespace Graphics
                 using var turnPen = new Pen(Color.FromArgb(255, 214, 92), 1.5f);
                 foreach (double turn in a.Turns)
                 {
-                    float x = X(turn), y = Y(Z(turn));
+                    float x = X(turn), y = Y(Z(turn, zetaOffset));
                     g.DrawPolygon(turnPen, new[] { new PointF(x, y - 6), new PointF(x + 6, y), new PointF(x, y + 6), new PointF(x - 6, y) });
                 }
                 using var alert = new Pen(Color.FromArgb(255, 90, 90), 2f) { DashStyle = DashStyle.Dash };
@@ -235,7 +253,7 @@ namespace Graphics
 
             // Slope-color strips: each column is the hue a curve has at that t.
             int rows = overlay ? 2 : 1;
-            string[] names = { "Z slope", "Z′ slope" };
+            string[] names = { "F slope", "F′ slope" };
             for (int row = 0; row < rows; row++)
             {
                 int top = stripTop + row * (stripHeight + stripGap);
@@ -251,13 +269,21 @@ namespace Graphics
             }
             int legendTop = stripTop + rows * (stripHeight + stripGap) + 6;
             string summary = FormattableString.Invariant(
-                $"{a.Zeros.Count} zeros (white ticks), {a.Turns.Count} turns, smallest |Z′| at a zero {(a.ZeroSlopes.Count == 0 ? double.NaN : a.ZeroSlopes.Min(Math.Abs)):G3}, ")
-                + FormattableString.Invariant($"{a.CrowdedGaps.Count} gaps with extra turns (red box), {a.NearMisses.Count} turns with |Z| < 0.25 (red ring).");
+                $"{a.Zeros.Count} zeros (white ticks), {a.Turns.Count} turns, smallest |F′| at a zero {(a.ZeroSlopes.Count == 0 ? double.NaN : a.ZeroSlopes.Min(Math.Abs)):G3}, ")
+                + FormattableString.Invariant($"{a.CrowdedGaps.Count} gaps with extra turns (red box), {a.NearMisses.Count} turns with |F| < 0.25 (red ring).");
             g.DrawString(summary, body, ink, left, legendTop);
-            g.DrawString("Hue = slope on screen: flat red, rising yellow/green, vertical cyan, falling blue/violet. Floating-point exploration; not an RH proof.",
+            g.DrawString("Hue = on-screen slope: flat red, rising yellow/green, vertical cyan, falling blue/violet. Floating-point exploration; not an RH proof.",
                 small, muted, left, legendTop + 26);
             return image;
         }
+
+        private static string FunctionName(double offset) => offset switch
+        {
+            0 => "Z(t)",
+            1 => "F₁(t) = Re(e^(iθ)(ζ+1))",
+            _ when offset == Math.PI => "Fπ(t) = Re(e^(iθ)(ζ+π))",
+            _ => $"F{offset.ToString("G5", CultureInfo.InvariantCulture)}(t)"
+        };
 
         // produces: graph.riemann.critical_line.export
         internal static void Export(string pngPath, Frame frame)

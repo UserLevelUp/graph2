@@ -12,7 +12,8 @@ namespace Graphics
         private readonly PictureBox picture = new PictureBox { Dock = DockStyle.Fill, SizeMode = PictureBoxSizeMode.Zoom, BackColor = Color.FromArgb(14, 19, 29) };
         private readonly NumericUpDown lower = Number(10);
         private readonly NumericUpDown upper = Number(50);
-        private readonly CheckBox overlay = new CheckBox { Text = "Show Z′ (first derivative) overlay", AutoSize = true, Margin = new Padding(12, 6, 3, 0) };
+        private readonly ComboBox shift = new ComboBox { DropDownStyle = ComboBoxStyle.DropDownList, Width = 160 };
+        private readonly CheckBox overlay = new CheckBox { Text = "Show F′ (first derivative) overlay", AutoSize = true, Margin = new Padding(12, 6, 3, 0) };
         private readonly Button save = new Button { Text = "Save image + report", AutoSize = true, Enabled = false };
         private readonly Label status = new Label { Dock = DockStyle.Fill, AutoEllipsis = true, Padding = new Padding(10, 5, 10, 0) };
         private ZetaCriticalLine.Frame displayed;
@@ -35,6 +36,8 @@ namespace Graphics
             void Label(string text) => controls.Controls.Add(new Label { Text = text, AutoSize = true, Margin = new Padding(7, 7, 2, 0) });
             Label("Height t from"); controls.Controls.Add(lower);
             Label("to"); controls.Controls.Add(upper);
+            Label("Function"); shift.Items.AddRange(new object[] { "Z (no shift)", "ζ + 1", "ζ + π" });
+            shift.SelectedIndex = 0; controls.Controls.Add(shift);
             controls.Controls.Add(overlay);
             void Preset(string title, decimal min, decimal max)
             {
@@ -47,6 +50,7 @@ namespace Graphics
             layout.Controls.Add(controls, 0, 0); layout.Controls.Add(picture, 0, 1); layout.Controls.Add(status, 0, 2);
             Controls.Add(layout);
             lower.ValueChanged += (_, __) => RequestRender(); upper.ValueChanged += (_, __) => RequestRender();
+            shift.SelectedIndexChanged += (_, __) => RequestRender();
             overlay.CheckedChanged += (_, __) => RequestRender();
             save.Click += (_, __) => SaveFrame();
             Shown += (_, __) => RequestRender();
@@ -76,9 +80,10 @@ namespace Graphics
                     int version = requestedVersion;
                     double min = (double)lower.Value, max = (double)upper.Value;
                     bool show = overlay.Checked;
+                    double offset = shift.SelectedIndex switch { 1 => 1, 2 => Math.PI, _ => 0 };
                     if (max <= min) { status.Text = "Choose an upper height greater than the lower height."; displayedVersion = version; return; }
-                    status.Text = "Scanning Z and Z′ along σ = ½…";
-                    var frame = await Task.Run(() => ZetaCriticalLine.Compute(min, max, show));
+                    status.Text = "Scanning selected function and its derivative along σ = ½…";
+                    var frame = await Task.Run(() => ZetaCriticalLine.Compute(min, max, show, offset));
                     if (IsDisposed || Disposing) { frame.Dispose(); return; }
                     if (version != requestedVersion) { frame.Dispose(); continue; }
                     var old = displayed;

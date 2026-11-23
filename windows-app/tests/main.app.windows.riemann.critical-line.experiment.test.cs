@@ -20,12 +20,29 @@ namespace Graphics
             {
                 double difference = (ZetaCriticalLine.Z(t + h) - ZetaCriticalLine.Z(t - h)) / (2 * h);
                 SlopeColorTests.Check(Math.Abs(ZetaCriticalLine.ZPrime(t) - difference) < 1e-6, "Analytic Z′ matches a central difference.");
+                foreach (double offset in new[] { 1.0, Math.PI })
+                {
+                    difference = (ZetaCriticalLine.Z(t + h, offset) - ZetaCriticalLine.Z(t - h, offset)) / (2 * h);
+                    SlopeColorTests.Check(Math.Abs(ZetaCriticalLine.ZPrime(t, offset) - difference) < 1e-6,
+                        "Shifted Hardy-function derivative matches a central difference.");
+                    SlopeColorTests.Check(Math.Abs(ZetaCriticalLine.Z(t, offset) -
+                        (ZetaCriticalLine.Z(t) + offset * Math.Cos(ZetaCriticalLine.Theta(t)))) < 1e-12,
+                        "Adding a constant before phase rotation adds c cos(theta) to Hardy Z.");
+                }
             }
 
             for (int i = 0; i + 1 < analysis.Zeros.Count; i++)
                 SlopeColorTests.Check(analysis.Turns.Any(t => t > analysis.Zeros[i] && t < analysis.Zeros[i + 1]),
                     "Each pair of consecutive zeros encloses a Z′ turning point.");
             SlopeColorTests.Check(analysis.ZeroSlopes.All(s => Math.Abs(s) > 0.1), "Zeros in [10, 50] are simple crossings.");
+            foreach (double offset in new[] { 1.0, Math.PI })
+            {
+                var shifted = ZetaCriticalLine.Analyze(10, 50, offset);
+                SlopeColorTests.Check(shifted.Zeros.Count > 0 && shifted.Turns.Count > 0,
+                    "Each shifted function has zeros and turning points in the comparison window.");
+                SlopeColorTests.Check(shifted.Zeros.All(t => Math.Abs(ZetaCriticalLine.Z(t, offset)) < 1e-9),
+                    "Reported shifted zeros solve the selected function.");
+            }
 
             using var plain = ZetaCriticalLine.Compute(12, 17, false);
             using var overlaid = ZetaCriticalLine.Compute(12, 17, true);
@@ -35,6 +52,7 @@ namespace Graphics
                     if (plain.Image.GetPixel(x, y).ToArgb() != overlaid.Image.GetPixel(x, y).ToArgb()) changed++;
             SlopeColorTests.Check(changed > 100, "Turning on the overlay draws the Z′ curve.");
             SlopeColorTests.Throws<ArgumentOutOfRangeException>(() => ZetaCriticalLine.Z(5), "Heights below the supported range are rejected.");
+            SlopeColorTests.Throws<ArgumentOutOfRangeException>(() => ZetaCriticalLine.Z(20, double.NaN), "Non-finite shifts are rejected.");
         }
     }
 }
