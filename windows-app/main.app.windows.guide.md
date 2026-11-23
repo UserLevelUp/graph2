@@ -6,7 +6,7 @@ at commit `dd41a2377a831490bcd20b6c3799097549e2ce5b`. The original MIT
 license is in `main.app.windows.license.txt`.
 
 Open `main.app.windows.solution.slnx` in Visual Studio with the .NET desktop
-development workload, or run from the repository root with the .NET 10 SDK:
+development workload, or run from the repository root with the .NET 11 SDK:
 
 ```powershell
 dotnet run --project .\windows-app\main.app.windows.winforms.csproj
