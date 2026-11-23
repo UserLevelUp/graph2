@@ -68,6 +68,10 @@ namespace Graphics
             var continuation = new Button { Text = "Zeta continuation lab", AutoSize = true, Margin = Padding.Empty };
             continuation.Click += (sender, args) => { using var lab = new ZetaContinuationForm(); lab.ShowDialog(this); };
             zetaButtons.Controls.Add(continuation);
+            continuation.Margin = new Padding(0, 0, 0, spacing);
+            var criticalLine = new Button { Text = "Critical line slopes", AutoSize = true, Margin = Padding.Empty };
+            criticalLine.Click += (sender, args) => { using var lab = new ZetaCriticalLineForm(); lab.ShowDialog(this); };
+            zetaButtons.Controls.Add(criticalLine);
             panel1.Controls.Add(zetaButtons);
         }
 

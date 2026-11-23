@@ -89,6 +89,15 @@ namespace Graphics
                 ZetaSwitchExperiment.Export(args[1], frame);
                 return;
             }
+            // produces: graph.riemann.critical_line.export
+            if ((args.Length == 2 || args.Length == 5) && args[0] == "--critical-line")
+            {
+                double Parse(int i) => double.Parse(args[i], System.Globalization.CultureInfo.InvariantCulture);
+                using var frame = args.Length == 2 ? ZetaCriticalLine.Compute(10, 50, true)
+                    : ZetaCriticalLine.Compute(Parse(2), Parse(3), bool.Parse(args[4]));
+                ZetaCriticalLine.Export(args[1], frame);
+                return;
+            }
             if (args.Length == 2 && args[0] == "--verify-switch")
             {
                 System.IO.File.WriteAllText(args[1], ZetaSwitchExperiment.Verify());
@@ -150,6 +159,7 @@ namespace Graphics
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(args.Length == 1 && args[0] == "--continuation-lab" ? (Form)new ZetaContinuationForm()
                 : args.Length == 1 && args[0] == "--switch-lab" ? (Form)new ZetaSwitchForm()
+                : args.Length == 1 && args[0] == "--critical-line-lab" ? (Form)new ZetaCriticalLineForm()
                 : args.Length == 1 && args[0] == "--zero-lab" ? (Form)new ZeroMotionForm()
                 : args.Length == 1 && args[0] == "--prime-lab" ? (Form)new PrimePhaseForm()
                 : args.Length == 1 && args[0] == "--prime-quadrant-lab" ? (Form)new PrimeQuadrantPhaseForm() : new GraphForm());

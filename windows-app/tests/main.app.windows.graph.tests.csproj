@@ -8,5 +8,7 @@
     <Compile Include="..\main.app.windows.graph.slope-color.cs" Link="main.app.windows.graph.slope-color.cs" />
     <Compile Include="..\main.app.windows.graph.demo.cs" Link="main.app.windows.graph.demo.cs" />
     <Compile Include="..\main.app.windows.graph.surface.cs" Link="main.app.windows.graph.surface.cs" />
+    <Compile Include="..\main.app.windows.riemann.switch.experiment.cs" Link="main.app.windows.riemann.switch.experiment.cs" />
+    <Compile Include="..\main.app.windows.riemann.critical-line.experiment.cs" Link="main.app.windows.riemann.critical-line.experiment.cs" />
   </ItemGroup>
 </Project>
