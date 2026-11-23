@@ -1,5 +1,6 @@
 using System;
 using System.Linq;
+using System.Numerics;
 
 namespace Graphics
 {
@@ -51,6 +52,54 @@ namespace Graphics
                 for (int x = 90; x < 1570; x += 3)
                     if (plain.Image.GetPixel(x, y).ToArgb() != overlaid.Image.GetPixel(x, y).ToArgb()) changed++;
             SlopeColorTests.Check(changed > 100, "Turning on the overlay draws the Z′ curve.");
+
+            using var primeGuides = ZetaCriticalLine.Compute(12, 17, false, showPrimes: true);
+            SlopeColorTests.Check(primeGuides.Analysis.PrimeHeights.SequenceEqual(new[] { 13, 17 })
+                && primeGuides.Analysis.Zeros.SequenceEqual(plain.Analysis.Zeros),
+                "Prime guides include an exact prime endpoint, exclude composites, and do not change the scan.");
+            int guidePixels = Enumerable.Range(140, 400).Count(y =>
+                primeGuides.Image.GetPixel(386, y).ToArgb() != plain.Image.GetPixel(386, y).ToArgb());
+            SlopeColorTests.Check(guidePixels > 40, "Enabling the overlay draws a guide at the plotted position of t=13.");
+            using var noPrimes = ZetaCriticalLine.Compute(13.01, 16.99, false, showPrimes: true);
+            SlopeColorTests.Check(noPrimes.Analysis.PrimeHeights.Length == 0,
+                "A fractional range excludes primes just outside its bounds.");
+
+            using var comparison = ZetaCriticalLine.Compute(12, 17, true, 0, true);
+            SlopeColorTests.Check(comparison.Analysis.Zeros.SequenceEqual(overlaid.Analysis.Zeros)
+                && comparison.Analysis.Turns.SequenceEqual(overlaid.Analysis.Turns),
+                "Output scaling preserves the original crossings and turns.");
+            SlopeColorTests.Check(comparison.Analysis.UnitCrossings.Count > 0, "The F=1 crossing is found.");
+            double firstUnit = comparison.Analysis.UnitCrossings[0], unitValue = ZetaCriticalLine.Z(firstUnit);
+            SlopeColorTests.Check(Math.Abs(unitValue - 1) < 1e-10
+                && Math.Abs(unitValue / 2 - 0.5) < 1e-10 && Math.Abs(2 * unitValue - 2) < 1e-10,
+                "The marked F=1 crossing gives 0.5 and 2 on the scaled curves.");
+            SlopeColorTests.Check(comparison.Report.Contains("F/2=") && comparison.Report.Contains("2F="),
+                "The comparison report includes the scaled values.");
+
+            const int samples = 1480, sampleIndex = 888;
+            double max = 0;
+            for (int i = 0; i <= samples; i++)
+            {
+                double t = 12 + 5.0 * i / samples;
+                max = Math.Max(max, Math.Max(Math.Abs(ZetaCriticalLine.Z(t)), Math.Abs(ZetaCriticalLine.ZPrime(t))));
+            }
+            double pixelsPerT = samples / 5.0, pixelsPerUnit = 490 / (2 * (2 * max * 1.08));
+            double sampleT = 12 + 5.0 * sampleIndex / samples;
+            double derivative = ZetaCriticalLine.ZPrime(sampleT);
+            int halfColor = SlopeColorTests.ColorOf(pixelsPerT, -0.5 * derivative * pixelsPerUnit).ToArgb();
+            int doubleColor = SlopeColorTests.ColorOf(pixelsPerT, -2 * derivative * pixelsPerUnit).ToArgb();
+            SlopeColorTests.Check(halfColor != doubleColor
+                && comparison.Image.GetPixel(90 + sampleIndex, 650 + 12).ToArgb() == halfColor
+                && comparison.Image.GetPixel(90 + sampleIndex, 650 + 2 * 36 + 12).ToArgb() == doubleColor,
+                "Both scaled slope strips use their own derivatives on common axes.");
+
+            var shiftedComparison = ZetaCriticalLine.Analyze(12, 17, 1, true);
+            SlopeColorTests.Check(shiftedComparison.UnitCrossings.Any(t => Math.Abs(ZetaCriticalLine.Z(t, 1) - 1) < 1e-10),
+                "The F=1 crossing uses the selected shifted function.");
+            double shiftedCrossing = shiftedComparison.Zeros[0];
+            SlopeColorTests.Check((ZetaSwitchExperiment.Evaluate(new Complex(0.5, shiftedCrossing)) + Complex.One).Magnitude > 0.01
+                && ZetaCriticalLine.Report(shiftedComparison, false).Contains("F=0 does not imply ζ+c=0"),
+                "A shifted projection crossing is not presented as a complex zeta zero.");
             SlopeColorTests.Throws<ArgumentOutOfRangeException>(() => ZetaCriticalLine.Z(5), "Heights below the supported range are rejected.");
             SlopeColorTests.Throws<ArgumentOutOfRangeException>(() => ZetaCriticalLine.Z(20, double.NaN), "Non-finite shifts are rejected.");
         }

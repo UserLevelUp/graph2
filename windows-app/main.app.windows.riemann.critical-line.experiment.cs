@@ -27,9 +27,12 @@ namespace Graphics
         {
             internal double MinT, MaxT;
             internal double ZetaOffset;
+            internal bool CompareScales;
+            internal int[] PrimeHeights = Array.Empty<int>();
             internal List<double> Zeros = new List<double>();
             internal List<double> ZeroSlopes = new List<double>();
             internal List<double> Turns = new List<double>();
+            internal List<double> UnitCrossings = new List<double>();
             internal List<(double Left, double Right, int Turns)> CrowdedGaps = new List<(double, double, int)>();
             internal List<double> NearMisses = new List<double>();
         }
@@ -90,10 +93,11 @@ namespace Graphics
             var roots = new List<double>();
             int steps = (int)Math.Ceiling((maxT - minT) / ScanStep);
             double previousT = minT, previous = f(minT);
+            if (!double.IsFinite(previous)) throw new ArithmeticException("Non-finite function value.");
             for (int i = 1; i <= steps; i++)
             {
                 double t = Math.Min(maxT, minT + i * ScanStep), value = f(t);
-                if (!double.IsFinite(value)) throw new ArithmeticException("Non-finite Hardy Z value.");
+                if (!double.IsFinite(value)) throw new ArithmeticException("Non-finite function value.");
                 if (previous == 0) roots.Add(previousT);
                 else if (Math.Sign(previous) == -Math.Sign(value))
                 {
@@ -107,20 +111,22 @@ namespace Graphics
                 }
                 previousT = t; previous = value;
             }
+            if (previous == 0) roots.Add(previousT);
             return roots;
         }
 
-        internal static Analysis Analyze(double minT, double maxT, double zetaOffset = 0)
+        internal static Analysis Analyze(double minT, double maxT, double zetaOffset = 0, bool compareScales = false)
         {
             CheckHeight(minT); CheckHeight(maxT);
             if (maxT <= minT) throw new ArgumentOutOfRangeException(nameof(maxT), "Upper height must exceed lower height.");
             if (!double.IsFinite(zetaOffset)) throw new ArgumentOutOfRangeException(nameof(zetaOffset));
-            var analysis = new Analysis { MinT = minT, MaxT = maxT, ZetaOffset = zetaOffset };
+            var analysis = new Analysis { MinT = minT, MaxT = maxT, ZetaOffset = zetaOffset, CompareScales = compareScales };
             double Function(double t) => Z(t, zetaOffset);
             double Derivative(double t) => ZPrime(t, zetaOffset);
             analysis.Zeros = SignChanges(Function, minT, maxT);
             analysis.ZeroSlopes = analysis.Zeros.Select(Derivative).ToList();
             analysis.Turns = SignChanges(Derivative, minT, maxT);
+            if (compareScales) analysis.UnitCrossings = SignChanges(t => Function(t) - 1, minT, maxT);
             for (int i = 0; i + 1 < analysis.Zeros.Count; i++)
             {
                 double left = analysis.Zeros[i], right = analysis.Zeros[i + 1];
@@ -134,9 +140,12 @@ namespace Graphics
         }
 
         // defines: graph.riemann.critical_line.render
-        internal static Frame Compute(double minT, double maxT, bool overlay, double zetaOffset = 0)
+        internal static Frame Compute(double minT, double maxT, bool overlay, double zetaOffset = 0,
+            bool compareScales = false, bool showPrimes = false)
         {
-            Analysis analysis = Analyze(minT, maxT, zetaOffset);
+            Analysis analysis = Analyze(minT, maxT, zetaOffset, compareScales);
+            if (showPrimes)
+                analysis.PrimeHeights = PrimePhaseExperiment.Primes((int)Math.Floor(maxT)).Where(p => p >= minT).ToArray();
             Bitmap image = Render(analysis, overlay);
             return new Frame(image, Report(analysis, overlay), analysis, overlay);
         }
@@ -145,25 +154,39 @@ namespace Graphics
         {
             var text = new StringBuilder();
             string functionName = FunctionName(a.ZetaOffset);
-            text.AppendLine(FormattableString.Invariant($"Critical line t = {a.MinT:G6} … {a.MaxT:G6}: {a.Zeros.Count} {functionName} sign changes, {a.Turns.Count} derivative sign changes. F′ overlay {(overlay ? "on" : "off")}."));
+            text.AppendLine(FormattableString.Invariant($"Critical line t = {a.MinT:G6} … {a.MaxT:G6}: {a.Zeros.Count} F=0 sign changes for {functionName}, {a.Turns.Count} derivative sign changes. F′ overlay {(overlay ? "on" : "off")}."));
             double minSlope = a.ZeroSlopes.Count == 0 ? double.NaN : a.ZeroSlopes.Min(Math.Abs);
-            text.AppendLine(FormattableString.Invariant($"Smallest absolute derivative at a zero: {minSlope:G4}. Gaps with other than one turn: {a.CrowdedGaps.Count}. Turns with |F| < 0.25: {a.NearMisses.Count}."));
+            text.AppendLine(FormattableString.Invariant($"Smallest absolute derivative at an F=0 crossing: {minSlope:G4}. Gaps with other than one turn: {a.CrowdedGaps.Count}. Turns with |F| < 0.25: {a.NearMisses.Count}."));
+            if (a.CompareScales)
+            {
+                if (a.UnitCrossings.Count > 0)
+                {
+                    double t = a.UnitCrossings[0], value = Z(t, a.ZetaOffset);
+                    text.AppendLine(FormattableString.Invariant($"First sampled F=1 crossing: t={t:F9}, F={value:F9}, F/2={value / 2:F9}, 2F={2 * value:F9}."));
+                }
+                else text.AppendLine("No F=1 sign crossing found in this window.");
+                text.AppendLine("F/2 and 2F use the same axes; nonzero output scaling preserves F=0 crossings and turning points. F=1 is not necessarily ζ=1.");
+            }
             for (int i = 0; i < a.Zeros.Count; i++)
-                text.AppendLine(FormattableString.Invariant($"zero {i + 1}: t={a.Zeros[i]:F9}, F′={a.ZeroSlopes[i]:+0.0000;-0.0000}"));
+                text.AppendLine(FormattableString.Invariant($"F=0 crossing {i + 1}: t={a.Zeros[i]:F9}, F′={a.ZeroSlopes[i]:+0.0000;-0.0000}"));
             foreach (var gap in a.CrowdedGaps)
                 text.AppendLine(FormattableString.Invariant($"crowded gap: t={gap.Left:F4} … {gap.Right:F4} has {gap.Turns} turns"));
             foreach (double turn in a.NearMisses)
                 text.AppendLine(FormattableString.Invariant($"near miss: F′=0 at t={turn:F6} where F={Z(turn, a.ZetaOffset):+0.0000;-0.0000}"));
-            text.Append("F_c(t)=Re(e^(iθ(t))(ζ(1/2+it)+c)); c is added to ζ before rotation. Sampled floating-point Euler–Maclaurin values every 0.005; not a certified zero count or an RH proof.");
+            if (a.PrimeHeights.Length > 0)
+                text.AppendLine($"Integer prime heights (reference guides only): {string.Join(", ", a.PrimeHeights)}.");
+            text.Append("F_c(t)=Re(e^(iθ(t))(ζ(1/2+it)+c)); c is added to ζ before rotation. For c≠0, F=0 does not imply ζ+c=0. Sampled floating-point Euler–Maclaurin values every 0.005; not a certified count or an RH proof.");
             return text.ToString();
         }
 
         private static Bitmap Render(Analysis a, bool overlay)
         {
             const int width = 1600, height = 900, left = 90, right = 1570;
-            const int plotTop = 110, plotBottom = 600, stripTop = 650, stripHeight = 46, stripGap = 22;
+            const int plotTop = 110, plotBottom = 600, stripTop = 650;
             double minT = a.MinT, maxT = a.MaxT;
             double zetaOffset = a.ZetaOffset;
+            bool compareScales = a.CompareScales;
+            int stripHeight = compareScales ? 24 : 46, stripGap = compareScales ? 12 : 22;
             int samples = right - left;
             var ts = new double[samples + 1];
             var z = new double[samples + 1];
@@ -175,8 +198,9 @@ namespace Graphics
                 z[i] = Z(ts[i], zetaOffset); zp[i] = ZPrime(ts[i], zetaOffset); zpp[i] = ZSecond(ts[i], zetaOffset);
             }
             double[] baseline = zetaOffset == 0 ? z : ts.Select(t => Z(t)).ToArray();
-            // One shared scale for both curves, so toggling the overlay never recolors Z.
-            double yLimit = Math.Max(Math.Max(z.Max(Math.Abs), zp.Max(Math.Abs)), baseline.Max(Math.Abs)) * 1.08;
+            double multiplier = compareScales ? 2 : 1;
+            double yLimit = Math.Max(Math.Max(multiplier * z.Max(Math.Abs), multiplier * zp.Max(Math.Abs)), baseline.Max(Math.Abs)) * 1.08;
+            if (!double.IsFinite(yLimit) || yLimit <= 0) throw new ArithmeticException("Unable to scale the critical-line plot.");
             double pixelsPerT = (right - left) / (maxT - minT);
             double pixelsPerUnit = (plotBottom - plotTop) / (2 * yLimit);
             float X(double t) => (float)(left + (t - minT) * pixelsPerT);
@@ -196,9 +220,17 @@ namespace Graphics
             using var frame = new Pen(Color.FromArgb(83, 99, 123));
             string functionName = FunctionName(zetaOffset);
             g.DrawString(FormattableString.Invariant($"Critical line σ = ½,  {functionName},  t = {minT:G6} … {maxT:G6}"), title, ink, left, 18);
-            g.DrawString(overlay
-                ? "Thick: selected F colored by F′. Thin: F′ colored by F″. Gray: original Hardy Z. ◇ = F′ = 0 (turning point of F)."
-                : "Selected F colored by F′. Gray: original Hardy Z for comparison. Turn on the derivative overlay to compare F′ and its slope colors.", body, muted, left, 60);
+            if (compareScales)
+            {
+                g.DrawString("Solid: F. Dashed: F/2. Dotted: 2F. All use the same axes and slope-color rule.", body, muted, left, 57);
+                g.DrawString((overlay ? "Thin: F′ colored by F″. " : "") +
+                    (zetaOffset != 0 ? "Gray: original Hardy Z. F=0 is a projection crossing, not necessarily ζ+c=0." : "F is Hardy Z; scaling changes output, not the input σ."),
+                    small, muted, left, 80);
+            }
+            else
+                g.DrawString(overlay
+                    ? "Thick: selected F colored by F′. Thin: F′ colored by F″. Gray: original Hardy Z. ◇ = F′ = 0 (turning point of F)."
+                    : "Selected F colored by F′. Gray: original Hardy Z for comparison. Turn on the derivative overlay to compare F′ and its slope colors.", body, muted, left, 60);
             g.DrawRectangle(frame, left, plotTop, right - left, plotBottom - plotTop);
             g.DrawLine(frame, left, Y(0), right, Y(0));
             foreach (double v in new[] { -yLimit / 1.08, 0, yLimit / 1.08 })
@@ -215,27 +247,61 @@ namespace Graphics
                 g.DrawString(label, small, muted, X(t) - size.Width / 2, plotBottom + 6);
             }
 
+            if (compareScales && a.UnitCrossings.Count > 0)
+            {
+                using var guide = new Pen(Color.FromArgb(120, 55, 230, 245)) { DashStyle = DashStyle.Dash };
+                float x = X(a.UnitCrossings[0]);
+                g.DrawLine(guide, x, plotTop, x, plotBottom);
+            }
+            if (a.PrimeHeights.Length > 0)
+            {
+                using var primeGuide = new Pen(Color.FromArgb(95, 155, 175, 200)) { DashStyle = DashStyle.Dot };
+                using var primeTick = new Pen(Color.FromArgb(165, 185, 210));
+                foreach (int prime in a.PrimeHeights)
+                {
+                    float x = X(prime), axis = Y(0);
+                    g.DrawLine(primeGuide, x, plotTop, x, plotBottom);
+                    g.DrawLine(primeTick, x, axis - 4, x, axis + 4);
+                    string label = prime.ToString(CultureInfo.InvariantCulture);
+                    float labelWidth = g.MeasureString(label, small).Width;
+                    float labelX = Math.Clamp(x - labelWidth / 2, left, right - labelWidth);
+                    g.DrawString(label, small, muted, labelX, plotTop + 1);
+                }
+            }
             if (zetaOffset != 0)
             {
                 using var baselinePen = new Pen(Color.FromArgb(110, 150, 165, 185), 1.2f);
                 for (int i = 1; i <= samples; i++)
                     g.DrawLine(baselinePen, X(ts[i - 1]), Y(baseline[i - 1]), X(ts[i]), Y(baseline[i]));
             }
-            if (overlay)
+            void DrawCurve(double[] values, double[] derivatives, double factor, float thickness, int period = 1, int visible = 1)
+            {
                 for (int i = 1; i <= samples; i++)
                 {
-                    using var pen = new Pen(Slope(zpp[i]), 1.4f);
-                    g.DrawLine(pen, X(ts[i - 1]), Y(zp[i - 1]), X(ts[i]), Y(zp[i]));
+                    if ((i - 1) % period >= visible) continue;
+                    using var pen = new Pen(Slope(factor * derivatives[i]), thickness);
+                    g.DrawLine(pen, X(ts[i - 1]), Y(factor * values[i - 1]), X(ts[i]), Y(factor * values[i]));
                 }
-            for (int i = 1; i <= samples; i++)
-            {
-                using var pen = new Pen(Slope(zp[i]), 3f);
-                g.DrawLine(pen, X(ts[i - 1]), Y(z[i - 1]), X(ts[i]), Y(z[i]));
             }
+            if (overlay)
+                DrawCurve(zp, zpp, 1, 1.4f);
+            if (compareScales)
+            {
+                DrawCurve(z, zp, 2, 2.2f, 8, 3);
+                DrawCurve(z, zp, 0.5, 2.2f, 15, 10);
+            }
+            DrawCurve(z, zp, 1, 3f);
             using var ring = new Pen(Color.White, 1.5f);
             using var dark = new SolidBrush(Background);
             foreach (double zero in a.Zeros)
             { g.FillEllipse(dark, X(zero) - 4, Y(0) - 4, 8, 8); g.DrawEllipse(ring, X(zero) - 4, Y(0) - 4, 8, 8); }
+            if (compareScales && a.UnitCrossings.Count > 0)
+            {
+                double t = a.UnitCrossings[0], value = Z(t, zetaOffset);
+                using var unitRing = new Pen(Color.FromArgb(55, 230, 245), 2f);
+                foreach (double factor in new[] { 0.5, 1.0, 2.0 })
+                    g.DrawEllipse(unitRing, X(t) - 5, Y(factor * value) - 5, 10, 10);
+            }
             if (overlay)
             {
                 using var turnPen = new Pen(Color.FromArgb(255, 214, 92), 1.5f);
@@ -248,32 +314,55 @@ namespace Graphics
                 foreach (var gap in a.CrowdedGaps)
                     g.DrawRectangle(alert, X(gap.Left), plotTop + 2, X(gap.Right) - X(gap.Left), plotBottom - plotTop - 4);
                 foreach (double turn in a.NearMisses)
-                    g.DrawEllipse(alert, X(turn) - 11, Y(Z(turn)) - 11, 22, 22);
+                    g.DrawEllipse(alert, X(turn) - 11, Y(Z(turn, zetaOffset)) - 11, 22, 22);
             }
 
-            // Slope-color strips: each column is the hue a curve has at that t.
-            int rows = overlay ? 2 : 1;
-            string[] names = { "F slope", "F′ slope" };
-            for (int row = 0; row < rows; row++)
+            var strips = new List<(string Name, double[] Derivatives, double Factor)>();
+            if (compareScales) strips.Add(("F/2 slope", zp, 0.5));
+            strips.Add(("F slope", zp, 1));
+            if (compareScales) strips.Add(("2F slope", zp, 2));
+            if (overlay) strips.Add(("F′ slope", zpp, 1));
+            for (int row = 0; row < strips.Count; row++)
             {
                 int top = stripTop + row * (stripHeight + stripGap);
+                if (compareScales) g.SmoothingMode = SmoothingMode.None;
                 for (int i = 0; i < samples; i++)
                 {
-                    using var pen = new Pen(Slope(row == 0 ? zp[i] : zpp[i]));
-                    g.DrawLine(pen, left + i, top, left + i, top + stripHeight);
+                    Color color = Slope(strips[row].Factor * strips[row].Derivatives[i]);
+                    if (compareScales)
+                    {
+                        using var brush = new SolidBrush(color);
+                        g.FillRectangle(brush, left + i, top, 1, stripHeight);
+                    }
+                    else
+                    {
+                        using var pen = new Pen(color);
+                        g.DrawLine(pen, left + i, top, left + i, top + stripHeight);
+                    }
                 }
+                if (compareScales) g.SmoothingMode = SmoothingMode.AntiAlias;
                 g.DrawRectangle(frame, left, top, right - left, stripHeight);
-                g.DrawString(names[row], small, muted, 12, top + stripHeight / 2 - 8);
+                g.DrawString(strips[row].Name, small, muted, 12, top + stripHeight / 2 - 8);
                 foreach (double zero in a.Zeros)
                     g.DrawLine(Pens.White, X(zero), top + stripHeight - 8, X(zero), top + stripHeight);
             }
-            int legendTop = stripTop + rows * (stripHeight + stripGap) + 6;
+            int legendTop = stripTop + strips.Count * (stripHeight + stripGap) + 6;
             string summary = FormattableString.Invariant(
-                $"{a.Zeros.Count} zeros (white ticks), {a.Turns.Count} turns, smallest |F′| at a zero {(a.ZeroSlopes.Count == 0 ? double.NaN : a.ZeroSlopes.Min(Math.Abs)):G3}, ")
-                + FormattableString.Invariant($"{a.CrowdedGaps.Count} gaps with extra turns (red box), {a.NearMisses.Count} turns with |F| < 0.25 (red ring).");
+                $"{a.Zeros.Count} F=0 crossings (white ticks), {a.Turns.Count} turns, smallest |F′| at a crossing {(a.ZeroSlopes.Count == 0 ? double.NaN : a.ZeroSlopes.Min(Math.Abs)):G3}, ")
+                + FormattableString.Invariant($"{a.CrowdedGaps.Count} gaps with other than one turn (red box), {a.NearMisses.Count} turns with |F| < 0.25 (red ring).");
             g.DrawString(summary, body, ink, left, legendTop);
+            if (compareScales)
+            {
+                string unit = a.UnitCrossings.Count > 0
+                    ? FormattableString.Invariant($"Cyan at t ≈ {a.UnitCrossings[0]:F4}: F=1, F/2=0.5, 2F=2. F=1 does not necessarily mean ζ=1.")
+                    : "No F=1 sign crossing found in this window.";
+                g.DrawString(unit, small, muted, left, legendTop + 26);
+            }
             g.DrawString("Hue = on-screen slope: flat red, rising yellow/green, vertical cyan, falling blue/violet. Floating-point exploration; not an RH proof.",
-                small, muted, left, legendTop + 26);
+                small, muted, left, legendTop + (compareScales ? 47 : 26));
+            if (a.PrimeHeights.Length > 0)
+                g.DrawString("Gray dotted guides: integer prime t values (visual references only).", small, muted,
+                    left, legendTop + (compareScales ? 66 : 45));
             return image;
         }
 

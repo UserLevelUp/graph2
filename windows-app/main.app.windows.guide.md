@@ -13,7 +13,38 @@ dotnet run --project .\windows-app\main.app.windows.winforms.csproj
 ```
 
 Add `-- --prime-lab`, `-- --prime-quadrant-lab`, `-- --zero-lab`,
-`-- --switch-lab`, or `-- --continuation-lab` to open a specific lab.
+`-- --switch-lab`, `-- --continuation-lab`, or `-- --critical-line-lab`
+to open a specific lab.
+
+## Critical-line output scaling
+
+The **Critical line slopes** lab plots the real projection
+`F(t) = Re(exp(i*theta(t)) * (zeta(1/2 + i*t) + c))`, with `c` set to 0,
+1, or pi. **Compare F/2 and 2F** overlays all three output scales on the
+same axes and adds separate slope-color strips. The first detected `F=1`
+crossing is marked on each curve: `F/2=0.5` and `2F=2` there. Scaling the
+output by a nonzero constant does not change the `F=0` crossings or
+turning points; it can change slope colors on fixed axes.
+
+The critical-line `1/2` is the real part of the input, not a required
+output value. `F=1` need not mean `zeta=1`, and for nonzero `c`, `F=0`
+need not mean `zeta+c=0`. These scans use floating-point values and are
+not certified counts or a proof of the Riemann hypothesis.
+
+To export the comparison without opening the window:
+
+```powershell
+dotnet run --project .\windows-app\main.app.windows.winforms.csproj -c Release -- --critical-line comparison.png 10 50 true 0 true
+```
+
+The final arguments select the height range, derivative overlay, offset
+`c`, and output-scale comparison, respectively. The export writes a PNG
+and a text report.
+
+Enable **Mark primes on t-axis** to add labeled dotted guides at prime
+integer heights in the visible range. For exports, append `true` after the
+output-scale comparison argument. The guides are visual references, not
+zeta zeros or evidence of a prime alignment.
 
 ## Main graph colors
 

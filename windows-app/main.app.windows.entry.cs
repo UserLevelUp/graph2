@@ -90,12 +90,13 @@ namespace Graphics
                 return;
             }
             // produces: graph.riemann.critical_line.export
-            if ((args.Length == 2 || args.Length == 5 || args.Length == 6) && args[0] == "--critical-line")
+            if ((args.Length == 2 || args.Length is >= 5 and <= 8) && args[0] == "--critical-line")
             {
                 double Parse(int i) => double.Parse(args[i], System.Globalization.CultureInfo.InvariantCulture);
                 using var frame = args.Length == 2 ? ZetaCriticalLine.Compute(10, 50, true)
                     : ZetaCriticalLine.Compute(Parse(2), Parse(3), bool.Parse(args[4]),
-                        args.Length == 6 ? Parse(5) : 0);
+                        args.Length >= 6 ? Parse(5) : 0, args.Length >= 7 && bool.Parse(args[6]),
+                        args.Length == 8 && bool.Parse(args[7]));
                 ZetaCriticalLine.Export(args[1], frame);
                 return;
             }
