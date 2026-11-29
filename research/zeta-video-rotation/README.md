@@ -49,7 +49,9 @@ julia --startup-file=no --project=research/zeta-video/math/julia research/zeta-v
 .artifacts/zeta-surface-venv/Scripts/python.exe research/zeta-video-rotation/assemble.py all
 ```
 
-## Outputs ready for YouTube Studio upload
+## Published editorial cut
+
+Watch: https://youtu.be/YTLX0il9wKI
 
 The final editorial cut is produced with `python research/zeta-video-rotation/finish.py`
 using the same environment. It preserves the baseline master, revises two narration

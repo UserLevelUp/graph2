@@ -1,0 +1,51 @@
+{
+  "trace_id": "graph.riemann.video.rotation.production.publish",
+  "finishing_trace_id": "graph.riemann.video.rotation.finishing",
+  "observed_at_utc": "2026-11-29T21:55:51.347259+00:00",
+  "status": "published",
+  "url": "https://youtu.be/YTLX0il9wKI",
+  "video_id": "YTLX0il9wKI",
+  "channel": "User Level Up",
+  "title": "A New Perspective on the Riemann Hypothesis: Zeta in Color, 3D, and Rotation",
+  "visibility": "public",
+  "duration_seconds": 811.9166666666666,
+  "video_sha256": "641b0811cb2a9e17c277045ad2f7363ca4ab58c9af93b073c975675a71136450",
+  "baseline_sha256": "0ac1b224df30c1c984bcafc79882f4a909ead2b336641e4bc9a3ef78b1271838",
+  "caption_sha256": "9e0feeaa0155141eacf2355b50a9d357d4a1423763eb58ab01dff34878712f78",
+  "description_sha256": "5bc523b6fe334b886b7602dad4eaadc52627f7499718767b755774a9caf1bd6d",
+  "thumbnail_sha256": "592c0a27388a575eb4afe2f5fc82c130c0b293abf46bd39472e53f9e6e1ccd69",
+  "screenshot": "research/zeta-video-rotation/release/finished/youtube-published.jpg",
+  "screenshot_sha256": "e2fdf6f1031139cdb14ae6536be0a2cdeb518f4aba3ed15866bdf09a458a99e8",
+  "checks": {
+    "copyright": "No issues found",
+    "community_guidelines": "No issues found"
+  },
+  "settings": {
+    "language": "English",
+    "category": "Education",
+    "made_for_kids": false,
+    "paid_promotion": false,
+    "ai_disclosure": true,
+    "license": "Standard YouTube License",
+    "remixing": "disabled",
+    "manual_chapters": 14,
+    "english_subtitles": "English by you"
+  },
+  "source_commit": "d96199bdeb3c3ee2d29a1387f226e75fb172f166",
+  "source_pushed_to": [
+    "main",
+    "graph/zeta-spiral-versions-20261129"
+  ],
+  "edition_1_receipt_sha256": "5806eb95a75be9cbfba02657e348694e1df2a61e57add3ae8f8801ec83641fd6",
+  "edits": [
+    "Phase direction at low heights qualified in narration and panel",
+    "Speiser stated for all derivative zeros; multiplicity condition explained",
+    "Quadratic threshold labeled as tested loop result; small nonzero derivative shown to significant figures",
+    "13 quiet original transition cues placed wholly between narration passages"
+  ],
+  "verification_limits": [
+    "Visual review used sampled frames, not frame-by-frame human review",
+    "SRT timing is approximate sentence weighting",
+    "Existing numerical receipts were reviewed; the external formal proof was not rebuilt locally"
+  ]
+}

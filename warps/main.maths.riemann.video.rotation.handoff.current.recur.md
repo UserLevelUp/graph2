@@ -14,8 +14,8 @@ consumer: graph.riemann.video.rotation.production
 artifact.type = warp
 recur.gift = Recover the Video 2 rotation explainer workflow from Eventness capsules, Warp gates, and trace IDs without disturbing Video 1 receipts.
 agent = inspect first; distinguish 3D camera rotation around the zero-output axis from complex phase winding around points; never claim RH proof or an unobserved external upload.
-goals.now = Video 2 (`research/zeta-video-rotation/release/graph2-zeta-rotation-in-color-and-3d.mp4`) assembled, verified, and ready for YouTube Studio upload (`publication.json`).
-pull.first = recur warp list --all -d .; recur warp show main.maths.riemann.video.rotation.production -d warps
+goals.now = Video 2 editorial finish published publicly at https://youtu.be/YTLX0il9wKI; source and checks are on main. See research/zeta-video-rotation/release/finished/publication-receipt.json and publication.json.
+pull.first = recur warp show main.maths.riemann.video.rotation.finishing -d warps; read research/zeta-video-rotation/release/finished/publication-receipt.json
 pull.then = warps/main.maths.riemann.video.rotation.math.complete.md; warps/main.maths.riemann.video.rotation.animation.complete.md; warps/main.maths.riemann.video.rotation.production.complete.md
 verify = julia --startup-file=no --project=research/zeta-video/math/julia research/zeta-video-rotation/math/julia/main.maths.riemann.video.rotation.julia.check.jl; .artifacts/zeta-surface-venv/Scripts/python.exe research/zeta-video-rotation/verify_renders.py; .artifacts/zeta-surface-venv/Scripts/python.exe research/zeta-video-rotation/assemble.py verify
 do.not.disturb = research/zeta-video/ accepted layers and frozen hashes; C:\src\graph graph.* names and layers
@@ -40,3 +40,7 @@ This Reveal capsule coordinates the improved full-edition second video (`researc
      - **1 turn** around a simple zero `ρ_1 ≈ 0.5 + 14.134725i` (around output `0`) and around ordinary points `ζ′(c) ≠ 0` (around `ζ(c)`).
      - **2 turns** around a derivative zero / stationary saddle `ζ′(c) = 0` (such as the strip saddles and control `c ≈ 2.463162 + 23.298320i`), connecting to Speiser's theorem (`ζ′(s) ≠ 0` on `0 < Re(s) < 1/2` ⇔ RH) while noting constant-shift invariance `(ζ + C) - (ζ(c) + C) = ζ - ζ(c)` and finite-radius preimage caveats (`2 / 2 / 1` when shifted by `0.01`).
      - **29 counterclockwise turns** around the `[0, 1] × [1, 101]` strip boundary, matching the 29 unconstrained cell-winding root discoveries.
+
+## Editorial publication revision
+
+Published 2026-11-29: https://youtu.be/YTLX0il9wKI (13:32). The supplied Gemini master remains unchanged. The published cut is `release/finished/graph2-zeta-rotation-finished.mp4`, with revised phase/Speiser explanations and quiet transition cues. Phase ray direction is not uniformly clockwise at low heights. Two local turns describe simple derivative zeros; Speiser excludes all derivative zeros in the open left half-strip. See the finishing Warp and its separate acceptance evidence.
