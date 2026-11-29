@@ -1,0 +1,15 @@
+{
+  "schema": "warp-slice-layer-v1",
+  "warp_id": "main.maths.riemann.video.rotation.math",
+  "slice_id": "slice-final",
+  "contract_hash": "contract:main.maths.riemann.video.rotation.math.slice-final:v1",
+  "attempt_id": "math-rotation-julia-audit-20261129",
+  "result_state": "accepted",
+  "result_hash": "756ebd56898247352e4f669f46fd0ed843de9aac5b38b343bfc0a895fe187113",
+  "evidence": {
+    "acceptance": [
+      "research/zeta-video-rotation/math/main.maths.riemann.video.rotation.math.acceptance.json"
+    ]
+  },
+  "reason": null
+}

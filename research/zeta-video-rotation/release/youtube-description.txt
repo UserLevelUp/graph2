@@ -1,0 +1,47 @@
+Explore why rotation is central to inspecting the Riemann zeta function in 3D and the complex plane. Mark Noon directed this expanded second edition of the Graph2 visual exploration, building on "A New Perspective on the Riemann Hypothesis: Zeta in Color and 3D" (https://youtu.be/3QHGlRLvFTw).
+
+1. 3D Axis Rotation & Zero Pivots: Plotting (Re zeta(s), t, Im zeta(s)) over sigma in [0,1], t in [1,101] and rotating horizontally by angle alpha shows Re(exp(-i alpha) zeta(s)). Single static angles suffer false centerline crossings (such as Gram point t = 17.8456 where Im zeta = 0 but Re zeta = +2.3402, or t = 20.6540 where Re zeta = 0). Only true zeros zeta(s) = 0 stay stationary pivots through all 360 degrees.
+2. End-On Complex Winding: Sighting straight down height t reveals zeta(1/2 + it) = exp(-i theta(t)) Z(t) rotating across four quadrants and passing through the single origin (0,0) at all 29 critical-line zeros, while radial asinh(|zeta|) compression preserves phase angles within 1.5e-16 radians.
+3. Local-Origin & Boundary Phase Turns: Walking small circles around input point c tracks zeta(s) - zeta(c): 1 turn around simple Zero #1 (1/1/1 at r = 0.08, 0.04, 0.01), 2 turns (720 degrees) around derivative saddles zeta'(c) = 0 (connecting to Speiser's 1934 criterion, with 0 turns around fixed output 0 because zeta(c) != 0), 2/2/1 when shifted +0.01 off-center, and 29 counterclockwise turns around [0,1] x [1,101].
+
+Independent Python and Julia (SpecialFunctions.jl) checks verify the grid, derivatives, pivot invariance, and winding loops. These remain finite floating-point checks, not interval-certified ball enclosures or a local rebuild of the cited external proof.
+
+CHAPTERS
+00:00 Zeta in color, 3D, and rotation
+01:02 How people have pictured zeta and its angles
+02:19 Why the surface looks like ribbons
+03:15 The rotation equation: swirling ribbons, motionless zeros
+04:34 Colors measure sensitivity, invariant under rotation
+05:26 Close-up: ribbons whirling around stationary zeros
+06:22 Looking down the height axis: end-on complex winding
+07:16 Compress radius while preserving every angle
+07:58 Exact rotation identities, checks, and external proof
+09:01 Rotating around input points: saddles, Speiser, and 29 turns
+10:27 Zero heights drive phase rotation in the prime staircase
+11:17 What carries to higher heights?
+12:02 An instrument for asking sharper questions
+12:44 Explore rotation and phase loops in Graph2
+
+PROJECT & REPRODUCIBILITY
+https://github.com/UserLevelUp/graph2
+Edition 1 video: https://youtu.be/3QHGlRLvFTw
+Video 2 source, rotation checks, Julia audit, captions & hashes: research/zeta-video-rotation/
+
+SOURCES & PRIOR WORK
+Alpoge announcement: https://alpo.ge/remark.pdf
+Lean/Mathlib certification: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+Independent verification (MIT): https://math.mit.edu/~drew/grh/
+Wegert, phase plots (2010): https://arxiv.org/abs/1007.2295
+Stopple, zeta visualizations: https://web.math.ucsb.edu/~stopple/zeta.html
+Arias-de-Reyna, X-Ray of Riemann zeta (2003): https://arxiv.org/abs/math/0309433
+Levinson & Montgomery / Speiser criterion (1974): https://dlmf.nist.gov/25.10
+NIST DLMF graphics & primes: https://dlmf.nist.gov/25.3  https://dlmf.nist.gov/25.16
+Belovas & Sabaliauskas (2020): https://journals.sagepub.com/doi/10.15388/20-INFOR434
+Montgomery & Vaughan, explicit formula: https://personal.science.psu.edu/rcv4/personal/Publications/MNTI/16.0_pp_397_418_Explicit_formulae.pdf
+
+CREDITS & AI DISCLOSURE
+Mark Noon: human direction and co-creation; independent researcher.
+AI tools (Antigravity / Gemini, Codex, edge-tts en-US-AvaNeural, Runway) assisted implementation, numerical verification, writing, narration, and video production, coordinated with Recur warps and Eventness capsules. Scientific scenes come from recorded numerical data; illustrative scenes and licensed stock footage are labeled on screen.
+
+Stock: stokkete / Adobe Stock; asset 378028503; Enhanced. Raw stock is not redistributed.
+Stock: seventyfourimages / Envato; asset 1f7eff1f-19ab-40d8-865c-8560424073ec; Automatically licensed; license list dated 2026-11-29. Raw stock is not redistributed.

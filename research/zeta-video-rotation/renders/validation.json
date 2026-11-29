@@ -1,0 +1,181 @@
+{
+  "traceId": "graph.riemann.video.rotation.animation.validation",
+  "chapters": [
+    {
+      "id": "01_overview",
+      "duration": 62.25,
+      "frames": 1494,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "96b3be6137d19d5766368dbdec0c2ac84f94866df7881ae510ccfdc76a6104fb",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "01b_history",
+      "duration": 77.125,
+      "frames": 1851,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "b2bd82dd7ff59dda9fcc4a0808a21af8f2bafeb78e65ea300605b305370a0e9d",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "02_geometry",
+      "duration": 55.916666666666664,
+      "frames": 1342,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "24826e32c96bdcc025e1dda7bf2ed006f896d1f59fac35e700f54eead5a78116",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "02b_rotation_pivot",
+      "duration": 79.29166666666667,
+      "frames": 1903,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "4d8fabe1c13241213e10b0600b063efd64d8627d5310510fe97c0ef66f7a3e0c",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "03_coloring",
+      "duration": 52.166666666666664,
+      "frames": 1252,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "35e2b8cc22c45dd851f35b2bbdea26cf070ecc389f04bb746c29a2d5ac19b163",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "04_zeros",
+      "duration": 55.666666666666664,
+      "frames": 1336,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "d96a957f28044ff95852b47934681836a44bde6b399b4111407f17290f9ac77f",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "04b_endon_winding",
+      "duration": 54.041666666666664,
+      "frames": 1297,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "51c9838e086cfb20fdd0ee88d4ad2a10f2803e58ef8f755a3fa7f7fc1207a4ba",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "05_compression",
+      "duration": 41.791666666666664,
+      "frames": 1003,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "da7dd2896f447d3e684c8232a6c666ee40411c3fa0d2cccd5bc81b56bc61e014",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "06_proof",
+      "duration": 62.791666666666664,
+      "frames": 1507,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "958589f70c0170655ceddd82ff80e7e8194251fb06663796ad0433e5446e3230",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "06b_local_origins",
+      "duration": 86.45833333333333,
+      "frames": 2075,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "97b821833cd7dee92a22b57eda7c58eebb7bbaa52d3414584f7bce3cbc5aa647",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "07_primes",
+      "duration": 49.791666666666664,
+      "frames": 1195,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "eb57ec9cf5e592374024b085069b234e51ac7205adedb496fde1627e857d16cd",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "08_scale",
+      "duration": 45.416666666666664,
+      "frames": 1090,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "28e51040bfff5a4d02d90274b4d42aa8df9e1aa307ec1adcd515387825aff18b",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "09_novelty",
+      "duration": 41.458333333333336,
+      "frames": 995,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "24641f100e29adee1d97bd2f3832ca35bac32604967441ce40cae13d49895617",
+      "fullDecode": "passed"
+    },
+    {
+      "id": "10_outro",
+      "duration": 47.75,
+      "frames": 1146,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "40406a63fdc02cbceb4374f945ae77541e5729cdcf36317b85b4204ca9076d8e",
+      "fullDecode": "passed"
+    }
+  ],
+  "sourceHashes": {
+    "research/zeta-video-rotation/render.py": "a0dfca456813e49f5ba49c25ab3d434dfda749690a58c4030943d548df9feb7a",
+    "research/zeta-video-rotation/script.json": "1cbd800a06407c51f1ae6dbbf9e8077fe5c3115ffae371281e05060f9de72e43",
+    "research/zeta-video-rotation/math/rotation-data.json": "8c47997a3f266147e50f6bae659f11fadb30661e284b2c1cd01e7a063e4d40a5",
+    "research/zeta-video/math/scale-check.json": "30d52a0807efcb6beff9cabe0daa1804894db6c437340401da0bf6a877247589",
+    "research/zeta-surface/surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "research/zeta-surface/output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+  }
+}

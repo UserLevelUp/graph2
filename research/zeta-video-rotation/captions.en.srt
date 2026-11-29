@@ -1,0 +1,872 @@
+1
+00:00:00,500 --> 00:00:05,546
+Watch the dazzling multicolored ribbons of
+the Riemann zeta function whirl through
+
+2
+00:00:05,546 --> 00:00:10,740
+three dimensional space, while twenty nine
+pink points down the center stay
+
+3
+00:00:10,740 --> 00:00:11,728
+completely still.
+
+4
+00:00:11,728 --> 00:00:13,978
+Welcome back to Graph Two.
+
+5
+00:00:13,978 --> 00:00:19,171
+The opening clip is an artistic
+introduction; every scientific scene that
+follows
+
+6
+00:00:19,171 --> 00:00:23,944
+is driven by recorded zeta values and one
+explicit rotation equation.
+
+7
+00:00:23,944 --> 00:00:30,546
+At each height t, we rotate the horizontal
+complex output plane by angle alpha: X
+
+8
+00:00:30,546 --> 00:00:36,581
+prime equals real zeta cosine alpha plus
+imaginary zeta sine alpha, and Z prime
+
+9
+00:00:36,581 --> 00:00:42,615
+equals minus real zeta sine alpha plus
+imaginary zeta cosine alpha, while height t
+
+10
+00:00:42,615 --> 00:00:43,604
+stays fixed.
+
+11
+00:00:43,604 --> 00:00:48,103
+Where zeta is nonzero, the ribbons sweep
+around wide circles.
+
+12
+00:00:48,103 --> 00:00:54,138
+Where real and imaginary parts both vanish,
+zero times cosine plus zero times sine
+
+13
+00:00:54,138 --> 00:00:59,752
+equals zero at every angle, locking every
+true zero completely motionless on the
+
+14
+00:00:59,752 --> 00:01:00,740
+central axis.
+
+15
+00:01:02,750 --> 00:01:06,274
+This experiment builds on a rich visual
+tradition.
+
+16
+00:01:06,274 --> 00:01:12,752
+On paper and screen, contour plots trace
+where the real part or the imaginary part
+
+17
+00:01:12,752 --> 00:01:18,111
+vanishes; only where both contours meet
+does the complex output hit zero.
+
+18
+00:01:18,111 --> 00:01:23,745
+Phase plots take an explicitly angular
+view, mapping the argument of a complex
+
+19
+00:01:23,745 --> 00:01:26,003
+number to a color wheel.
+
+20
+00:01:26,003 --> 00:01:30,645
+Elias Wegert's twenty ten work develops
+phase portraits for complex functions
+
+21
+00:01:30,645 --> 00:01:35,434
+including zeta, and Jeffrey Stopple's
+teaching pages pair argument coloring with
+
+22
+00:01:35,434 --> 00:01:38,114
+level curves and animated output
+trajectories.
+
+23
+00:01:38,114 --> 00:01:43,600
+N I S T also publishes magnitude surfaces
+in three dimensions alongside real-valued
+
+24
+00:01:43,600 --> 00:01:49,656
+Hardy Z graphs along the critical line,
+while Juan Arias de Reyna's X-Ray maps
+
+25
+00:01:49,656 --> 00:01:53,602
+trace real and imaginary contours together
+with derivative zeros.
+
+26
+00:01:53,602 --> 00:01:57,548
+Each representation preserves part of a
+four dimensional relationship.
+
+27
+00:01:57,548 --> 00:02:01,915
+Graph Two links those perspectives
+together: two output components become
+
+28
+00:02:01,915 --> 00:02:06,283
+horizontal spatial directions that we can
+physically orbit, color measures
+
+29
+00:02:06,283 --> 00:02:11,221
+derivative magnitude, and local phase loops
+count turns around selected points.
+
+30
+00:02:11,221 --> 00:02:16,854
+The people shown in these inserts are
+illustrative scenes, not archival footage
+of
+
+31
+00:02:16,854 --> 00:02:17,846
+those authors.
+
+32
+00:02:19,875 --> 00:02:26,188
+Write the complex input as sigma plus i
+times t, with sigma running from zero to
+
+33
+00:02:26,188 --> 00:02:31,979
+one across the critical strip and height t
+climbing from one to one hundred and
+
+34
+00:02:31,979 --> 00:02:32,500
+one.
+
+35
+00:02:32,500 --> 00:02:38,176
+At every input, zeta returns a real part u
+and an imaginary part v.
+
+36
+00:02:38,176 --> 00:02:43,581
+We place u and v horizontally around a
+central vertical axis while height records
+
+37
+00:02:43,581 --> 00:02:44,103
+t.
+
+38
+00:02:44,103 --> 00:02:49,257
+Holding sigma fixed traces one rising
+curve; joining all fifty one sampled
+columns
+
+39
+00:02:49,257 --> 00:02:51,323
+forms a twisting ribbon sheet.
+
+40
+00:02:51,323 --> 00:02:55,705
+Because two input dimensions map into three
+spatial dimensions, different sigma
+
+41
+00:02:55,705 --> 00:03:00,859
+columns can cross in projection, so a
+linked input panel always retains sigma
+
+42
+00:03:00,859 --> 00:03:01,381
+explicitly.
+
+43
+00:03:01,381 --> 00:03:06,535
+Unlike our earlier prescribed spiral mode,
+which wrapped the input strip by a
+
+44
+00:03:06,535 --> 00:03:12,848
+chosen angle phi of t, every twist you see
+here comes from the computed values of
+
+45
+00:03:12,848 --> 00:03:13,755
+zeta itself.
+
+46
+00:03:15,792 --> 00:03:20,281
+Here is the exact equation rotating the
+dazzling zeta ribbons on screen.
+
+47
+00:03:20,281 --> 00:03:24,770
+Write zeta of sigma plus i t as u plus i v.
+
+48
+00:03:24,770 --> 00:03:30,223
+A horizontal turntable rotation by angle
+alpha maps each point to X prime equals u
+
+49
+00:03:30,223 --> 00:03:36,657
+cosine alpha plus v sine alpha, Y prime
+equals t, and Z prime equals minus u sine
+
+50
+00:03:36,657 --> 00:03:42,363
+alpha plus v cosine alpha, or compactly e
+to the minus i alpha times zeta.
+
+51
+00:03:42,363 --> 00:03:47,216
+Watch what happens when we plug two kinds
+of points into this formula.
+
+52
+00:03:47,216 --> 00:03:52,796
+On a bright ribbon belly, such as the Gram
+height seventeen point eight four five
+
+53
+00:03:52,796 --> 00:03:59,466
+six where u is two point three four and v
+is zero, X prime becomes two point three
+
+54
+00:03:59,466 --> 00:04:00,684
+four cosine alpha.
+
+55
+00:04:00,684 --> 00:04:06,627
+At ninety degrees it crosses zero and fakes
+a hit, then swings right back out to
+
+56
+00:04:06,627 --> 00:04:12,207
+two point three four as the ribbon swirls
+around a circle of radius modulus zeta.
+
+57
+00:04:12,207 --> 00:04:17,550
+Now plug in any zeta zero, where u equals
+zero and v equals zero.
+
+58
+00:04:17,550 --> 00:04:22,639
+Zero times cosine alpha plus zero times
+sine alpha is identically zero for every
+
+59
+00:04:22,639 --> 00:04:23,130
+alpha.
+
+60
+00:04:23,130 --> 00:04:28,219
+All twenty nine pink zero points stand
+completely frozen on the central axis while
+
+61
+00:04:28,219 --> 00:04:32,581
+the entire multicolored ribbon sheet dances
+three hundred and sixty degrees around
+
+62
+00:04:32,581 --> 00:04:33,072
+them.
+
+63
+00:04:35,083 --> 00:04:40,765
+While camera rotation tests distance and
+angle around the output axis, the surface
+
+64
+00:04:40,765 --> 00:04:43,894
+colors stay completely unchanged as we
+orbit.
+
+65
+00:04:43,894 --> 00:04:45,745
+That invariance is intentional.
+
+66
+00:04:45,745 --> 00:04:51,278
+Color answers how rapidly the imaginary
+part changes across the original sigma and
+
+67
+00:04:51,278 --> 00:04:52,704
+t input coordinates.
+
+68
+00:04:52,704 --> 00:04:58,386
+By the Cauchy Riemann equations, the
+magnitude of that input gradient equals the
+
+69
+00:04:58,386 --> 00:05:00,238
+magnitude of zeta prime.
+
+70
+00:05:00,238 --> 00:05:06,346
+Cool blues mark locally calm regions where
+zeta prime is small; warm reds and
+
+71
+00:05:06,346 --> 00:05:08,623
+yellows mark rapid local sensitivity.
+
+72
+00:05:08,623 --> 00:05:12,879
+Optional grayscale brightness uses
+arctangent of the same derivative magnitude
+
+73
+00:05:12,879 --> 00:05:18,561
+rather than directional studio lighting, so
+turning the camera never fakes a shadow
+
+74
+00:05:18,561 --> 00:05:20,412
+or invents a feature.
+
+75
+00:05:20,412 --> 00:05:25,243
+Steepness and color alone never certify a
+zero or a prime.
+
+76
+00:05:27,250 --> 00:05:31,865
+Zoom right into four individual zero
+neighborhoods with the full multicolored
+
+77
+00:05:31,865 --> 00:05:33,271
+ribbon sheet enabled.
+
+78
+00:05:33,271 --> 00:05:37,886
+Because our turntable rotates purely
+horizontally around the vertical t axis
+
+79
+00:05:37,886 --> 00:05:44,326
+without tilting up or down, every pink zero
+point stays locked to the exact same
+
+80
+00:05:44,326 --> 00:05:49,654
+pixel while the surrounding ribbon columns
+pinch inward, twist through the axis,
+
+81
+00:05:49,654 --> 00:05:52,738
+and flare back out in circular orbits.
+
+82
+00:05:52,738 --> 00:05:57,647
+Unconstrained complex root refinement,
+starting away from sigma equals one half,
+
+83
+00:05:57,647 --> 00:06:02,828
+placed all twenty nine candidates
+numerically on one half, with floating-
+point zeta
+
+84
+00:06:02,828 --> 00:06:08,702
+residuals near ten to the minus fourteen
+and matching Hardy Z sign changes on
+
+85
+00:06:08,702 --> 00:06:09,688
+either side.
+
+86
+00:06:09,688 --> 00:06:14,030
+These remain finite numerical checks rather
+than interval-certified enclosures, yet
+
+87
+00:06:14,030 --> 00:06:18,226
+watching the ribbons whirl around
+motionless zero hinges makes simultaneous
+
+88
+00:06:18,226 --> 00:06:20,890
+vanishing of u and v unmistakable.
+
+89
+00:06:22,917 --> 00:06:28,444
+Now tilt the camera ninety degrees to sight
+straight down the vertical t axis onto
+
+90
+00:06:28,444 --> 00:06:31,889
+the complex plane of real zeta versus
+imaginary zeta.
+
+91
+00:06:31,889 --> 00:06:39,387
+On the critical line, zeta of one half plus
+i t equals e to the minus i theta of t
+
+92
+00:06:39,387 --> 00:06:42,463
+times the real Hardy function Z of t.
+
+93
+00:06:42,463 --> 00:06:48,488
+As t rises from one to one hundred and one,
+the Riemann Siegel angle minus theta
+
+94
+00:06:48,488 --> 00:06:51,564
+drives continuous clockwise rotation across
+all four quadrants.
+
+95
+00:06:51,564 --> 00:06:57,589
+Whenever the real amplitude Z of t changes
+sign at a simple zero, the curve passes
+
+96
+00:06:57,589 --> 00:07:02,508
+straight through the origin pivot at zero
+comma zero onto the opposite ray.
+
+97
+00:07:02,508 --> 00:07:06,929
+All twenty nine critical-line zeros in this
+hundred-unit climb collapse onto that
+
+98
+00:07:06,929 --> 00:07:11,848
+single origin point in the end-on view,
+while lifting back into three dimensions
+
+99
+00:07:11,848 --> 00:07:14,925
+separates each pass by height t without
+self-intersection.
+
+100
+00:07:16,958 --> 00:07:23,512
+Because outer loops swing much farther from
+the axis than small loops near a zero,
+
+101
+00:07:23,512 --> 00:07:26,650
+raw scale can crowd the pivot region.
+
+102
+00:07:26,650 --> 00:07:31,495
+Graph Two offers reversible radial
+compression, multiplying each nonzero
+output by
+
+103
+00:07:31,495 --> 00:07:35,060
+inverse hyperbolic sine of radius divided
+by radius.
+
+104
+00:07:35,060 --> 00:07:39,906
+Because that multiplier is strictly
+positive, the complex rotation angle stays
+
+105
+00:07:39,906 --> 00:07:45,029
+identical to machine precision across all
+one hundred and two thousand grid
+
+106
+00:07:45,029 --> 00:07:47,889
+samples, and zero radius remains zero.
+
+107
+00:07:47,889 --> 00:07:52,735
+Every phase direction and every stationary
+zero pivot survive intact, while
+
+108
+00:07:52,735 --> 00:07:56,726
+hyperbolic sine recovers the exact original
+radius whenever needed.
+
+109
+00:07:58,750 --> 00:08:03,639
+Keeping visual intuition honest means
+separating three kinds of evidence.
+
+110
+00:08:03,639 --> 00:08:08,055
+First, elementary algebra proves that
+horizontal rotation preserves Euclidean
+
+111
+00:08:08,055 --> 00:08:13,582
+radius, that radial compression preserves
+complex phase and zeros, and that
+
+112
+00:08:13,582 --> 00:08:17,526
+gradient magnitude equals the modulus of
+zeta prime.
+
+113
+00:08:17,526 --> 00:08:22,580
+Second, independent Python and Julia
+calculations verify the stored mesh,
+
+114
+00:08:22,580 --> 00:08:26,690
+derivatives, and rotation checks over our
+finite window.
+
+115
+00:08:26,690 --> 00:08:31,909
+Third, for all heights, external
+mathematics enters with explicit
+attribution.
+
+116
+00:08:31,909 --> 00:08:38,073
+In November twenty twenty six, Levent
+Alpoge, working with Claude, announced a
+
+117
+00:08:38,073 --> 00:08:43,907
+proof of the Riemann Hypothesis, with
+formal certification reported by the Lean
+
+118
+00:08:43,907 --> 00:08:48,630
+community and Mathlib and independent
+verification documented by Andrew
+Sutherland
+
+119
+00:08:48,630 --> 00:08:50,685
+at M I T.
+
+120
+00:08:50,685 --> 00:08:56,519
+We have not rebuilt that formal proof
+locally; our scenes illustrate what
+
+121
+00:08:56,519 --> 00:08:59,518
+critical-line confinement looks like in
+space.
+
+122
+00:09:01,542 --> 00:09:06,355
+What if we rotate in the input plane
+instead, walking small counterclockwise
+
+123
+00:09:06,355 --> 00:09:12,474
+circles of radius point zero eight, point
+zero four, and point zero one around a
+
+124
+00:09:12,474 --> 00:09:17,287
+chosen point c and tracking zeta of s minus
+zeta of c?
+
+125
+00:09:17,287 --> 00:09:22,100
+Around the first critical-line zero, the
+complex difference completes one full turn
+
+126
+00:09:22,100 --> 00:09:26,660
+at every radius, and zeta itself also winds
+once around zero.
+
+127
+00:09:26,660 --> 00:09:32,253
+Around a cool stationary saddle where zeta
+prime vanishes, such as sigma near zero
+
+128
+00:09:32,253 --> 00:09:38,099
+point nine six five inside the right half-
+strip or the control point near two point
+
+129
+00:09:38,099 --> 00:09:41,879
+four six three, the leading Taylor term
+becomes quadratic.
+
+130
+00:09:41,879 --> 00:09:47,609
+The phase wheel wraps twice, giving two
+full turns at all three radii, while
+
+131
+00:09:47,609 --> 00:09:52,675
+winding around fixed output zero is zero
+turns because zeta itself is nonzero
+
+132
+00:09:52,675 --> 00:09:53,201
+there.
+
+133
+00:09:53,201 --> 00:09:58,015
+By Speiser's nineteen thirty four theorem,
+the Riemann Hypothesis is equivalent to
+
+134
+00:09:58,015 --> 00:10:03,081
+zeta prime having no such double-turn zeros
+inside the open left half-strip between
+
+135
+00:10:03,081 --> 00:10:04,776
+zero and one half.
+
+136
+00:10:04,776 --> 00:10:10,506
+Shifting the circle center slightly by
+point zero one yields two, two, then one
+
+137
+00:10:10,506 --> 00:10:15,455
+turn as the loop shrinks, reminding us that
+finite-radius loops need care.
+
+138
+00:10:15,455 --> 00:10:20,658
+Around the entire strip boundary from
+height one to one hundred and one,
+
+139
+00:10:20,658 --> 00:10:25,082
+counterclockwise phase accumulates twenty
+nine full turns, matching all twenty nine
+
+140
+00:10:25,082 --> 00:10:25,998
+interior zeros.
+
+141
+00:10:28,000 --> 00:10:33,140
+Rotation returns one more time in the
+classical explicit formula linking zeta
+zeros
+
+142
+00:10:33,140 --> 00:10:34,465
+to prime powers.
+
+143
+00:10:34,465 --> 00:10:41,325
+Chebyshev's psi function climbs in steps of
+log p at every prime power p to the k.
+
+144
+00:10:41,325 --> 00:10:46,208
+Subtracting x exposes the oscillatory
+remainder, where each conjugate zero pair
+at
+
+145
+00:10:46,208 --> 00:10:51,348
+height gamma contributes a wave whose phase
+angle rotates with gamma times the
+
+146
+00:10:51,348 --> 00:10:53,068
+natural logarithm of x.
+
+147
+00:10:53,068 --> 00:10:58,485
+No single zero loop labels a single prime;
+instead, many rotating phases superpose
+
+148
+00:10:58,485 --> 00:11:00,601
+across the entire x axis.
+
+149
+00:11:00,601 --> 00:11:06,413
+Adding five, ten, and twenty nine zero
+pairs reduces the root mean square error
+
+150
+00:11:06,413 --> 00:11:11,158
+across ninety eight half-integer points
+through one hundred from one point five
+
+151
+00:11:11,158 --> 00:11:15,784
+four to zero point six five, while still
+showing finite-sum ringing.
+
+152
+00:11:17,792 --> 00:11:23,163
+Every exact geometric and angular identity
+in this film holds at any finite height
+
+153
+00:11:23,163 --> 00:11:26,366
+away from the pole at s equals one.
+
+154
+00:11:26,366 --> 00:11:28,419
+Fixed numerical budgets do not.
+
+155
+00:11:28,419 --> 00:11:33,407
+Testing five sigma values at heights up to
+ten thousand against fifty digit
+
+156
+00:11:33,407 --> 00:11:37,627
+reference evaluations shows that keeping
+one hundred and twenty eight Euler
+
+157
+00:11:37,627 --> 00:11:39,679
+Maclaurin terms eventually diverges
+dramatically.
+
+158
+00:11:39,679 --> 00:11:45,051
+Raising the summation cutoff to five
+thousand and sixty four at height ten
+thousand
+
+159
+00:11:45,051 --> 00:11:50,422
+brought the maximum error across those five
+probes down to four point five six
+
+160
+00:11:50,422 --> 00:11:52,858
+times ten to the minus ten.
+
+161
+00:11:52,858 --> 00:11:58,364
+Those twenty sparse probes guide adaptive
+scaling, but they do not certify a full
+
+162
+00:11:58,364 --> 00:12:01,184
+high-altitude surface or an exhaustive zero
+count.
+
+163
+00:12:03,208 --> 00:12:07,895
+Domain coloring, contour winding, three
+dimensional zeta plots, Speiser's
+
+164
+00:12:07,895 --> 00:12:12,886
+derivative criterion, and explicit prime
+formulas are all established mathematics.
+
+165
+00:12:12,886 --> 00:12:18,645
+We claim no new theorem and no historical
+priority over those tools.
+
+166
+00:12:18,645 --> 00:12:24,405
+The contribution of Graph Two is putting
+them in one reproducible, auditable
+
+167
+00:12:24,405 --> 00:12:29,862
+workspace: rotating three dimensional
+output ribbons to test zero pivots,
+sighting
+
+168
+00:12:29,862 --> 00:12:34,852
+end-on along height t, coloring by
+rotation-invariant derivative magnitude,
+testing
+
+169
+00:12:34,852 --> 00:12:40,145
+local one-turn and two-turn phase loops,
+and linking independent Julia verification
+
+170
+00:12:40,145 --> 00:12:42,640
+directly to the visual data.
+
+171
+00:12:44,667 --> 00:12:50,752
+You can test every view yourself in the
+open-source Graph Two Windows application.
+
+172
+00:12:50,752 --> 00:12:56,382
+Orbit the three dimensional zeta ribbon
+around individual zeros, switch to end-on
+
+173
+00:12:56,382 --> 00:13:00,804
+projection, toggle radial compression, and
+open the local-origins and
+
+174
+00:13:00,804 --> 00:13:01,875
+contour-winding labs.
+
+175
+00:13:01,875 --> 00:13:07,527
+All code, numerical receipts, Julia checks,
+captions, and source attributions are
+
+176
+00:13:07,527 --> 00:13:09,510
+published in the repository.
+
+177
+00:13:09,510 --> 00:13:15,003
+Mark Noon, an independent researcher,
+directed the exploration as human co-
+creator,
+
+178
+00:13:15,003 --> 00:13:20,040
+with A I tools assisting implementation,
+verification, narration, and video
+
+179
+00:13:20,040 --> 00:13:24,462
+production, and illustrative scenes labeled
+separately from computed data.
+
+180
+00:13:24,462 --> 00:13:30,411
+Rotate the picture, check the numbers, and
+see what questions emerge next.

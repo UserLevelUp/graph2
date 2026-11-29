@@ -1,0 +1,15 @@
+{
+  "schema": "warp-slice-layer-v1",
+  "warp_id": "main.maths.riemann.video.rotation.production",
+  "slice_id": "slice-final",
+  "contract_hash": "contract:main.maths.riemann.video.rotation.production.slice-final:v1",
+  "attempt_id": "production-rotation-assembled-20261129",
+  "result_state": "accepted",
+  "result_hash": "8e0b8ba3992ecafe239da35dc8ad7cc75cab998da94cce61286edd3d8208dfdc",
+  "evidence": {
+    "acceptance": [
+      "research/zeta-video-rotation/release/assembly-acceptance.json"
+    ]
+  },
+  "reason": null
+}

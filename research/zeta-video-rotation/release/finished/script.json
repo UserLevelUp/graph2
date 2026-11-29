@@ -1,0 +1,93 @@
+{
+  "title": "A New Perspective on the Riemann Hypothesis: Zeta in Color, 3D, and Rotation",
+  "subtitle": "How rotation separates true zero pivots from false crossings, winds the complex plane, and counts local turns",
+  "trace_id": "graph.riemann.video.rotation.production.script",
+  "supersedes_or_extends": "research/zeta-video/script.json",
+  "author": "Mark Noon, independent researcher",
+  "chapters": [
+    {
+      "id": "01_overview",
+      "visual_kind": "overview",
+      "title": "Zeta in color, 3D, and rotation",
+      "narration": "Watch the dazzling multicolored ribbons of the Riemann zeta function whirl through three dimensional space, while twenty nine pink points down the center stay completely still. Welcome back to Graph Two. The opening clip is an artistic introduction; every scientific scene that follows is driven by recorded zeta values and one explicit rotation equation. At each height t, we rotate the horizontal complex output plane by angle alpha: X prime equals real zeta cosine alpha plus imaginary zeta sine alpha, and Z prime equals minus real zeta sine alpha plus imaginary zeta cosine alpha, while height t stays fixed. Where zeta is nonzero, the ribbons sweep around wide circles. Where real and imaginary parts both vanish, zero times cosine plus zero times sine equals zero at every angle, locking every true zero completely motionless on the central axis."
+    },
+    {
+      "id": "01b_history",
+      "visual_kind": "history",
+      "title": "How people have pictured zeta and its angles",
+      "narration": "This experiment builds on a rich visual tradition. On paper and screen, contour plots trace where the real part or the imaginary part vanishes; only where both contours meet does the complex output hit zero. Phase plots take an explicitly angular view, mapping the argument of a complex number to a color wheel. Elias Wegert's twenty ten work develops phase portraits for complex functions including zeta, and Jeffrey Stopple's teaching pages pair argument coloring with level curves and animated output trajectories. N I S T also publishes magnitude surfaces in three dimensions alongside real-valued Hardy Z graphs along the critical line, while Juan Arias de Reyna's X-Ray maps trace real and imaginary contours together with derivative zeros. Each representation preserves part of a four dimensional relationship. Graph Two links those perspectives together: two output components become horizontal spatial directions that we can physically orbit, color measures derivative magnitude, and local phase loops count turns around selected points. The people shown in these inserts are illustrative scenes, not archival footage of those authors."
+    },
+    {
+      "id": "02_geometry",
+      "visual_kind": "geometry",
+      "title": "Why the surface looks like ribbons",
+      "narration": "Write the complex input as sigma plus i times t, with sigma running from zero to one across the critical strip and height t climbing from one to one hundred and one. At every input, zeta returns a real part u and an imaginary part v. We place u and v horizontally around a central vertical axis while height records t. Holding sigma fixed traces one rising curve; joining all fifty one sampled columns forms a twisting ribbon sheet. Because two input dimensions map into three spatial dimensions, different sigma columns can cross in projection, so a linked input panel always retains sigma explicitly. Unlike our earlier prescribed spiral mode, which wrapped the input strip by a chosen angle phi of t, every twist you see here comes from the computed values of zeta itself."
+    },
+    {
+      "id": "02b_rotation_pivot",
+      "visual_kind": "rotation_pivot",
+      "title": "The rotation equation: swirling ribbons, motionless zeros",
+      "narration": "Here is the exact equation rotating the dazzling zeta ribbons on screen. Write zeta of sigma plus i t as u plus i v. A horizontal turntable rotation by angle alpha maps each point to X prime equals u cosine alpha plus v sine alpha, Y prime equals t, and Z prime equals minus u sine alpha plus v cosine alpha, or compactly e to the minus i alpha times zeta. Watch what happens when we plug two kinds of points into this formula. On a bright ribbon belly, such as the Gram height seventeen point eight four five six where u is two point three four and v is zero, X prime becomes two point three four cosine alpha. At ninety degrees it crosses zero and fakes a hit, then swings right back out to two point three four as the ribbon swirls around a circle of radius modulus zeta. Now plug in any zeta zero, where u equals zero and v equals zero. Zero times cosine alpha plus zero times sine alpha is identically zero for every alpha. All twenty nine pink zero points stand completely frozen on the central axis while the entire multicolored ribbon sheet dances three hundred and sixty degrees around them."
+    },
+    {
+      "id": "03_coloring",
+      "visual_kind": "coloring",
+      "title": "Colors measure sensitivity, invariant under rotation",
+      "narration": "While camera rotation tests distance and angle around the output axis, the surface colors stay completely unchanged as we orbit. That invariance is intentional. Color answers how rapidly the imaginary part changes across the original sigma and t input coordinates. By the Cauchy Riemann equations, the magnitude of that input gradient equals the magnitude of zeta prime. Cool blues mark locally calm regions where zeta prime is small; warm reds and yellows mark rapid local sensitivity. Optional grayscale brightness uses arctangent of the same derivative magnitude rather than directional studio lighting, so turning the camera never fakes a shadow or invents a feature. Steepness and color alone never certify a zero or a prime."
+    },
+    {
+      "id": "04_zeros",
+      "visual_kind": "zeros",
+      "title": "Close-up: ribbons whirling around stationary zeros",
+      "narration": "Zoom right into four individual zero neighborhoods with the full multicolored ribbon sheet enabled. Because our turntable rotates purely horizontally around the vertical t axis without tilting up or down, every pink zero point stays locked to the exact same pixel while the surrounding ribbon columns pinch inward, twist through the axis, and flare back out in circular orbits. Unconstrained complex root refinement, starting away from sigma equals one half, placed all twenty nine candidates numerically on one half, with floating-point zeta residuals near ten to the minus fourteen and matching Hardy Z sign changes on either side. These remain finite numerical checks rather than interval-certified enclosures, yet watching the ribbons whirl around motionless zero hinges makes simultaneous vanishing of u and v unmistakable."
+    },
+    {
+      "id": "04b_endon_winding",
+      "visual_kind": "endon_winding",
+      "title": "Looking down the height axis: end-on complex winding",
+      "narration": "Now tilt the camera ninety degrees to sight straight down the vertical t axis onto the complex plane of real zeta versus imaginary zeta. On the critical line, zeta of one half plus i t equals e to the minus i theta of t times the real Hardy function Z of t. The Riemann Siegel angle minus theta sets the rotating ray. Its direction changes at low heights, then becomes clockwise; phase is undefined at a zero. Whenever the real amplitude Z of t changes sign at a simple zero, the curve passes straight through the origin pivot at zero comma zero onto the opposite ray. All twenty nine critical-line zeros in this hundred-unit climb collapse onto that single origin point in the end-on view, while lifting back into three dimensions separates each pass by height t without self-intersection."
+    },
+    {
+      "id": "05_compression",
+      "visual_kind": "compression",
+      "title": "Compress radius while preserving every angle",
+      "narration": "Because outer loops swing much farther from the axis than small loops near a zero, raw scale can crowd the pivot region. Graph Two offers reversible radial compression, multiplying each nonzero output by inverse hyperbolic sine of radius divided by radius. Because that multiplier is strictly positive, the complex rotation angle stays identical to machine precision across all one hundred and two thousand grid samples, and zero radius remains zero. Every phase direction and every stationary zero pivot survive intact, while hyperbolic sine recovers the exact original radius whenever needed."
+    },
+    {
+      "id": "06_proof",
+      "visual_kind": "proof",
+      "title": "Exact rotation identities, checks, and external proof",
+      "narration": "Keeping visual intuition honest means separating three kinds of evidence. First, elementary algebra proves that horizontal rotation preserves Euclidean radius, that radial compression preserves complex phase and zeros, and that gradient magnitude equals the modulus of zeta prime. Second, independent Python and Julia calculations verify the stored mesh, derivatives, and rotation checks over our finite window. Third, for all heights, external mathematics enters with explicit attribution. In November twenty twenty six, Levent Alpoge, working with Claude, announced a proof of the Riemann Hypothesis, with formal certification reported by the Lean community and Mathlib and independent verification documented by Andrew Sutherland at M I T. We have not rebuilt that formal proof locally; our scenes illustrate what critical-line confinement looks like in space."
+    },
+    {
+      "id": "06b_local_origins",
+      "visual_kind": "local_origins",
+      "title": "Rotating around input points: saddles, Speiser, and 29 turns",
+      "narration": "What if we rotate in the input plane instead, walking small counterclockwise circles of radius point zero eight, point zero four, and point zero one around a chosen point c and tracking zeta of s minus zeta of c? Around the first critical-line zero, the complex difference completes one full turn at every radius, and zeta itself also winds once around zero. Around a cool stationary saddle where zeta prime vanishes, such as sigma near zero point nine six five inside the right half-strip or the control point near two point four six three, the nonzero second derivative makes the leading Taylor term quadratic. The phase wheel wraps twice, giving two full turns at all three radii, while winding around fixed output zero is zero turns because zeta itself is nonzero there. By Speiser's nineteen thirty four theorem, the Riemann Hypothesis is equivalent to zeta prime having no zeros inside the open left half-strip between zero and one half. Shifting the circle center slightly by point zero one yields two, two, then one turn as the loop shrinks, reminding us that finite-radius loops need care. Around the entire strip boundary from height one to one hundred and one, counterclockwise phase accumulates twenty nine full turns, matching all twenty nine interior zeros."
+    },
+    {
+      "id": "07_primes",
+      "visual_kind": "primes",
+      "title": "Zero heights drive phase rotation in the prime staircase",
+      "narration": "Rotation returns one more time in the classical explicit formula linking zeta zeros to prime powers. Chebyshev's psi function climbs in steps of log p at every prime power p to the k. Subtracting x exposes the oscillatory remainder, where each conjugate zero pair at height gamma contributes a wave whose phase angle rotates with gamma times the natural logarithm of x. No single zero loop labels a single prime; instead, many rotating phases superpose across the entire x axis. Adding five, ten, and twenty nine zero pairs reduces the root mean square error across ninety eight half-integer points through one hundred from one point five four to zero point six five, while still showing finite-sum ringing."
+    },
+    {
+      "id": "08_scale",
+      "visual_kind": "scale",
+      "title": "What carries to higher heights?",
+      "narration": "Every exact geometric and angular identity in this film holds at any finite height away from the pole at s equals one. Fixed numerical budgets do not. Testing five sigma values at heights up to ten thousand against fifty digit reference evaluations shows that keeping one hundred and twenty eight Euler Maclaurin terms eventually diverges dramatically. Raising the summation cutoff to five thousand and sixty four at height ten thousand brought the maximum error across those five probes down to four point five six times ten to the minus ten. Those twenty sparse probes guide adaptive scaling, but they do not certify a full high-altitude surface or an exhaustive zero count."
+    },
+    {
+      "id": "09_novelty",
+      "visual_kind": "novelty",
+      "title": "An instrument for asking sharper questions",
+      "narration": "Domain coloring, contour winding, three dimensional zeta plots, Speiser's derivative criterion, and explicit prime formulas are all established mathematics. We claim no new theorem and no historical priority over those tools. The contribution of Graph Two is putting them in one reproducible, auditable workspace: rotating three dimensional output ribbons to test zero pivots, sighting end-on along height t, coloring by rotation-invariant derivative magnitude, testing local one-turn and two-turn phase loops, and linking independent Julia verification directly to the visual data."
+    },
+    {
+      "id": "10_outro",
+      "visual_kind": "outro",
+      "title": "Explore rotation and phase loops in Graph2",
+      "narration": "You can test every view yourself in the open-source Graph Two Windows application. Orbit the three dimensional zeta ribbon around individual zeros, switch to end-on projection, toggle radial compression, and open the local-origins and contour-winding labs. All code, numerical receipts, Julia checks, captions, and source attributions are published in the repository. Mark Noon, an independent researcher, directed the exploration as human co-creator, with A I tools assisting implementation, verification, narration, and video production, and illustrative scenes labeled separately from computed data. Rotate the picture, check the numbers, and see what questions emerge next."
+    }
+  ]
+}

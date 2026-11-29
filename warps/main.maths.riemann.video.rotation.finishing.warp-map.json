@@ -1,0 +1,35 @@
+{
+  "bubble_uuid": "01a22943-eb85-7dee-9c5b-4ea6c1fbaf10",
+  "current_slice": "slice-0",
+  "goal": "Review Edition 2, correct phase and derivative-zero wording, add subtle transition sound, verify and publish a separate YouTube cut with trace-linked evidence",
+  "intelligence_baseline": "host-current",
+  "invariants": [],
+  "required_slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.video.rotation.finishing.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a22943-eb85-79f7-8375-7bc7f18032dc"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.video.rotation.finishing.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a22943-eb85-74d2-a0a3-95ef12c9d404"
+    }
+  ],
+  "schema": "warp-bubble-map-v1",
+  "warp_id": "main.maths.riemann.video.rotation.finishing"
+}

@@ -1,0 +1,17 @@
+{
+  "trace_id": "graph.riemann.video.rotation.baseline",
+  "recorded_at_utc": "2026-11-29T17:19:46.036257+00:00",
+  "git_head": "d462f6b3a6b05ef4dd74c8c834101f434719e363",
+  "branch": "graph/zeta-spiral-versions-20261129",
+  "video_1_preserved": true,
+  "input_hashes": {
+    "research/zeta-surface/surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "research/zeta-surface/output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0",
+    "research/zeta-surface/root-checks.json": "b7d94a9c98694debe988ac68722ba2a6cb81989428838d61a2fbadeb7d6ea2db",
+    "research/zeta-surface/symmetry-checks.json": "e44b8df63df2425fc3d9b7d5f84c445aaf8326269aa909aaf11c5698c2c5d6f4",
+    "research/zeta-video/script.json": "20a53cab1c58ec762cfdb91c196d4df73561e3bfa6321aa254d661bb5c29aaa5",
+    "research/zeta-video/release/publication-receipt.json": "5806eb95a75be9cbfba02657e348694e1df2a61e57add3ae8f8801ec83641fd6",
+    "windows-app/main.app.windows.riemann.origins.cs": "cae1e0f3c821fa5ba6ac8f93847ca39d3c8dd941985f925e11024d33d2d57504",
+    "windows-app/main.app.windows.riemann.contours.cs": "16d8f8942ac09c4c7525d1f12212d721ee00b60f67bc1f8c848133bd5a77f307"
+  }
+}

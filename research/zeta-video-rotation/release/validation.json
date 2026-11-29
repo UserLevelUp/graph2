@@ -1,0 +1,31 @@
+{
+  "trace_id": "graph.riemann.video.rotation.production.validation",
+  "utc": "2026-11-29T17:59:50.880813+00:00",
+  "video": "C:\\src\\graph2\\research\\zeta-video-rotation\\release\\graph2-zeta-rotation-in-color-and-3d.mp4",
+  "video_sha256": "0ac1b224df30c1c984bcafc79882f4a909ead2b336641e4bc9a3ef78b1271838",
+  "bytes": 128243910,
+  "duration": 811.92,
+  "expected_duration": 811.9166666666666,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 24.0,
+  "video_codec": "h264",
+  "full_video_audio_decode": "passed",
+  "chapters": 14,
+  "loudness": {
+    "input_i": "-16.02",
+    "input_tp": "-1.60",
+    "input_lra": "2.70",
+    "input_thresh": "-26.33",
+    "output_i": "-16.00",
+    "output_tp": "-1.53",
+    "output_lra": "2.70",
+    "output_thresh": "-26.31",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.00"
+  },
+  "subtitle_timing": "Approximate sentence weights; embedded mov_text and separate SRT.",
+  "audio_policy": "Uniform local edge-tts voice (en-US-AvaNeural); all stock/AI clip source audio discarded."
+}

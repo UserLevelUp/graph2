@@ -1,0 +1,35 @@
+{
+  "bubble_uuid": "01a22851-e726-7218-95eb-353935da7ad5",
+  "current_slice": "slice-0",
+  "goal": "Render and decode-verify all 1080p24 scientific chapters and stills for Video 2 showing 3D rotation pivots, end-on winding, and local-origin/boundary phase turns",
+  "intelligence_baseline": "host-current",
+  "invariants": [],
+  "required_slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.video.rotation.animation.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a22851-e726-79c0-9446-f45c6f93a3ac"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.video.rotation.animation.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a22851-e726-7a60-bf4b-8831b05a5225"
+    }
+  ],
+  "schema": "warp-bubble-map-v1",
+  "warp_id": "main.maths.riemann.video.rotation.animation"
+}

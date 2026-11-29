@@ -1,0 +1,24 @@
+{
+  "traceId": "graph.riemann.video.rotation.animation",
+  "chapter": "03_coloring",
+  "kind": "coloring",
+  "frames": 1252,
+  "fps": 24,
+  "duration": 52.166666666666664,
+  "size": [
+    1920,
+    1080
+  ],
+  "renderSeconds": 51.54409789998317,
+  "sourceHashes": {
+    "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0",
+    "rotation-data.json": "8c47997a3f266147e50f6bae659f11fadb30661e284b2c1cd01e7a063e4d40a5"
+  },
+  "rendererSha256": "a0dfca456813e49f5ba49c25ab3d434dfda749690a58c4030943d548df9feb7a",
+  "output": {
+    "path": "C:\\src\\graph2\\research\\zeta-video-rotation\\renders\\03_coloring.mp4",
+    "bytes": 14027536,
+    "sha256": "35e2b8cc22c45dd851f35b2bbdea26cf070ecc389f04bb746c29a2d5ac19b163"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "trace_id": "graph.riemann.video.rotation.production.publish",
+  "title": "A New Perspective on the Riemann Hypothesis: Zeta in Color, 3D, and Rotation",
+  "descriptionCharacters": 4375,
+  "status": "uploading",
+  "requested_visibility": "public",
+  "category": "Education",
+  "publication_ready": true,
+  "edition_1_url": "https://youtu.be/3QHGlRLvFTw",
+  "video": "C:\\src\\graph2\\research\\zeta-video-rotation\\release\\finished\\graph2-zeta-rotation-finished.mp4",
+  "thumbnail": "C:\\src\\graph2\\research\\zeta-video-rotation\\release\\thumbnail.png",
+  "captions": "C:\\src\\graph2\\research\\zeta-video-rotation\\release\\finished\\captions.en.srt",
+  "ai_generated_realistic_recreations": true,
+  "publish_owner": "root coordinator (YouTube Studio)",
+  "video_sha256": "641b0811cb2a9e17c277045ad2f7363ca4ab58c9af93b073c975675a71136450",
+  "duration": 811.92,
+  "public_source_verified": true,
+  "source_repository": {
+    "isPrivate": false,
+    "nameWithOwner": "UserLevelUp/graph2",
+    "url": "https://github.com/UserLevelUp/graph2"
+  },
+  "baseline_video": "C:\\src\\graph2\\research\\zeta-video-rotation\\release\\graph2-zeta-rotation-in-color-and-3d.mp4",
+  "baseline_video_sha256": "0ac1b224df30c1c984bcafc79882f4a909ead2b336641e4bc9a3ef78b1271838",
+  "description": "C:\\src\\graph2\\research\\zeta-video-rotation\\release\\finished\\youtube-description.txt"
+}

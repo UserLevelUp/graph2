@@ -1,0 +1,39 @@
+{
+  "trace_id": "graph.riemann.video.rotation.finishing.validation",
+  "utc": "2026-11-29T21:49:08.980345+00:00",
+  "source_sha256": "0ac1b224df30c1c984bcafc79882f4a909ead2b336641e4bc9a3ef78b1271838",
+  "source_preserved": true,
+  "video": "C:\\src\\graph2\\research\\zeta-video-rotation\\release\\finished\\graph2-zeta-rotation-finished.mp4",
+  "video_sha256": "641b0811cb2a9e17c277045ad2f7363ca4ab58c9af93b073c975675a71136450",
+  "bytes": 129104503,
+  "full_audio_video_decode": "passed",
+  "loudness": {
+    "input_i": "-16.02",
+    "input_tp": "-1.59",
+    "input_lra": "2.80",
+    "input_thresh": "-26.44",
+    "output_i": "-15.99",
+    "output_tp": "-1.60",
+    "output_lra": "2.70",
+    "output_thresh": "-26.42",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.01"
+  },
+  "duration_seconds": 811.9166666666666,
+  "corrected_chapters": [
+    "04b_endon_winding",
+    "06b_local_origins"
+  ],
+  "chapter_count": 14,
+  "cue_count": 13,
+  "caption_timing": "Approximate sentence-weight timing; same voice onset and chapter boundaries.",
+  "visual_review": {
+    "method": "Reviewed baseline 20-frame contact sheet plus corrected panels and frames from final export",
+    "review_frames": [
+      "review-endon.png",
+      "review-local-loops.png"
+    ],
+    "findings": "Panels fit without clipping; phase direction and derivative multiplicity qualified; finite-loop threshold labeled as observation; small nonzero derivative displayed with significant digits."
+  },
+  "transition_placement": "All 13 cues fall entirely in chapter pauses, ending at least 0.14 seconds before narration."
+}

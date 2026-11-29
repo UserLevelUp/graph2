@@ -1,0 +1,35 @@
+{
+  "bubble_uuid": "01a22851-e71c-73b7-9edf-0ea5bd50f184",
+  "current_slice": "slice-0",
+  "goal": "Audit and verify in Python and Julia the 3D axis-orbit zero pivot, Gram false crossing, end-on winding, local-origin 1-vs-2-turn saddle, and 29-turn strip boundary claims",
+  "intelligence_baseline": "host-current",
+  "invariants": [],
+  "required_slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.video.rotation.math.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a22851-e71c-75af-813b-963fc2c637da"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.video.rotation.math.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a22851-e71c-7f05-bf2f-ec21d395d5d7"
+    }
+  ],
+  "schema": "warp-bubble-map-v1",
+  "warp_id": "main.maths.riemann.video.rotation.math"
+}

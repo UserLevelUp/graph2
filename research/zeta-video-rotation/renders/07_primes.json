@@ -1,0 +1,24 @@
+{
+  "traceId": "graph.riemann.video.rotation.animation",
+  "chapter": "07_primes",
+  "kind": "primes",
+  "frames": 1195,
+  "fps": 24,
+  "duration": 49.791666666666664,
+  "size": [
+    1920,
+    1080
+  ],
+  "renderSeconds": 10.947032299998682,
+  "sourceHashes": {
+    "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0",
+    "rotation-data.json": "8c47997a3f266147e50f6bae659f11fadb30661e284b2c1cd01e7a063e4d40a5"
+  },
+  "rendererSha256": "6b547b3716564232af78986df6f80b6402558dafc7d93ea776d115be411fe146",
+  "output": {
+    "path": "C:\\src\\graph2\\research\\zeta-video-rotation\\renders\\07_primes.mp4",
+    "bytes": 664995,
+    "sha256": "eb57ec9cf5e592374024b085069b234e51ac7205adedb496fde1627e857d16cd"
+  }
+}

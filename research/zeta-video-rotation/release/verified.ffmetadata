@@ -1,0 +1,78 @@
+;FFMETADATA1
+major_brand=isom
+minor_version=512
+compatible_brands=isomiso2avc1mp41
+title=A New Perspective on the Riemann Hypothesis: Zeta in Color, 3D, and Rotation
+artist=Mark Noon
+comment=Computed mathematical graphics\; illustrative AI and licensed stock footage disclosed on screen.
+encoder=Lavf61.7.100
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=62250
+title=Zeta in color, 3D, and rotation
+[CHAPTER]
+TIMEBASE=1/1000
+START=62250
+END=139375
+title=How people have pictured zeta and its angles
+[CHAPTER]
+TIMEBASE=1/1000
+START=139375
+END=195292
+title=Why the surface looks like ribbons
+[CHAPTER]
+TIMEBASE=1/1000
+START=195292
+END=274583
+title=The rotation equation: swirling ribbons, motionless zeros
+[CHAPTER]
+TIMEBASE=1/1000
+START=274583
+END=326750
+title=Colors measure sensitivity, invariant under rotation
+[CHAPTER]
+TIMEBASE=1/1000
+START=326750
+END=382417
+title=Close-up: ribbons whirling around stationary zeros
+[CHAPTER]
+TIMEBASE=1/1000
+START=382417
+END=436458
+title=Looking down the height axis: end-on complex winding
+[CHAPTER]
+TIMEBASE=1/1000
+START=436458
+END=478250
+title=Compress radius while preserving every angle
+[CHAPTER]
+TIMEBASE=1/1000
+START=478250
+END=541042
+title=Exact rotation identities, checks, and external proof
+[CHAPTER]
+TIMEBASE=1/1000
+START=541042
+END=627500
+title=Rotating around input points: saddles, Speiser, and 29 turns
+[CHAPTER]
+TIMEBASE=1/1000
+START=627500
+END=677292
+title=Zero heights drive phase rotation in the prime staircase
+[CHAPTER]
+TIMEBASE=1/1000
+START=677292
+END=722708
+title=What carries to higher heights?
+[CHAPTER]
+TIMEBASE=1/1000
+START=722708
+END=764167
+title=An instrument for asking sharper questions
+[CHAPTER]
+TIMEBASE=1/1000
+START=764167
+END=811917
+title=Explore rotation and phase loops in Graph2

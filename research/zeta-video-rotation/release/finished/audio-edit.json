@@ -1,0 +1,87 @@
+{
+  "trace_id": "graph.riemann.video.rotation.finishing.audio",
+  "total_samples": 38972000,
+  "rate": 48000,
+  "peak": 0.831756591796875,
+  "cues": [
+    {
+      "chapter": "01b_history",
+      "start": 61.2,
+      "end": 62.6,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "02_geometry",
+      "start": 138.325,
+      "end": 139.725,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "02b_rotation_pivot",
+      "start": 194.24166666666665,
+      "end": 195.64166666666665,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "03_coloring",
+      "start": 273.5333333333333,
+      "end": 274.9333333333333,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "04_zeros",
+      "start": 325.7,
+      "end": 327.09999999999997,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "04b_endon_winding",
+      "start": 381.3666666666667,
+      "end": 382.76666666666665,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "05_compression",
+      "start": 435.40833333333336,
+      "end": 436.80833333333334,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "06_proof",
+      "start": 477.20000000000005,
+      "end": 478.6,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "06b_local_origins",
+      "start": 539.9916666666668,
+      "end": 541.3916666666668,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "07_primes",
+      "start": 626.4500000000002,
+      "end": 627.8500000000001,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "08_scale",
+      "start": 676.2416666666668,
+      "end": 677.6416666666668,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "09_novelty",
+      "start": 721.6583333333334,
+      "end": 723.0583333333334,
+      "peak_dbfs": -34
+    },
+    {
+      "chapter": "10_outro",
+      "start": 763.1166666666668,
+      "end": 764.5166666666668,
+      "peak_dbfs": -34
+    }
+  ],
+  "note": "Original synthesized cue in chapter pause, ending 0.15s before next narration; no continuous music."
+}

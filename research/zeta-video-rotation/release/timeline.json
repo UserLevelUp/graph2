@@ -1,0 +1,135 @@
+{
+  "trace_id": "graph.riemann.video.rotation.production.captions",
+  "duration": 811.9166666666666,
+  "fps": 24,
+  "chapters": [
+    {
+      "id": "01_overview",
+      "title": "Zeta in color, 3D, and rotation",
+      "start": 0.0,
+      "end": 62.25,
+      "duration": 62.25,
+      "voice_start": 0.5,
+      "voice_end": 60.74
+    },
+    {
+      "id": "01b_history",
+      "title": "How people have pictured zeta and its angles",
+      "start": 62.25,
+      "end": 139.375,
+      "duration": 77.125,
+      "voice_start": 62.75,
+      "voice_end": 137.846
+    },
+    {
+      "id": "02_geometry",
+      "title": "Why the surface looks like ribbons",
+      "start": 139.375,
+      "end": 195.29166666666666,
+      "duration": 55.916666666666664,
+      "voice_start": 139.875,
+      "voice_end": 193.755
+    },
+    {
+      "id": "02b_rotation_pivot",
+      "title": "The rotation equation: swirling ribbons, motionless zeros",
+      "start": 195.29166666666666,
+      "end": 274.5833333333333,
+      "duration": 79.29166666666667,
+      "voice_start": 195.79166666666666,
+      "voice_end": 273.07166666666666
+    },
+    {
+      "id": "03_coloring",
+      "title": "Colors measure sensitivity, invariant under rotation",
+      "start": 274.5833333333333,
+      "end": 326.75,
+      "duration": 52.166666666666664,
+      "voice_start": 275.0833333333333,
+      "voice_end": 325.24333333333334
+    },
+    {
+      "id": "04_zeros",
+      "title": "Close-up: ribbons whirling around stationary zeros",
+      "start": 326.75,
+      "end": 382.4166666666667,
+      "duration": 55.666666666666664,
+      "voice_start": 327.25,
+      "voice_end": 380.89
+    },
+    {
+      "id": "04b_endon_winding",
+      "title": "Looking down the height axis: end-on complex winding",
+      "start": 382.4166666666667,
+      "end": 436.45833333333337,
+      "duration": 54.041666666666664,
+      "voice_start": 382.9166666666667,
+      "voice_end": 434.92466666666667
+    },
+    {
+      "id": "05_compression",
+      "title": "Compress radius while preserving every angle",
+      "start": 436.45833333333337,
+      "end": 478.25000000000006,
+      "duration": 41.791666666666664,
+      "voice_start": 436.95833333333337,
+      "voice_end": 476.7263333333334
+    },
+    {
+      "id": "06_proof",
+      "title": "Exact rotation identities, checks, and external proof",
+      "start": 478.25000000000006,
+      "end": 541.0416666666667,
+      "duration": 62.791666666666664,
+      "voice_start": 478.75000000000006,
+      "voice_end": 539.518
+    },
+    {
+      "id": "06b_local_origins",
+      "title": "Rotating around input points: saddles, Speiser, and 29 turns",
+      "start": 541.0416666666667,
+      "end": 627.5000000000001,
+      "duration": 86.45833333333333,
+      "voice_start": 541.5416666666667,
+      "voice_end": 625.9976666666668
+    },
+    {
+      "id": "07_primes",
+      "title": "Zero heights drive phase rotation in the prime staircase",
+      "start": 627.5000000000001,
+      "end": 677.2916666666667,
+      "duration": 49.791666666666664,
+      "voice_start": 628.0000000000001,
+      "voice_end": 675.7840000000001
+    },
+    {
+      "id": "08_scale",
+      "title": "What carries to higher heights?",
+      "start": 677.2916666666667,
+      "end": 722.7083333333334,
+      "duration": 45.416666666666664,
+      "voice_start": 677.7916666666667,
+      "voice_end": 721.1836666666668
+    },
+    {
+      "id": "09_novelty",
+      "title": "An instrument for asking sharper questions",
+      "start": 722.7083333333334,
+      "end": 764.1666666666667,
+      "duration": 41.458333333333336,
+      "voice_start": 723.2083333333334,
+      "voice_end": 762.6403333333334
+    },
+    {
+      "id": "10_outro",
+      "title": "Explore rotation and phase loops in Graph2",
+      "start": 764.1666666666667,
+      "end": 811.9166666666667,
+      "duration": 47.75,
+      "voice_start": 764.6666666666667,
+      "voice_end": 810.4106666666668
+    }
+  ],
+  "narration_delay_seconds": 0.5,
+  "captions": "Approximate sentence-weight timing, not word-aligned transcription."
+}

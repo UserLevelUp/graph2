@@ -1,0 +1,24 @@
+{
+  "traceId": "graph.riemann.video.rotation.animation",
+  "chapter": "05_compression",
+  "kind": "compression",
+  "frames": 1003,
+  "fps": 24,
+  "duration": 41.791666666666664,
+  "size": [
+    1920,
+    1080
+  ],
+  "renderSeconds": 40.261121099989396,
+  "sourceHashes": {
+    "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0",
+    "rotation-data.json": "8c47997a3f266147e50f6bae659f11fadb30661e284b2c1cd01e7a063e4d40a5"
+  },
+  "rendererSha256": "a0dfca456813e49f5ba49c25ab3d434dfda749690a58c4030943d548df9feb7a",
+  "output": {
+    "path": "C:\\src\\graph2\\research\\zeta-video-rotation\\renders\\05_compression.mp4",
+    "bytes": 9824818,
+    "sha256": "da7dd2896f447d3e684c8232a6c666ee40411c3fa0d2cccd5bc81b56bc61e014"
+  }
+}

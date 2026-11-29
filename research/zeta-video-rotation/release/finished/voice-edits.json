@@ -1,0 +1,14 @@
+[
+  {
+    "id": "04b_endon_winding",
+    "time_fit_ratio": 1.0087678818643289,
+    "voice": "en-US-AvaNeural",
+    "text_sha256": "22c0a8cabe0da4655e9efc41ad96dd730bc5077f5e04a1ecd3822bea7aed4132"
+  },
+  {
+    "id": "06b_local_origins",
+    "time_fit_ratio": 1.0082409775504402,
+    "voice": "en-US-AvaNeural",
+    "text_sha256": "c4af0d05fc5b6e0bd9c66c9a8195a12cb6ce196a4c2decc11853e4216bcae833"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "trace_id": "graph.riemann.video.rotation.production.visual_review",
+  "reviewed_at_utc": "2026-11-29T18:01:33.601528+00:00",
+  "predecessor": "research/zeta-video-rotation/release/visual-review.json",
+  "video_path": "research/zeta-video-rotation/release/graph2-zeta-rotation-in-color-and-3d.mp4",
+  "video_sha256": "0ac1b224df30c1c984bcafc79882f4a909ead2b336641e4bc9a3ef78b1271838",
+  "contact_sheet": "research/zeta-video-rotation/release/contact-sheet.png",
+  "contact_sheet_sha256": "8786a155a92b8b49bf5c791e2a234d88ce84d55cd784b768df16bbf2749377bf",
+  "inspected_frame_count": 20,
+  "inspected_frames": [
+    {
+      "name": "01_overview.png",
+      "sha256": "99a5bcfac2ad18975aad9543742e22b96c58ac43ae19386023aacb8cd6f52972"
+    },
+    {
+      "name": "02_geometry.png",
+      "sha256": "2db62114af8263503a93d1fff70ebbe39c50bd97d03804b4045866b6a6ae64a7"
+    },
+    {
+      "name": "02b_rotation_pivot.png",
+      "sha256": "21be697e9164f53b4f53560a423e6e6ac8762a5d9bb73fbe2125967d819a9ab3"
+    },
+    {
+      "name": "03_coloring.png",
+      "sha256": "67fc26a3a09f62193c288a02af567268a6e86465b275296cab4d64b81ea59bb8"
+    },
+    {
+      "name": "04_zeros.png",
+      "sha256": "f1c762c916ac8ee7c3fc7a1598c343edef0c3f755ca0ecf11f21ba57a88ee170"
+    },
+    {
+      "name": "04b_endon_winding.png",
+      "sha256": "0a5930dc038862fc92f2038491ded73b8510109b3a63e8128668f55cca78872f"
+    },
+    {
+      "name": "05_compression.png",
+      "sha256": "f731478b77142c95140852a91b459a150ac439dad98f29cec55744e07626d0ee"
+    },
+    {
+      "name": "06_proof.png",
+      "sha256": "a7f039f3c21c85ce5f520fa6f1d71c20bdf2fe9435108bcbdffaabfca2b1a285"
+    },
+    {
+      "name": "06b_local_origins.png",
+      "sha256": "ce0c4abe43df955d41c98c929b5367b7c486affd0c070ab518b882bf9a2115f4"
+    },
+    {
+      "name": "07_primes.png",
+      "sha256": "30952d322db2c34aaff1ef008a00dd8671c104b5ec832ce612c48cdfac3b7262"
+    },
+    {
+      "name": "08_scale.png",
+      "sha256": "90a23d4ccae383d075b125065f8319fa61b2421af75055b4512fde44ffd1e1c5"
+    },
+    {
+      "name": "09_novelty.png",
+      "sha256": "d0781b728e9bccc107166dced5311ee336756daf56c62f56fbf0b7c551945c85"
+    },
+    {
+      "name": "10_outro.png",
+      "sha256": "798ba1c602f71cac468e8d157e00737184a8d4dd5dce2d1de1b80255b70758e7"
+    },
+    {
+      "name": "art-intro.png",
+      "sha256": "f41f8ba51a14c2de59ead29fa097d1cb64ba68b1410d191c99780b283c2d9ed6"
+    },
+    {
+      "name": "history-chalk.png",
+      "sha256": "dafa66865a05b9bd6e7a98a4498abe583f50698ebf4e5bcf069a19485ff4fe1b"
+    },
+    {
+      "name": "history-computer.png",
+      "sha256": "fa26d9818cf601c059acf159ffeb181e9f76baee9e64a3072857c7471451a4de"
+    },
+    {
+      "name": "history-native.png",
+      "sha256": "8471687eed3d409e7c42adeaf4188a01b1661c0675438c6e7cd20247be92b7b1"
+    },
+    {
+      "name": "history-paper.png",
+      "sha256": "6c6f6a7ab297e0b29806f11ab6190ce680f1420be04ab12b06ca77f5ec687208"
+    },
+    {
+      "name": "outro-embedded-app.png",
+      "sha256": "b5d30024a54c888681263418d123b65eb240f024b8f04d32dcc15fe492075d8c"
+    },
+    {
+      "name": "outro-final.png",
+      "sha256": "88903d0fbe6bc5562b8eea47f95079b082474fac832acd1e20cc8c70bd7f75b8"
+    }
+  ],
+  "findings": "Verified pure horizontal turntable (el = 0.14 constant) keeping all 29 pink zero points pixel-stationary, full multicolored ribbon sheets enabled in 02b_rotation_pivot and 04_zeros, and explicit 3D rotation equations + live alpha substitution cards readable across all 20 sampled frames."
+}

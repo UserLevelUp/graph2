@@ -1,0 +1,17 @@
+__pycache__/
+audio/*.mp3
+renders/*.mp4
+renders/*.log
+release/*.mp4
+release/*.log
+*.log
+*.wav
+release/audio/
+release/logs/
+release/visuals/
+release/finished/*.mp4
+release/finished/*.mp3
+release/finished/*-panel.png
+release/finished/visuals.txt
+release/qa/
+release/contact-sheet.png

@@ -1,0 +1,16 @@
+{
+  "trace_id": "graph.riemann.video.rotation.math.acceptance",
+  "accepted_at_utc": "2026-11-29T17:31:36.927052+00:00",
+  "status": "accepted",
+  "summary": "Python Euler-Maclaurin and independent Julia SpecialFunctions.jl checks verified 3D rotation invariance, Gram false crossing vs Zero #1 stationary pivot, asinh phase invariance, local-origin 1/1/1 vs 2/2/2 saddle vs 2/2/1 shifted-center windings, and 29-turn strip boundary count.",
+  "fingerprints": {
+    "research/zeta-video-rotation/math/rotation_checks.py": "03b3a52c39ed99511a281f1732c7a9c8f551c656bd8c2aa3ccb28ee8c1ca083a",
+    "research/zeta-video-rotation/math/rotation-data.json": "8c47997a3f266147e50f6bae659f11fadb30661e284b2c1cd01e7a063e4d40a5",
+    "research/zeta-video-rotation/math/audit-notes.md": "d04f2e583c4640d6fc8b55cf21e679db9cfecee5dce2a0dd3a6e7b74f86035d4",
+    "research/zeta-video-rotation/math/julia/main.maths.riemann.video.rotation.julia.check.jl": "0ce75554da0c0ef70073853d8fb1f5033adfc68ccc1249517d9d97aa4e6a736a",
+    "research/zeta-video-rotation/math/julia/main.maths.riemann.video.rotation.julia.results.json": "a3904e12dd6f781b4a1323f6e0efc90c5a23f62d770573c0ef6376dd101ca77d",
+    "research/zeta-video-rotation/script.json": "3d60f66c773451a1f21edb7bb3f3b197f78498719f8cffb7cc0f4246016a266e",
+    "research/zeta-video/math/scale-check.json": "30d52a0807efcb6beff9cabe0daa1804894db6c437340401da0bf6a877247589",
+    "research/zeta-video/math/julia/main.maths.riemann.video.julia.results.json": "f5d7c59865d3fdb58cea46d3bce43c7f5a3aa9d46947307dc05b2c812841c144"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "bubble_uuid": "01a22851-e730-731c-b048-991b87753ac1",
+  "current_slice": "slice-0",
+  "goal": "Synthesize uniform local narration, assemble and loudness/decode-verify Video 2 MP4, captions, chapters, thumbnail, visual QA frames, and YouTube upload package",
+  "intelligence_baseline": "host-current",
+  "invariants": [],
+  "required_slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.video.rotation.production.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a22851-e730-7f6a-bbfa-3931e17d82bb"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.video.rotation.production.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a22851-e730-7223-9700-6666b1f25539"
+    }
+  ],
+  "schema": "warp-bubble-map-v1",
+  "warp_id": "main.maths.riemann.video.rotation.production"
+}

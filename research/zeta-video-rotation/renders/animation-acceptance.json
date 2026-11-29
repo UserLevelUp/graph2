@@ -1,0 +1,9 @@
+{
+  "trace_id": "graph.riemann.video.rotation.animation.acceptance",
+  "accepted_at_utc": "2026-11-29T17:47:01.986279+00:00",
+  "status": "accepted",
+  "chapters_rendered": 14,
+  "renders_validation_sha256": "7d92b961e279e6dc553d32570889598d1ea18a4bf0f2dd280c5785b38f0a0dc2",
+  "visual_review_sha256": "61ccd1a9f0129faf000ab959e79b9eda1a055d1a3685a867fd62ab2eb4cd21e2",
+  "renderer_sha256": "6b547b3716564232af78986df6f80b6402558dafc7d93ea776d115be411fe146"
+}

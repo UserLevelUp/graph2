@@ -1,0 +1,18 @@
+{
+  "trace_id": "graph.riemann.video.rotation.production.acceptance",
+  "accepted_at_utc": "2026-11-29T18:01:33.698009+00:00",
+  "predecessor": "research/zeta-video-rotation/release/assembly-acceptance.json",
+  "status": "accepted_local_assembly_ready_for_upload",
+  "youtube_upload_status": "assembled_verified_not_uploaded",
+  "video_1_receipt_unchanged": true,
+  "deliverables": {
+    "research/zeta-video-rotation/release/graph2-zeta-rotation-in-color-and-3d.mp4": "0ac1b224df30c1c984bcafc79882f4a909ead2b336641e4bc9a3ef78b1271838",
+    "research/zeta-video-rotation/release/validation.json": "6522b3f06dfbf5d43691a8bdd5e1fc19fbe2e72b2a527ec6944d9671e366f053",
+    "research/zeta-video-rotation/release/visual-review.v2.json": "9a51ecfd6a4217ca24ad3fd46410856120f1a1a3f84eb6d3c3b86dc0ed35d1af",
+    "research/zeta-video-rotation/release/thumbnail.png": "592c0a27388a575eb4afe2f5fc82c130c0b293abf46bd39472e53f9e6e1ccd69",
+    "research/zeta-video-rotation/release/captions.en.srt": "f5bbaaf44af19777dd9ab0361afaf814d2586547d1afcface5138c43099a8179",
+    "research/zeta-video-rotation/release/youtube-description.txt": "69a137be2e5141202b23291648a0c9ee7c4bb13a4eced630dee5172b323298f2",
+    "research/zeta-video-rotation/media-manifest.json": "2b8012a8201bf897dc4ccb18fa1db98eae8c2b465e09c67f185a86e0969ec4e6",
+    "research/zeta-video-rotation/publication.json": "05d8252487ba832c04973cc71bceb134d63cd57312b863c68b8152b90560ad46"
+  }
+}

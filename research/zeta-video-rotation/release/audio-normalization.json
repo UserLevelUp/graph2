@@ -1,0 +1,523 @@
+{
+  "chapters": [
+    {
+      "id": "01_overview",
+      "input": {
+        "source_sha256": "409b06a82ea302043b325b8769a28e1d0e546d75768d94110b3868cbb356aae9",
+        "duration": 62.25,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.79",
+        "input_tp": "-5.95",
+        "input_lra": "2.90",
+        "input_thresh": "-31.13",
+        "output_i": "-16.00",
+        "output_tp": "-1.80",
+        "output_lra": "2.70",
+        "output_thresh": "-26.35",
+        "normalization_type": "dynamic",
+        "target_offset": "0.00"
+      },
+      "normalization": {
+        "input_i": "-20.79",
+        "input_tp": "-5.95",
+        "input_lra": "2.90",
+        "input_thresh": "-31.13",
+        "output_i": "-16.00",
+        "output_tp": "-1.80",
+        "output_lra": "2.70",
+        "output_thresh": "-26.35",
+        "normalization_type": "dynamic",
+        "target_offset": "0.00"
+      },
+      "normalized_sha256": "fea07f926ff08c00bd4863dddda17c10dc25a141dc39d84dac5b648217ec5bd6",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "01b_history",
+      "input": {
+        "source_sha256": "ab2949ebc1920278f9f3770046b1ba28f782b687daf2f4efd331eb30b3f97e84",
+        "duration": 77.125,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.86",
+        "input_tp": "-5.90",
+        "input_lra": "1.90",
+        "input_thresh": "-31.18",
+        "output_i": "-16.07",
+        "output_tp": "-1.80",
+        "output_lra": "1.80",
+        "output_thresh": "-26.37",
+        "normalization_type": "dynamic",
+        "target_offset": "0.07"
+      },
+      "normalization": {
+        "input_i": "-20.86",
+        "input_tp": "-5.90",
+        "input_lra": "1.90",
+        "input_thresh": "-31.18",
+        "output_i": "-16.00",
+        "output_tp": "-1.80",
+        "output_lra": "1.90",
+        "output_thresh": "-26.30",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.00"
+      },
+      "normalized_sha256": "6ac083f9069dad862279b01c9e38d0271188ca1fa04c02ae7f913fe5e544e7ae",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "02_geometry",
+      "input": {
+        "source_sha256": "ff35e3651c2286eea3d91cd1e5b86106c35dead4995311dedd17e158fc758554",
+        "duration": 55.916666666666664,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.87",
+        "input_tp": "-6.51",
+        "input_lra": "2.40",
+        "input_thresh": "-31.20",
+        "output_i": "-16.10",
+        "output_tp": "-1.89",
+        "output_lra": "2.30",
+        "output_thresh": "-26.42",
+        "normalization_type": "dynamic",
+        "target_offset": "0.10"
+      },
+      "normalization": {
+        "input_i": "-20.87",
+        "input_tp": "-6.51",
+        "input_lra": "2.40",
+        "input_thresh": "-31.20",
+        "output_i": "-16.00",
+        "output_tp": "-1.80",
+        "output_lra": "2.30",
+        "output_thresh": "-26.32",
+        "normalization_type": "dynamic",
+        "target_offset": "0.00"
+      },
+      "normalized_sha256": "57787eac6b1b9fe60680d7bc91a44c2c713ed069ea161134f41a8fd6bd78c7f5",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "02b_rotation_pivot",
+      "input": {
+        "source_sha256": "ef31591b6371f1427f1f355b974687dbca184902201ae061c531480a48b42d6e",
+        "duration": 79.29166666666667,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.57",
+        "input_tp": "-5.29",
+        "input_lra": "2.20",
+        "input_thresh": "-30.83",
+        "output_i": "-15.99",
+        "output_tp": "-1.80",
+        "output_lra": "1.90",
+        "output_thresh": "-26.24",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.01"
+      },
+      "normalization": {
+        "input_i": "-20.57",
+        "input_tp": "-5.29",
+        "input_lra": "2.20",
+        "input_thresh": "-30.83",
+        "output_i": "-16.00",
+        "output_tp": "-1.80",
+        "output_lra": "1.90",
+        "output_thresh": "-26.25",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.00"
+      },
+      "normalized_sha256": "b03b2a949433b71eb48bc8dd0e7238baee966c86a1538c140072f74ea3e1ddbc",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "03_coloring",
+      "input": {
+        "source_sha256": "a27953b1c0f592dfa46984a7198b6e28e12dd177cab9b74f7b5fa0082fdbbd0a",
+        "duration": 52.166666666666664,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.63",
+        "input_tp": "-6.61",
+        "input_lra": "2.20",
+        "input_thresh": "-30.92",
+        "output_i": "-16.17",
+        "output_tp": "-1.93",
+        "output_lra": "2.10",
+        "output_thresh": "-26.48",
+        "normalization_type": "dynamic",
+        "target_offset": "0.17"
+      },
+      "normalization": {
+        "input_i": "-20.63",
+        "input_tp": "-6.62",
+        "input_lra": "2.10",
+        "input_thresh": "-30.91",
+        "output_i": "-16.00",
+        "output_tp": "-1.99",
+        "output_lra": "2.10",
+        "output_thresh": "-26.31",
+        "normalization_type": "linear",
+        "target_offset": "-0.00"
+      },
+      "normalized_sha256": "9362ab3146dcd343648d3e72f549b6145c1dda0d0eb14064f7116d64866dd0d0",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "04_zeros",
+      "input": {
+        "source_sha256": "f43dc006d10ffdb74201b9a00aa4ca4cfda68a61b079ca4c37e1ce0dac16a52f",
+        "duration": 55.666666666666664,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.68",
+        "input_tp": "-6.56",
+        "input_lra": "3.40",
+        "input_thresh": "-31.00",
+        "output_i": "-16.35",
+        "output_tp": "-2.15",
+        "output_lra": "2.90",
+        "output_thresh": "-26.65",
+        "normalization_type": "dynamic",
+        "target_offset": "0.35"
+      },
+      "normalization": {
+        "input_i": "-20.57",
+        "input_tp": "-6.56",
+        "input_lra": "3.40",
+        "input_thresh": "-30.87",
+        "output_i": "-15.88",
+        "output_tp": "-1.88",
+        "output_lra": "3.30",
+        "output_thresh": "-26.20",
+        "normalization_type": "linear",
+        "target_offset": "-0.12"
+      },
+      "normalized_sha256": "77bde4945e37f048ce7403f3b3deadf64a48580514470af784fd8119a59756eb",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "04b_endon_winding",
+      "input": {
+        "source_sha256": "c6572caf93015008a7b148c841af24f658f62f5661c153c3f186222ad43bb53e",
+        "duration": 54.041666666666664,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.63",
+        "input_tp": "-5.82",
+        "input_lra": "2.80",
+        "input_thresh": "-30.87",
+        "output_i": "-16.26",
+        "output_tp": "-1.80",
+        "output_lra": "2.50",
+        "output_thresh": "-26.47",
+        "normalization_type": "dynamic",
+        "target_offset": "0.26"
+      },
+      "normalization": {
+        "input_i": "-20.63",
+        "input_tp": "-5.82",
+        "input_lra": "2.80",
+        "input_thresh": "-30.87",
+        "output_i": "-16.01",
+        "output_tp": "-1.80",
+        "output_lra": "2.50",
+        "output_thresh": "-26.22",
+        "normalization_type": "dynamic",
+        "target_offset": "0.01"
+      },
+      "normalized_sha256": "7893faf4464f4b3b8019a444b4dc076017a6eb335447c1ae6da2427d4864839a",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "05_compression",
+      "input": {
+        "source_sha256": "0ed16ea00a513b1421959652d37a0fa4face3f064ab295fb143c0449f1a336aa",
+        "duration": 41.791666666666664,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.51",
+        "input_tp": "-5.65",
+        "input_lra": "2.70",
+        "input_thresh": "-30.85",
+        "output_i": "-15.96",
+        "output_tp": "-1.80",
+        "output_lra": "2.10",
+        "output_thresh": "-26.32",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.04"
+      },
+      "normalization": {
+        "input_i": "-20.51",
+        "input_tp": "-5.65",
+        "input_lra": "2.70",
+        "input_thresh": "-30.85",
+        "output_i": "-16.01",
+        "output_tp": "-1.80",
+        "output_lra": "2.10",
+        "output_thresh": "-26.36",
+        "normalization_type": "dynamic",
+        "target_offset": "0.01"
+      },
+      "normalized_sha256": "55ee6d1ae81fb2f5e733970ae2cec21d7a8d1be59eefd253b71e0299e953d325",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "06_proof",
+      "input": {
+        "source_sha256": "1c675bfb90f7a2a129d82d2af671b3812f046cb02f0095e146f1af3f2f035b0f",
+        "duration": 62.791666666666664,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.75",
+        "input_tp": "-6.38",
+        "input_lra": "2.60",
+        "input_thresh": "-31.07",
+        "output_i": "-16.11",
+        "output_tp": "-1.82",
+        "output_lra": "2.40",
+        "output_thresh": "-26.45",
+        "normalization_type": "dynamic",
+        "target_offset": "0.11"
+      },
+      "normalization": {
+        "input_i": "-20.75",
+        "input_tp": "-6.38",
+        "input_lra": "2.60",
+        "input_thresh": "-31.07",
+        "output_i": "-16.00",
+        "output_tp": "-1.80",
+        "output_lra": "2.40",
+        "output_thresh": "-26.35",
+        "normalization_type": "dynamic",
+        "target_offset": "0.00"
+      },
+      "normalized_sha256": "c8443e33854e3ca9e643d443ac404931cd478801f4a4561cb3fd7547cce9dd1a",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "06b_local_origins",
+      "input": {
+        "source_sha256": "61ccfe455f83127b28995d138e638658a5f4e963de9081287cf6f4e435cf1d85",
+        "duration": 86.45833333333333,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.70",
+        "input_tp": "-6.11",
+        "input_lra": "2.20",
+        "input_thresh": "-31.02",
+        "output_i": "-16.13",
+        "output_tp": "-1.80",
+        "output_lra": "2.20",
+        "output_thresh": "-26.47",
+        "normalization_type": "dynamic",
+        "target_offset": "0.13"
+      },
+      "normalization": {
+        "input_i": "-20.70",
+        "input_tp": "-6.11",
+        "input_lra": "2.20",
+        "input_thresh": "-31.02",
+        "output_i": "-16.00",
+        "output_tp": "-1.80",
+        "output_lra": "2.20",
+        "output_thresh": "-26.34",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.00"
+      },
+      "normalized_sha256": "ac95fc89b26ae0c5564cf139e71b6592788232934213e644658691ba5c73c7b3",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "07_primes",
+      "input": {
+        "source_sha256": "3859aa287f56b84008d622ca9d9fc2c5b18832ce01b37ab148319d559a4055bb",
+        "duration": 49.791666666666664,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.71",
+        "input_tp": "-5.99",
+        "input_lra": "2.10",
+        "input_thresh": "-30.99",
+        "output_i": "-15.97",
+        "output_tp": "-1.80",
+        "output_lra": "2.00",
+        "output_thresh": "-26.22",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.03"
+      },
+      "normalization": {
+        "input_i": "-20.71",
+        "input_tp": "-5.99",
+        "input_lra": "2.10",
+        "input_thresh": "-30.99",
+        "output_i": "-16.00",
+        "output_tp": "-1.80",
+        "output_lra": "2.00",
+        "output_thresh": "-26.25",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.00"
+      },
+      "normalized_sha256": "76d4d7dbf0444432015a0ff8e6dab8eae49427c07f96f5b7a3a4cd7012e60d02",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "08_scale",
+      "input": {
+        "source_sha256": "f04bcfae036ffea03450a7a6a5a83abbe70dc423f681b04a6493f411b636f3ed",
+        "duration": 45.416666666666664,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.71",
+        "input_tp": "-6.47",
+        "input_lra": "3.50",
+        "input_thresh": "-30.96",
+        "output_i": "-16.10",
+        "output_tp": "-1.96",
+        "output_lra": "1.90",
+        "output_thresh": "-26.33",
+        "normalization_type": "dynamic",
+        "target_offset": "0.10"
+      },
+      "normalization": {
+        "input_i": "-20.71",
+        "input_tp": "-6.47",
+        "input_lra": "3.50",
+        "input_thresh": "-30.96",
+        "output_i": "-16.00",
+        "output_tp": "-1.86",
+        "output_lra": "1.90",
+        "output_thresh": "-26.23",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.00"
+      },
+      "normalized_sha256": "31d5f73273c5b184ff36def5bb2f4233b61af64f2edb1939a35195a1095ced86",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "09_novelty",
+      "input": {
+        "source_sha256": "d0a8d75ac3cf1138cbf406f3fbc7c74c1973312053c504092bd604c91ac9f317",
+        "duration": 41.458333333333336,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.71",
+        "input_tp": "-6.61",
+        "input_lra": "2.20",
+        "input_thresh": "-31.07",
+        "output_i": "-16.10",
+        "output_tp": "-1.91",
+        "output_lra": "2.10",
+        "output_thresh": "-26.48",
+        "normalization_type": "dynamic",
+        "target_offset": "0.10"
+      },
+      "normalization": {
+        "input_i": "-20.66",
+        "input_tp": "-6.61",
+        "input_lra": "2.30",
+        "input_thresh": "-31.03",
+        "output_i": "-15.95",
+        "output_tp": "-1.90",
+        "output_lra": "2.20",
+        "output_thresh": "-26.33",
+        "normalization_type": "linear",
+        "target_offset": "-0.05"
+      },
+      "normalized_sha256": "d7cd24b99ee56919b7327634c3c122871bc9f6fb8337c5bd22fa75ea092c0ba6",
+      "codec": "PCM s16le 48000 Hz stereo"
+    },
+    {
+      "id": "10_outro",
+      "input": {
+        "source_sha256": "04018fb736471e1392db0f22f5b7edef740d195512fc8d9d88059a0072817b7e",
+        "duration": 47.75,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-20.99",
+        "input_tp": "-6.19",
+        "input_lra": "2.90",
+        "input_thresh": "-31.31",
+        "output_i": "-16.32",
+        "output_tp": "-1.81",
+        "output_lra": "2.50",
+        "output_thresh": "-26.65",
+        "normalization_type": "dynamic",
+        "target_offset": "0.32"
+      },
+      "normalization": {
+        "input_i": "-20.99",
+        "input_tp": "-6.19",
+        "input_lra": "2.90",
+        "input_thresh": "-31.31",
+        "output_i": "-16.01",
+        "output_tp": "-1.80",
+        "output_lra": "2.50",
+        "output_thresh": "-26.33",
+        "normalization_type": "dynamic",
+        "target_offset": "0.01"
+      },
+      "normalized_sha256": "5a3b1fde4e05a1af05aa576aca95bdb1cd5a786610b798f5681fc920b88745c6",
+      "codec": "PCM s16le 48000 Hz stereo"
+    }
+  ],
+  "continuous_narration_sha256": "a2aa6a8f873c49bac63c9bb7fb54c20818c489869ba9836a2cb39b3b0dc7a80b"
+}

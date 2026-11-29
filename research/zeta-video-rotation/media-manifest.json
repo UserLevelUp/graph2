@@ -1,0 +1,301 @@
+{
+  "trace_id": "graph.riemann.video.rotation.production.media",
+  "validation": {
+    "trace_id": "graph.riemann.video.rotation.production.validation",
+    "utc": "2026-11-29T17:59:50.880813+00:00",
+    "video": "C:\\src\\graph2\\research\\zeta-video-rotation\\release\\graph2-zeta-rotation-in-color-and-3d.mp4",
+    "video_sha256": "0ac1b224df30c1c984bcafc79882f4a909ead2b336641e4bc9a3ef78b1271838",
+    "bytes": 128243910,
+    "duration": 811.92,
+    "expected_duration": 811.9166666666666,
+    "size": [
+      1920,
+      1080
+    ],
+    "fps": 24.0,
+    "video_codec": "h264",
+    "full_video_audio_decode": "passed",
+    "chapters": 14,
+    "loudness": {
+      "input_i": "-16.02",
+      "input_tp": "-1.60",
+      "input_lra": "2.70",
+      "input_thresh": "-26.33",
+      "output_i": "-16.00",
+      "output_tp": "-1.53",
+      "output_lra": "2.70",
+      "output_thresh": "-26.31",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.00"
+    },
+    "subtitle_timing": "Approximate sentence weights; embedded mov_text and separate SRT.",
+    "audio_policy": "Uniform local edge-tts voice (en-US-AvaNeural); all stock/AI clip source audio discarded."
+  },
+  "files": [
+    {
+      "path": "research/zeta-video-rotation/script.json",
+      "bytes": 14242,
+      "sha256": "1cbd800a06407c51f1ae6dbbf9e8077fe5c3115ffae371281e05060f9de72e43"
+    },
+    {
+      "path": "research/zeta-video-rotation/assemble.py",
+      "bytes": 28070,
+      "sha256": "102169461b0a0fabca972c51fb872887b6d0f0db585508dd3aaa3b49c133504f"
+    },
+    {
+      "path": "research/zeta-video-rotation/render.py",
+      "bytes": 51307,
+      "sha256": "a0dfca456813e49f5ba49c25ab3d434dfda749690a58c4030943d548df9feb7a"
+    },
+    {
+      "path": "research/zeta-video-rotation/synthesize_audio.py",
+      "bytes": 3824,
+      "sha256": "df85591ece6bc6e08b0f00657ce00e5c52923fa6502bf5fa481d75d3473a5f65"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/receipts.json",
+      "bytes": 6530,
+      "sha256": "44c8085f5e735910840e480df927dd43e59913bf74ee5171aa0c86cba0051b70"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/validation.json",
+      "bytes": 4938,
+      "sha256": "70c2adb9166a0ad02fbcb5126cb87344aafe1a78ab6f3abf590e07bdb461a461"
+    },
+    {
+      "path": "research/zeta-video-rotation/math/rotation-data.json",
+      "bytes": 871855,
+      "sha256": "8c47997a3f266147e50f6bae659f11fadb30661e284b2c1cd01e7a063e4d40a5"
+    },
+    {
+      "path": "research/zeta-video-rotation/math/audit-notes.md",
+      "bytes": 6522,
+      "sha256": "d04f2e583c4640d6fc8b55cf21e679db9cfecee5dce2a0dd3a6e7b74f86035d4"
+    },
+    {
+      "path": "research/zeta-video-rotation/math/julia/main.maths.riemann.video.rotation.julia.results.json",
+      "bytes": 4799,
+      "sha256": "a3904e12dd6f781b4a1323f6e0efc90c5a23f62d770573c0ef6376dd101ca77d"
+    },
+    {
+      "path": "research/zeta-video/math/scale-check.json",
+      "bytes": 30876,
+      "sha256": "30d52a0807efcb6beff9cabe0daa1804894db6c437340401da0bf6a877247589"
+    },
+    {
+      "path": "research/zeta-surface/surface-data.json",
+      "bytes": 11282531,
+      "sha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811"
+    },
+    {
+      "path": "research/zeta-surface/output-data.json",
+      "bytes": 256369,
+      "sha256": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+    },
+    {
+      "path": "research/zeta-video/renders/runway-intro.mp4",
+      "bytes": 2154977,
+      "sha256": "bcf1bbe609671a8f0226b5fe0ed999c7c7bb674bc84c5756eb10717495c6229b"
+    },
+    {
+      "path": "research/zeta-video/app/embedded-window.png",
+      "bytes": 143137,
+      "sha256": "f94c4a9b55e94708a2b0ed75d75acbd120788757812507b16c7dbf2f169edbf9"
+    },
+    {
+      "path": "research/zeta-video-rotation/release/overlays/embedded-app.png",
+      "bytes": 285102,
+      "sha256": "1a223c4b51cc4199782bd13f6f7369f8b4f9fabae7223ba0c9b2d5c433abdcd8"
+    },
+    {
+      "path": "research/zeta-video-rotation/release/audio-timing.json",
+      "bytes": 1746,
+      "sha256": "8aa5581a20f0f86993551d54eb6a9662b0ed436e7bb36bea7e1e18a290886d8e"
+    },
+    {
+      "path": "research/zeta-video-rotation/release/audio-normalization.json",
+      "bytes": 16860,
+      "sha256": "6798819372ea37b612eead909cf0174b844cfb77dc55f90c72a0695aa05bfcca"
+    },
+    {
+      "path": "research/zeta-video-rotation/production-edits.json",
+      "bytes": 1325,
+      "sha256": "8e5da881176aaccb183f5c8a91669e4df71733e8af0d3f17088a4b4c53e68608"
+    },
+    {
+      "path": "research/zeta-video/renders/history-paper.mp4",
+      "bytes": 2751788,
+      "sha256": "52315c07eef8e14d1add442ee921875fd914a323420aa97ee402ecea31fb700b"
+    },
+    {
+      "path": "research/zeta-video/assets/adobe-378028503.mov",
+      "bytes": 62641083,
+      "sha256": "e36889c3be101b224bfd9490ecc208cb68a009f9763ef5d33b08fa658e28ab64"
+    },
+    {
+      "path": "research/zeta-video/assets/envato-computer.mov",
+      "bytes": 911980322,
+      "sha256": "458bb3fa03d218bb5148311a9b72b02d27c32e26412fe416c5e33f234c1bc2e6"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/01_overview.mp3",
+      "bytes": 361440,
+      "sha256": "409b06a82ea302043b325b8769a28e1d0e546d75768d94110b3868cbb356aae9"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/01b_history.mp3",
+      "bytes": 450576,
+      "sha256": "ab2949ebc1920278f9f3770046b1ba28f782b687daf2f4efd331eb30b3f97e84"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/02_geometry.mp3",
+      "bytes": 323280,
+      "sha256": "ff35e3651c2286eea3d91cd1e5b86106c35dead4995311dedd17e158fc758554"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/02b_rotation_pivot.mp3",
+      "bytes": 463680,
+      "sha256": "ef31591b6371f1427f1f355b974687dbca184902201ae061c531480a48b42d6e"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/03_coloring.mp3",
+      "bytes": 300960,
+      "sha256": "a27953b1c0f592dfa46984a7198b6e28e12dd177cab9b74f7b5fa0082fdbbd0a"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/04_zeros.mp3",
+      "bytes": 321840,
+      "sha256": "f43dc006d10ffdb74201b9a00aa4ca4cfda68a61b079ca4c37e1ce0dac16a52f"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/04b_endon_winding.mp3",
+      "bytes": 312048,
+      "sha256": "c6572caf93015008a7b148c841af24f658f62f5661c153c3f186222ad43bb53e"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/05_compression.mp3",
+      "bytes": 238608,
+      "sha256": "0ed16ea00a513b1421959652d37a0fa4face3f064ab295fb143c0449f1a336aa"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/06_proof.mp3",
+      "bytes": 364608,
+      "sha256": "1c675bfb90f7a2a129d82d2af671b3812f046cb02f0095e146f1af3f2f035b0f"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/06b_local_origins.mp3",
+      "bytes": 506736,
+      "sha256": "61ccfe455f83127b28995d138e638658a5f4e963de9081287cf6f4e435cf1d85"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/07_primes.mp3",
+      "bytes": 286704,
+      "sha256": "3859aa287f56b84008d622ca9d9fc2c5b18832ce01b37ab148319d559a4055bb"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/08_scale.mp3",
+      "bytes": 260352,
+      "sha256": "f04bcfae036ffea03450a7a6a5a83abbe70dc423f681b04a6493f411b636f3ed"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/09_novelty.mp3",
+      "bytes": 236592,
+      "sha256": "d0a8d75ac3cf1138cbf406f3fbc7c74c1973312053c504092bd604c91ac9f317"
+    },
+    {
+      "path": "research/zeta-video-rotation/audio/10_outro.mp3",
+      "bytes": 274464,
+      "sha256": "04018fb736471e1392db0f22f5b7edef740d195512fc8d9d88059a0072817b7e"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/01_overview.mp4",
+      "bytes": 17923657,
+      "sha256": "96b3be6137d19d5766368dbdec0c2ac84f94866df7881ae510ccfdc76a6104fb"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/01b_history.mp4",
+      "bytes": 6179053,
+      "sha256": "b2bd82dd7ff59dda9fcc4a0808a21af8f2bafeb78e65ea300605b305370a0e9d"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/02_geometry.mp4",
+      "bytes": 12907140,
+      "sha256": "24826e32c96bdcc025e1dda7bf2ed006f896d1f59fac35e700f54eead5a78116"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/02b_rotation_pivot.mp4",
+      "bytes": 7183436,
+      "sha256": "4d8fabe1c13241213e10b0600b063efd64d8627d5310510fe97c0ef66f7a3e0c"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/03_coloring.mp4",
+      "bytes": 14027536,
+      "sha256": "35e2b8cc22c45dd851f35b2bbdea26cf070ecc389f04bb746c29a2d5ac19b163"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/04_zeros.mp4",
+      "bytes": 4178800,
+      "sha256": "d96a957f28044ff95852b47934681836a44bde6b399b4111407f17290f9ac77f"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/04b_endon_winding.mp4",
+      "bytes": 5733527,
+      "sha256": "51c9838e086cfb20fdd0ee88d4ad2a10f2803e58ef8f755a3fa7f7fc1207a4ba"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/05_compression.mp4",
+      "bytes": 9824818,
+      "sha256": "da7dd2896f447d3e684c8232a6c666ee40411c3fa0d2cccd5bc81b56bc61e014"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/06_proof.mp4",
+      "bytes": 780265,
+      "sha256": "958589f70c0170655ceddd82ff80e7e8194251fb06663796ad0433e5446e3230"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/06b_local_origins.mp4",
+      "bytes": 1633379,
+      "sha256": "97b821833cd7dee92a22b57eda7c58eebb7bbaa52d3414584f7bce3cbc5aa647"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/07_primes.mp4",
+      "bytes": 664995,
+      "sha256": "eb57ec9cf5e592374024b085069b234e51ac7205adedb496fde1627e857d16cd"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/08_scale.mp4",
+      "bytes": 540435,
+      "sha256": "28e51040bfff5a4d02d90274b4d42aa8df9e1aa307ec1adcd515387825aff18b"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/09_novelty.mp4",
+      "bytes": 11954328,
+      "sha256": "24641f100e29adee1d97bd2f3832ca35bac32604967441ce40cae13d49895617"
+    },
+    {
+      "path": "research/zeta-video-rotation/renders/10_outro.mp4",
+      "bytes": 13796548,
+      "sha256": "40406a63fdc02cbceb4374f945ae77541e5729cdcf36317b85b4204ca9076d8e"
+    },
+    {
+      "path": "research/zeta-video-rotation/release/graph2-zeta-rotation-in-color-and-3d.mp4",
+      "bytes": 128243910,
+      "sha256": "0ac1b224df30c1c984bcafc79882f4a909ead2b336641e4bc9a3ef78b1271838"
+    },
+    {
+      "path": "research/zeta-video-rotation/release/thumbnail.png",
+      "bytes": 218226,
+      "sha256": "592c0a27388a575eb4afe2f5fc82c130c0b293abf46bd39472e53f9e6e1ccd69"
+    },
+    {
+      "path": "research/zeta-video-rotation/release/captions.en.srt",
+      "bytes": 18652,
+      "sha256": "f5bbaaf44af19777dd9ab0361afaf814d2586547d1afcface5138c43099a8179"
+    },
+    {
+      "path": "research/zeta-video-rotation/release/youtube-description.txt",
+      "bytes": 4229,
+      "sha256": "69a137be2e5141202b23291648a0c9ee7c4bb13a4eced630dee5172b323298f2"
+    }
+  ]
+}

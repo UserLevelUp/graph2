@@ -1,0 +1,9 @@
+{
+  "trace_id": "graph.riemann.video.rotation.finishing.phase_check",
+  "tool": "Julia / SpecialFunctions",
+  "formula": "theta_prime(t) = real(digamma(0.25+0.5im*t))/2-log(pi)/2",
+  "theta_prime_at_1": -1.0125730965517339,
+  "theta_prime_at_10": 0.23214531343246503,
+  "assertions": "t=1 negative; t=10 positive; passed",
+  "scope": "Two probes support the wording correction; not a global monotonicity certificate."
+}

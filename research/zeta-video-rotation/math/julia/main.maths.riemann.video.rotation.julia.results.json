@@ -1,0 +1,169 @@
+{
+    "traceId": "graph.riemann.video.rotation.math.julia",
+    "passed": true,
+    "completedUtc": "2026-11-29T17:23:59.446",
+    "environment": {
+        "julia": "1.12.0",
+        "specialFunctions": "2.9.2"
+    },
+    "pivotChecks": {
+        "zero1MaxScreenX": 3.1924137330960206e-15,
+        "gramScreenXAt90": -4.567248692453606e-14,
+        "gramScreenXAt0": 2.340181668496727,
+        "realZeroScreenXAt0": -2.931682674400804e-16,
+        "realZeroScreenXAt90": -0.4227757218879304
+    },
+    "hardyPhaseDecompositionMaxError": 7.746047604370626e-14,
+    "localOriginChecks": [
+        {
+            "name": "Simple critical-line zero #1",
+            "sigma": 0.5,
+            "t": 14.134725141734695,
+            "juliaZeta": {
+                "re": 1.5684068627175307e-15,
+                "im": 2.7807617319908218e-15,
+                "abs": 3.1925751200440125e-15
+            },
+            "juliaLocalWindings": [
+                1,
+                1,
+                1
+            ],
+            "pythonLocalWindings": [
+                1,
+                1,
+                1
+            ],
+            "juliaOriginWindings": [
+                1,
+                1,
+                1
+            ],
+            "pythonOriginWindings": [
+                1,
+                1,
+                1
+            ],
+            "matched": true
+        },
+        {
+            "name": "Strip stationary saddle (ζ′ = 0, σ > ½)",
+            "sigma": 0.9646856227056857,
+            "t": 48.84715990506848,
+            "juliaZeta": {
+                "re": 0.5705068444986111,
+                "im": -0.09052036284851513,
+                "abs": 0.5776434849541621
+            },
+            "juliaLocalWindings": [
+                2,
+                2,
+                2
+            ],
+            "pythonLocalWindings": [
+                2,
+                2,
+                2
+            ],
+            "juliaOriginWindings": [
+                0,
+                0,
+                0
+            ],
+            "pythonOriginWindings": [
+                0,
+                0,
+                0
+            ],
+            "matched": true
+        },
+        {
+            "name": "Derivative zero control (ζ′ = 0, σ ≈ 2.463)",
+            "sigma": 2.4631618694543214,
+            "t": 23.29832049276286,
+            "juliaZeta": {
+                "re": 0.9290955850766288,
+                "im": 0.030829791291197794,
+                "abs": 0.9296069504042781
+            },
+            "juliaLocalWindings": [
+                2,
+                2,
+                2
+            ],
+            "pythonLocalWindings": [
+                2,
+                2,
+                2
+            ],
+            "juliaOriginWindings": [
+                0,
+                0,
+                0
+            ],
+            "pythonOriginWindings": [
+                0,
+                0,
+                0
+            ],
+            "matched": true
+        },
+        {
+            "name": "Shifted center (+0.01 from ζ′ = 0)",
+            "sigma": 2.473161869454321,
+            "t": 23.29832049276286,
+            "juliaZeta": {
+                "re": 0.9290986895931359,
+                "im": 0.030828602671846554,
+                "abs": 0.9296100137941614
+            },
+            "juliaLocalWindings": [
+                2,
+                2,
+                1
+            ],
+            "pythonLocalWindings": [
+                2,
+                2,
+                1
+            ],
+            "juliaOriginWindings": [
+                0,
+                0,
+                0
+            ],
+            "pythonOriginWindings": [
+                0,
+                0,
+                0
+            ],
+            "matched": true
+        }
+    ],
+    "boundaryChecks": {
+        "bandsZeta": [
+            0,
+            1,
+            0
+        ],
+        "bandsShifted": [
+            0,
+            0,
+            1
+        ],
+        "fullStripTurns": 28.99999999999996,
+        "fullStripWinding": 29
+    },
+    "inputsUnchanged": true,
+    "hashes": {
+        "rotation-data.json": "8c47997a3f266147e50f6bae659f11fadb30661e284b2c1cd01e7a063e4d40a5",
+        "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+        "output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+    },
+    "limitations": [
+        "Floating-point sampled loop windings, not interval-certified ball arithmetic enclosures.",
+        "Confirms agreement between independent SpecialFunctions.jl and the Python Euler-Maclaurin evaluator on the stated loops and points.",
+        "Finite local winding and boundary counts in [0,1]x[1,101] do not supply an all-heights proof of Speiser's criterion or RH."
+    ],
+    "elapsedSeconds": 0.5469317
+}

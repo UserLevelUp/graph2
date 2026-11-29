@@ -1,0 +1,11 @@
+{
+  "trace_id": "graph.riemann.video.rotation.animation.acceptance",
+  "accepted_at_utc": "2026-11-29T18:01:33.692554+00:00",
+  "predecessor": "research/zeta-video-rotation/renders/animation-acceptance.json",
+  "status": "accepted",
+  "chapters_rendered": 14,
+  "pure_horizontal_turntable_el": 0.14,
+  "renders_validation_sha256": "70c2adb9166a0ad02fbcb5126cb87344aafe1a78ab6f3abf590e07bdb461a461",
+  "visual_review_sha256": "9a51ecfd6a4217ca24ad3fd46410856120f1a1a3f84eb6d3c3b86dc0ed35d1af",
+  "renderer_sha256": "a0dfca456813e49f5ba49c25ab3d434dfda749690a58c4030943d548df9feb7a"
+}

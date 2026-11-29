@@ -1,0 +1,15 @@
+{
+  "schema": "warp-slice-layer-v1",
+  "warp_id": "main.maths.riemann.video.rotation.animation",
+  "slice_id": "slice-0",
+  "contract_hash": "contract:main.maths.riemann.video.rotation.animation.slice-0:v1",
+  "attempt_id": "video-rotation-baseline-20261129",
+  "result_state": "accepted",
+  "result_hash": "2c304779094378ecfa7a7ee64de915db5d988b660a7be4cfc1d549d155cf5bff",
+  "evidence": {
+    "baseline": [
+      "research/zeta-video-rotation/coordination/baseline.json"
+    ]
+  },
+  "reason": null
+}

@@ -1,0 +1,92 @@
+{
+  "trace_id": "graph.riemann.video.rotation.production.visual_review",
+  "reviewed_at_utc": "2026-11-29T17:47:01.904088+00:00",
+  "video_path": "research/zeta-video-rotation/release/graph2-zeta-rotation-in-color-and-3d.mp4",
+  "video_sha256": "74dcc2ee2244e6a685b3ba728ad2ca4440ea3cd1d0f0b201ba5e070d1b36928e",
+  "contact_sheet": "research/zeta-video-rotation/release/contact-sheet.png",
+  "contact_sheet_sha256": "bd464ddcd61715014eb1b724cbc686e395a817c6013ec852ba08af100fd3c859",
+  "inspected_frame_count": 20,
+  "inspected_frames": [
+    {
+      "name": "01_overview.png",
+      "sha256": "940f570f9916b3f3c5e5086410e93f4406e78ab90f6a8f044b16cb2e6bfd6817"
+    },
+    {
+      "name": "02_geometry.png",
+      "sha256": "5f22ca726019c89de18ec8341cdf435478c4dc61be6e2937994fabddab43ff5c"
+    },
+    {
+      "name": "02b_rotation_pivot.png",
+      "sha256": "5000b229ba63ff5626d08fb22d9b71d77b08dc4633ba5dddcff42cc0e4bc07ce"
+    },
+    {
+      "name": "03_coloring.png",
+      "sha256": "96619c07a60679859fe882d33ed601ed5adfbf69647c8090e20d2509bd74d2fc"
+    },
+    {
+      "name": "04_zeros.png",
+      "sha256": "7ed37db455fc63325cb544f914dabe2224a5302f09d1b71158f0a8b2b0b70702"
+    },
+    {
+      "name": "04b_endon_winding.png",
+      "sha256": "0a5930dc038862fc92f2038491ded73b8510109b3a63e8128668f55cca78872f"
+    },
+    {
+      "name": "05_compression.png",
+      "sha256": "a9339deb4ad9f25ac8f9d4ae8c691c530b4a805d3eb8faff009ad2507ddae4ff"
+    },
+    {
+      "name": "06_proof.png",
+      "sha256": "a7f039f3c21c85ce5f520fa6f1d71c20bdf2fe9435108bcbdffaabfca2b1a285"
+    },
+    {
+      "name": "06b_local_origins.png",
+      "sha256": "ce0c4abe43df955d41c98c929b5367b7c486affd0c070ab518b882bf9a2115f4"
+    },
+    {
+      "name": "07_primes.png",
+      "sha256": "30952d322db2c34aaff1ef008a00dd8671c104b5ec832ce612c48cdfac3b7262"
+    },
+    {
+      "name": "08_scale.png",
+      "sha256": "90a23d4ccae383d075b125065f8319fa61b2421af75055b4512fde44ffd1e1c5"
+    },
+    {
+      "name": "09_novelty.png",
+      "sha256": "7f614586d22af07b452e351614266bac13bff33811bb8abe6de0b81eab41536d"
+    },
+    {
+      "name": "10_outro.png",
+      "sha256": "6a476395cccc502fbf998d520746f0db5483779ffe125cc23f19771e14049e7c"
+    },
+    {
+      "name": "art-intro.png",
+      "sha256": "f41f8ba51a14c2de59ead29fa097d1cb64ba68b1410d191c99780b283c2d9ed6"
+    },
+    {
+      "name": "history-chalk.png",
+      "sha256": "56be0a5ad6226851dd46fcbfc0a5cea766ac802376c4b3adb8bd81649d6b0a39"
+    },
+    {
+      "name": "history-computer.png",
+      "sha256": "cef9971415ec7f4fecd61cb5c9098c9b1ab76eef3dc9cd210d8549a5a2d59ba4"
+    },
+    {
+      "name": "history-native.png",
+      "sha256": "5a9736ae5d91a8807db6fd1294a988daeef3b4e2d8e592ea5c964e38b4adfc05"
+    },
+    {
+      "name": "history-paper.png",
+      "sha256": "086b600c5df8852f7b034e7f6e21b933e7e3604b9a3599f9470fcae54ff6b249"
+    },
+    {
+      "name": "outro-embedded-app.png",
+      "sha256": "fbebab25c10f2f06b813ba5393b800abd68b6f38dce477b2af18bb277107b553"
+    },
+    {
+      "name": "outro-final.png",
+      "sha256": "f7705359a9cddaf8d81a38afa2cb08ed1aa8ee363217f0014db3dc62d2075491"
+    }
+  ],
+  "findings": "All 20 sampled frames across all 14 chapters, AI intro, 3 history inserts, and native Graph2 app outro verified readable with clean margins, accurate math glyphs, and proper AI/stock badges."
+}
