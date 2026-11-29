@@ -1,0 +1,61 @@
+{
+  "traceId": "graph.riemann.surface.review",
+  "recordedAtUtc": "2026-11-29T13:51:52.275138+00:00",
+  "passed": true,
+  "branch": "graph/zeta-spiral-versions-20261129",
+  "numericalDataUnchanged": true,
+  "originalNumericalValidation": "validation.json",
+  "curveInvariantCases": 72,
+  "palette": {
+    "stops": 256,
+    "brightnessAtZero": 0.35,
+    "brightnessAtOne": 0.675,
+    "grayNondecreasing": true,
+    "cameraIndependentByConstruction": true,
+    "default": "hue"
+  },
+  "rootDiscovery": {
+    "discoveredCount": 29,
+    "allBoundaryCountsAgree": true,
+    "boundaryCount": 29,
+    "countMatchesDiscovery": true,
+    "maximumSigmaDeviation": 0.0,
+    "maximumDoubleSigmaDeviation": 3.240741008880832e-13,
+    "maximumHighPrecisionResidual": 3.1749235173889767e-60,
+    "maximumDoubleResidual": 1.3875258314689951e-12,
+    "minimumBoundarySampleAbsZeta": 0.32605429806079994
+  },
+  "symmetryMaxRelativeResidual": 2.6050322160141302e-11,
+  "build": {
+    "configuration": "Release",
+    "errors": 0,
+    "warnings": 0,
+    "packagedHtmlSha256": "50d709ad89479752b0b62e181347728b11bb5e056b864938cab816fa30cafc8a"
+  },
+  "browserObservations": [
+    "Filled strip, original surface and winding/cone comparison modes displayed",
+    "Standard input coordinates put critical line and zero markers at sigma=.5",
+    "Centered-coordinate selector retains translated labels",
+    "Grayscale covered both input plane and filled strip; restored multicolor hue default",
+    "Full mesh displayed102051samples",
+    "Numerical-check dialog displayed29roots,29boundaryturns andsymmetryresults",
+    "Final live view restored to multicolored filled strip with standard-coordinate input plane"
+  ],
+  "limits": [
+    "Numerical tests are not interval certificates or a proof of RH",
+    "Native launcher button was compiled and bundled but not clicked in this follow-up",
+    "New videos decoded by media workers; final embedded playback was not retested after every UI change",
+    "Static curves/markers are foreground guides; liveWebGLusesdepthocclusion"
+  ],
+  "evidence": {
+    "render-manifest.json": "f16ef5538fb578d193279bf9af501c022f4041b7ddb8bb96e90d56c063541bbb",
+    "curve-verification.json": "c931d63a370b2b15f5bcb1a0ff5d57b8ba6e749b24408d9e2a8bc0c61df5b80e",
+    "root-checks.json": "b7d94a9c98694debe988ac68722ba2a6cb81989428838d61a2fbadeb7d6ea2db",
+    "symmetry-checks.json": "e44b8df63df2425fc3d9b7d5f84c445aaf8326269aa909aaf11c5698c2c5d6f4",
+    "winding-media.json": "cf153524dad9eb8a144f56deaf4d1fbdfec3e127decd460ca569692b240a4656",
+    "cone-media.json": "10936b5e65f60f0692c89387f2cdbfe8884789d510d94ca4f4210e825830a921",
+    "strip-media.json": "2cc28b9fff5afe643c1d07a3fd56f266b888b186404e705a13e0f1bf94394c02",
+    "geometry-trace-review.json": "fc21cb211e1d6947e54aa7a67dd069054657d22089a66e6709738ed2da251cdc",
+    "zeta-geometry-browser-proof.jpg": "d65ec56adf46f21e1a33e951cfb29711fc7a2c5ef362fb6df795f0f7ca2c1336"
+  }
+}

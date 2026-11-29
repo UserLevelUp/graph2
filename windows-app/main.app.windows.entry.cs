@@ -148,6 +148,11 @@ namespace Graphics
             Application.SetHighDpiMode(HighDpiMode.SystemAware);
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+            if (args.Length == 1 && args[0] == "--zeta-surface-lab")
+            {
+                if (!ZetaSurfaceLauncher.Open()) Environment.ExitCode = 1;
+                return;
+            }
             Application.Run(args.Length == 1 && args[0] == "--continuation-lab" ? (Form)new ZetaContinuationForm()
                 : args.Length == 1 && args[0] == "--switch-lab" ? (Form)new ZetaSwitchForm()
                 : args.Length == 1 && args[0] == "--zero-lab" ? (Form)new ZeroMotionForm()

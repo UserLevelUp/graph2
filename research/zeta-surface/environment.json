@@ -1,0 +1,13 @@
+{
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "mpmath": "1.4.1",
+    "contourpy": "1.4.0",
+    "matplotlib": "3.11.2",
+    "plotly": "7.2.0",
+    "pillow": "13.0.0",
+    "imageio-ffmpeg": "0.6.0"
+  }
+}

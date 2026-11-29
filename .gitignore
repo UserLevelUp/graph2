@@ -1,3 +1,5 @@
 /.artifacts/
 /.vs/
 /windows-app/.vs/
+/.recur/watch/
+/research/zeta-surface/__pycache__/

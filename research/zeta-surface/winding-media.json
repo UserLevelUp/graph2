@@ -1,0 +1,64 @@
+{
+  "traceId": "graph.riemann.surface.winding",
+  "sourceDataSha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+  "rendererSha256": "0fb05b5a39b790bb8c4fa51e6a9fcf1273a689297c0c1388941ceb3c726e0c32",
+  "coordinates": {
+    "x": ".5+Re(zeta(.5+it))",
+    "y": "t",
+    "z": "Im(zeta(.5+it))",
+    "verticalAxis": "y"
+  },
+  "display": {
+    "sampleDt": 0.05,
+    "insertedRefinedRoots": 29,
+    "rootsRetainComputedResidual": true,
+    "axesStretched": true,
+    "zeroMarkersForeground": true,
+    "videoFps": 12,
+    "videoFrames": 144,
+    "colorRange": [
+      0,
+      17.4268371959
+    ],
+    "color": "shared slope hue multiplied by grayscale brightness",
+    "paletteStops": 256,
+    "sharedPalettesSha256": "859107d7098c3fe588e1cc7f25a14675da228e37876bb921470044f63c40a43e"
+  },
+  "outputs": [
+    {
+      "path": "zeta-winding-perspective.png",
+      "bytes": 397265,
+      "sha256": "ec845f0799f0779718bed237211d789448fa89e9793b4fa5b964bb03f8245ec1"
+    },
+    {
+      "path": "zeta-winding-detail.png",
+      "bytes": 292768,
+      "sha256": "0ccf04d93deee104e43aa751af5b6162e30003247dce0faf42e00f81fc0149fc"
+    },
+    {
+      "path": "zeta-winding-end-on.png",
+      "bytes": 381644,
+      "sha256": "e2475b7d2fa52873e87a61ad26588053d81548b6a445423ee2a9445f051f9667"
+    },
+    {
+      "path": "zeta-winding-rotation.mp4",
+      "bytes": 3336234,
+      "sha256": "68a43c2ed877ef52f604ea020ef1639c41f312806e2287544103863d0bf6eb1f"
+    },
+    {
+      "path": "zeta-winding-video-proof.png",
+      "bytes": 363908,
+      "sha256": "de84264efeaf9632fe66b0679ef1b6002abd4492d347fe433db2b7be3ea65f61"
+    }
+  ],
+  "verification": {
+    "videoFramesDecoded": 144,
+    "videoFps": 12.0,
+    "videoSize": [
+      1400,
+      1000
+    ],
+    "videoDuration": 12.0,
+    "correctedPaletteVerified": true
+  }
+}

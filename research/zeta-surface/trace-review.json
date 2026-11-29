@@ -1,0 +1,157 @@
+{
+  "artifacts": [],
+  "coverage": {
+    "bytes_read": 75650,
+    "complete": true,
+    "entries": 111,
+    "files_read": 18,
+    "max_bytes": 33554432,
+    "max_entries": 50000,
+    "omissions": {}
+  },
+  "declarations": [
+    {
+      "id": "graph.riemann.surface",
+      "role": "consumer",
+      "span": {
+        "end_column": 32,
+        "line": 2,
+        "path": "research/zeta-surface/README.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.data",
+      "role": "consumer",
+      "span": {
+        "end_column": 37,
+        "line": 3,
+        "path": "research/zeta-surface/README.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.viewer",
+      "role": "consumer",
+      "span": {
+        "end_column": 39,
+        "line": 4,
+        "path": "research/zeta-surface/README.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.data",
+      "role": "consumer",
+      "span": {
+        "end_column": 37,
+        "line": 2,
+        "path": "research/zeta-surface/main.maths.riemann.surface.analysis.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.viewer",
+      "role": "consumer",
+      "span": {
+        "end_column": 39,
+        "line": 3,
+        "path": "research/zeta-surface/main.maths.riemann.surface.analysis.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.review",
+      "role": "publish",
+      "span": {
+        "end_column": 38,
+        "line": 4,
+        "path": "research/zeta-surface/main.maths.riemann.surface.analysis.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface",
+      "role": "defines",
+      "span": {
+        "end_column": 31,
+        "line": 2,
+        "path": "warps/main.maths.riemann.surface.baseline.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.viewer",
+      "role": "defines",
+      "span": {
+        "end_column": 38,
+        "line": 3,
+        "path": "warps/main.maths.riemann.surface.baseline.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.review",
+      "role": "defines",
+      "span": {
+        "end_column": 38,
+        "line": 4,
+        "path": "warps/main.maths.riemann.surface.baseline.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.data",
+      "role": "consumer",
+      "span": {
+        "end_column": 37,
+        "line": 5,
+        "path": "warps/main.maths.riemann.surface.baseline.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.data",
+      "role": "defines",
+      "span": {
+        "end_column": 36,
+        "line": 2,
+        "path": "warps/main.maths.riemann.surface.complete.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface",
+      "role": "consumer",
+      "span": {
+        "end_column": 32,
+        "line": 3,
+        "path": "warps/main.maths.riemann.surface.complete.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.viewer",
+      "role": "consumer",
+      "span": {
+        "end_column": 39,
+        "line": 4,
+        "path": "warps/main.maths.riemann.surface.complete.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.surface.review",
+      "role": "consumer",
+      "span": {
+        "end_column": 39,
+        "line": 5,
+        "path": "warps/main.maths.riemann.surface.complete.md",
+        "start_column": 1
+      }
+    }
+  ],
+  "diagnostics": [],
+  "pins": [],
+  "schema": "recur-trace-id-declarations-v1"
+}

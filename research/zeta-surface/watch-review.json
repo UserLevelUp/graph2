@@ -1,0 +1,9 @@
+{
+  "id": "graph.riemann.surface.coordinator",
+  "observedEvents": 18,
+  "stopped": true,
+  "role": "Filesystem observer, not worker execution",
+  "log": ".artifacts/zeta-surface/watch.log",
+  "livePreview": "http://127.0.0.1:8767/zeta-surface.html",
+  "previewServerPid": 47464
+}

@@ -1,0 +1,61 @@
+{
+  "traceId": "graph.riemann.surface.strip",
+  "sourceDataSha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+  "rendererSha256": "a448336564dba3fa49856feddbb2b4e36f7cd02ac285b96a6d5cb30dd8844cae",
+  "embedding": {
+    "u": "sigma-.5",
+    "R": "t/20",
+    "phi": "2*pi*(t-1)/10",
+    "X": "2*R*u*cos(phi)",
+    "Y": "t",
+    "Z": "2*R*u*sin(phi)",
+    "verticalAxis": "y"
+  },
+  "display": {
+    "staticDt": 0.1,
+    "detailDt": 0.05,
+    "videoDt": 0.25,
+    "sigmaStep": 0.02,
+    "axesStretched": true,
+    "markersAndContoursForeground": true,
+    "color": "full-strip derivative-magnitude hue times grayscale brightness",
+    "colorRange": [
+      0,
+      17.4268371959
+    ],
+    "paletteStops": 256,
+    "sharedPalettesSha256": "859107d7098c3fe588e1cc7f25a14675da228e37876bb921470044f63c40a43e"
+  },
+  "verification": {
+    "fullGridPoints": 102051,
+    "sigmaRecoveryMaxError": 2.220446049250313e-16,
+    "criticalLineMapsToCenter": true,
+    "radiusStrictlyPositiveOnDomain": true,
+    "embeddingUsesInputsNotComplexOutputHeight": true,
+    "videoFramesDecoded": 144,
+    "videoFps": 12.0,
+    "videoSize": [
+      1400,
+      1000
+    ],
+    "videoDuration": 12.0,
+    "correctedPaletteVerified": true
+  },
+  "outputs": [
+    {
+      "path": "zeta-strip-perspective.png",
+      "bytes": 487296,
+      "sha256": "9b7c094255e6b801812cc79446b356449fc9bfc124a7822f079637edb4c7ba60"
+    },
+    {
+      "path": "zeta-strip-detail.png",
+      "bytes": 349989,
+      "sha256": "e42388c92154d0681373caa526c0ba6e51c3c7b769f257bd2c0a9395cca28250"
+    },
+    {
+      "path": "zeta-strip-rotation.mp4",
+      "bytes": 4130970,
+      "sha256": "470d8e7dc0982d26ae55523e2686332e42a9dc5509dc5c88f9381c4557532973"
+    }
+  ]
+}

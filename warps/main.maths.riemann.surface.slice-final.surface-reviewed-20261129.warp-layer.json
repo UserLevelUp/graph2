@@ -1,0 +1,15 @@
+{
+  "schema": "warp-slice-layer-v1",
+  "warp_id": "main.maths.riemann.surface",
+  "slice_id": "slice-final",
+  "contract_hash": "contract:main.maths.riemann.surface.slice-final:v1",
+  "attempt_id": "surface-reviewed-20261129",
+  "result_state": "accepted",
+  "result_hash": "38614dcc2f6ef8509ad72f052bc9dec5dd5b14eae95d1a5536b913abe0f6fd54",
+  "evidence": {
+    "acceptance": [
+      "research/zeta-surface/integration-review.json"
+    ]
+  },
+  "reason": null
+}

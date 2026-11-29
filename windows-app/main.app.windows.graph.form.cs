@@ -31,6 +31,14 @@ namespace Graphics
                 WrapContents = false,
                 Location = new Point(btnGraph.Left, txtZoom.Bottom + spacing)
             };
+            var surface = new Button
+            {
+                Text = "Zeta 3D surface",
+                AutoSize = true,
+                Margin = new Padding(0, 0, 0, spacing)
+            };
+            surface.Click += (sender, args) => ZetaSurfaceLauncher.Open(this);
+            zetaButtons.Controls.Add(surface);
             var experiment = new Button
             {
                 Text = "Zeta experiment",
@@ -62,6 +70,7 @@ namespace Graphics
             var continuation = new Button { Text = "Zeta continuation lab", AutoSize = true, Margin = Padding.Empty };
             continuation.Click += (sender, args) => { using var lab = new ZetaContinuationForm(); lab.ShowDialog(this); };
             zetaButtons.Controls.Add(continuation);
+            panel1.AutoScroll = true;
             panel1.Controls.Add(zetaButtons);
         }
 

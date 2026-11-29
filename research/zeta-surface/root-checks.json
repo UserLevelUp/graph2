@@ -1,0 +1,1560 @@
+{
+  "traceId": "graph.riemann.surface.rootchecks",
+  "domain": {
+    "sigma": [
+      0,
+      1
+    ],
+    "t": [
+      1,
+      101
+    ]
+  },
+  "status": "numerical checks passed",
+  "certified": false,
+  "method": {
+    "discovery": "Cell phase winding on a full complex strip grid; sigma=.5 inside cells; no known-zero seeds",
+    "refinement": "Asymmetric interior seeds (37% sigma,43% t); scipy 2-variable root with analytic Jacobian, then unconstrained complex mpmath secant",
+    "precisionDecimalDigits": 55,
+    "boundary": "Closed counterclockwise rectangle, accumulated phase and trapezoidal zeta-prime/z integral",
+    "poleCountInside": 0,
+    "poleReason": "The only zeta pole s=1 is at t=0, outside this rectangle"
+  },
+  "gridScans": [
+    {
+      "dt": 0.1,
+      "sigmaCount": 52,
+      "tCount": 1001,
+      "sampleCount": 52052,
+      "cellCount": 51000,
+      "nonzeroCellCount": 29,
+      "sumCellWindings": 29,
+      "negativeWindingCellCount": 0,
+      "minimumSampleAbsZeta": 0.017233377566750543,
+      "maximumIntegerRoundingError": 2.220446049250313e-16,
+      "cells": [
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            14.100000000000001,
+            14.200000000000001
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            21.0,
+            21.1
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            25.0,
+            25.1
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            30.400000000000002,
+            30.5
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            32.900000000000006,
+            33.0
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            37.5,
+            37.6
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            40.900000000000006,
+            41.0
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            43.300000000000004,
+            43.400000000000006
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            48.0,
+            48.1
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            49.7,
+            49.800000000000004
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            52.900000000000006,
+            53.0
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            56.400000000000006,
+            56.5
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            59.300000000000004,
+            59.400000000000006
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            60.800000000000004,
+            60.900000000000006
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            65.10000000000001,
+            65.2
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            67.0,
+            67.10000000000001
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            69.5,
+            69.60000000000001
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            72.0,
+            72.10000000000001
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            75.7,
+            75.8
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            77.10000000000001,
+            77.2
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            79.30000000000001,
+            79.4
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            82.9,
+            83.0
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            84.7,
+            84.80000000000001
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            87.4,
+            87.5
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            88.80000000000001,
+            88.9
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            92.4,
+            92.5
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            94.60000000000001,
+            94.7
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            95.80000000000001,
+            95.9
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            98.80000000000001,
+            98.9
+          ],
+          "winding": 1
+        }
+      ]
+    },
+    {
+      "dt": 0.05,
+      "sigmaCount": 52,
+      "tCount": 2001,
+      "sampleCount": 104052,
+      "cellCount": 102000,
+      "nonzeroCellCount": 29,
+      "sumCellWindings": 29,
+      "negativeWindingCellCount": 0,
+      "minimumSampleAbsZeta": 0.014080919361772517,
+      "maximumIntegerRoundingError": 2.220446049250313e-16,
+      "cells": [
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            14.100000000000001,
+            14.15
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            21.0,
+            21.05
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            25.0,
+            25.05
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            30.400000000000002,
+            30.450000000000003
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            32.900000000000006,
+            32.95
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            37.550000000000004,
+            37.6
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            40.900000000000006,
+            40.95
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            43.300000000000004,
+            43.35
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            48.0,
+            48.050000000000004
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            49.75,
+            49.800000000000004
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            52.95,
+            53.0
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            56.400000000000006,
+            56.45
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            59.300000000000004,
+            59.35
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            60.800000000000004,
+            60.85
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            65.10000000000001,
+            65.15
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            67.05,
+            67.10000000000001
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            69.5,
+            69.55
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            72.05,
+            72.10000000000001
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            75.7,
+            75.75
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            77.10000000000001,
+            77.15
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            79.30000000000001,
+            79.35000000000001
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            82.9,
+            82.95
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            84.7,
+            84.75
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            87.4,
+            87.45
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            88.80000000000001,
+            88.85000000000001
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            92.45,
+            92.5
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            94.65,
+            94.7
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            95.85000000000001,
+            95.9
+          ],
+          "winding": 1
+        },
+        {
+          "sigmaInterval": [
+            0.49019607843137253,
+            0.5098039215686274
+          ],
+          "tInterval": [
+            98.80000000000001,
+            98.85000000000001
+          ],
+          "winding": 1
+        }
+      ]
+    }
+  ],
+  "discoveredRoots": [
+    {
+      "sigma": 0.5,
+      "t": 14.134725141734695,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "14.13472514173469379045725198356247027078425711569924",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 7.384876742788964e-62,
+      "doubleResidual": 9.900350616744702e-15,
+      "doubleSigmaDeviation": 1.0103029524088925e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          14.100000000000001,
+          14.15
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        14.121500000000001
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 21.022039638771556,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "21.02203963877155499262847959389690277733434052490278",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 1.0547357864636016e-61,
+      "doubleResidual": 1.9516489942967035e-14,
+      "doubleSigmaDeviation": 1.3877787807814457e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          21.0,
+          21.05
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        21.0215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 25.01085758014569,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "25.010857580145688763213790992562821818659549672558",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 1.7162115609006567e-61,
+      "doubleResidual": 1.460826787479944e-15,
+      "doubleSigmaDeviation": 4.773959005888173e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          25.0,
+          25.05
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        25.0215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 30.424876125859512,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "30.42487612585951321031189753058409132018156002371544",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 6.793138444520042e-62,
+      "doubleResidual": 8.913223855950153e-16,
+      "doubleSigmaDeviation": 1.887379141862766e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          30.400000000000002,
+          30.450000000000003
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        30.4215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 32.93506158773919,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "32.93506158773918969066236896407490348881271560351704",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 2.4750016824660612e-61,
+      "doubleResidual": 7.27397836248406e-15,
+      "doubleSigmaDeviation": 4.551914400963142e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          32.900000000000006,
+          32.95
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        32.9215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 37.586178158825675,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "37.58617815882567125721776348070533282140559735083079",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 6.517459676461967e-61,
+      "doubleResidual": 4.378423721107511e-15,
+      "doubleSigmaDeviation": 1.3322676295501878e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          37.550000000000004,
+          37.6
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        37.5715
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 40.9187190121475,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "40.91871901214749518739812691463325439572616596277728",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 2.0337641985816407e-61,
+      "doubleResidual": 1.3993913045687643e-14,
+      "doubleSigmaDeviation": 7.271960811294775e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          40.900000000000006,
+          40.95
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        40.9215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 43.327073280915,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "43.32707328091499951949612216540680578264566837183687",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 7.713098324512957e-61,
+      "doubleResidual": 1.8263031997255385e-14,
+      "doubleSigmaDeviation": 6.661338147750939e-16,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          43.300000000000004,
+          43.35
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        43.3215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 48.00515088116716,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "48.00515088116715972794247274942751604168684400114443",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 7.412183980181107e-62,
+      "doubleResidual": 7.763205735553882e-15,
+      "doubleSigmaDeviation": 6.217248937900877e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          48.0,
+          48.050000000000004
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        48.0215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 49.7738324776723,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "49.77383247767230218191678467856372405772317829967666",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 6.367751644135536e-61,
+      "doubleResidual": 3.279215123550489e-14,
+      "doubleSigmaDeviation": 1.6209256159527285e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          49.75,
+          49.800000000000004
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        49.7715
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 52.970321477714464,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "52.97032147771446064414729660888099006382501788882122",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 5.413812382712701e-61,
+      "doubleResidual": 9.815993944510518e-13,
+      "doubleSigmaDeviation": 3.240741008880832e-13,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          52.95,
+          53.0
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        52.9715
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 56.44624769706339,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "56.44624769706339480436775947670612755278226447171663",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 5.328020290009328e-61,
+      "doubleResidual": 1.2284139632953729e-14,
+      "doubleSigmaDeviation": 1.3988810110276972e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          56.400000000000006,
+          56.45
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        56.4215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 59.34704400260235,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "59.34704400260235307965364867499221903109877280646667",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 1.5011766134814097e-61,
+      "doubleResidual": 2.4734917519662715e-14,
+      "doubleSigmaDeviation": 1.3877787807814457e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          59.300000000000004,
+          59.35
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        59.3215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 60.83177852460981,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "60.83177852460980984425990182452400380291009045121918",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 7.294983586073836e-61,
+      "doubleResidual": 1.4289674890299803e-14,
+      "doubleSigmaDeviation": 5.329070518200751e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          60.800000000000004,
+          60.85
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        60.8215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 65.1125440480816,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "65.11254404808160666087505425318370502934814929516672",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 1.5777486507088963e-60,
+      "doubleResidual": 3.193319397850723e-14,
+      "doubleSigmaDeviation": 1.5709655798445965e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          65.10000000000001,
+          65.15
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        65.12150000000001
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 67.07981052949417,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "67.07981052949417371447882889652221677010714495174556",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 3.519065777711423e-61,
+      "doubleResidual": 2.505209683555522e-14,
+      "doubleSigmaDeviation": 7.049916206369744e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          67.05,
+          67.10000000000001
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        67.0715
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 69.54640171117398,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "69.54640171117397925292685752655473844301247420960251",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 6.054526221538727e-61,
+      "doubleResidual": 1.7417447165949607e-14,
+      "doubleSigmaDeviation": 8.93729534823251e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          69.5,
+          69.55
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        69.5215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 72.0671576744819,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "72.0671576744819075825221079698261683904809066214567",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 1.3271960910000427e-60,
+      "doubleResidual": 4.893556562160368e-14,
+      "doubleSigmaDeviation": 1.509903313490213e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          72.05,
+          72.10000000000001
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        72.0715
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 75.70469069908393,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "75.7046906990839331683269167620303459228119035306974",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 8.135791201030002e-61,
+      "doubleResidual": 2.4234255483528734e-14,
+      "doubleSigmaDeviation": 3.3306690738754696e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          75.7,
+          75.75
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        75.7215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 77.1448400688748,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "77.14484006887480537268266485630463701579603244923446",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 4.716638979386635e-62,
+      "doubleResidual": 1.187735934335094e-14,
+      "doubleSigmaDeviation": 1.554312234475219e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          77.10000000000001,
+          77.15
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        77.12150000000001
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 79.33737502024937,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "79.33737502024936792276359287711622819061324674312003",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 1.1932841408374813e-60,
+      "doubleResidual": 3.64947940615246e-14,
+      "doubleSigmaDeviation": 1.1102230246251565e-16,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          79.30000000000001,
+          79.35000000000001
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        79.32150000000001
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 82.91038085408603,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "82.91038085408603018316483749477060949750888059378215",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 6.787790372376515e-61,
+      "doubleResidual": 6.254588533830707e-14,
+      "doubleSigmaDeviation": 3.4416913763379853e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          82.9,
+          82.95
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        82.92150000000001
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 84.73549298051705,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "84.73549298051705010573531120682774141710662793424082",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 1.3597649954136924e-60,
+      "doubleResidual": 1.951911275526622e-14,
+      "doubleSigmaDeviation": 1.0103029524088925e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          84.7,
+          84.75
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        84.7215
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 87.42527461312523,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "87.42527461312522940653166785091921325217188640126903",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 5.0421566426301784e-61,
+      "doubleResidual": 1.6250220053787845e-14,
+      "doubleSigmaDeviation": 2.4868995751603507e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          87.4,
+          87.45
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        87.42150000000001
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 88.80911120763446,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "88.80911120763446542368234807950937839544489340981868",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 4.091756726997127e-61,
+      "doubleResidual": 4.9446386634234866e-14,
+      "doubleSigmaDeviation": 6.2727600891321345e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          88.80000000000001,
+          88.85000000000001
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        88.82150000000001
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 92.49189927055849,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "92.49189927055848429625972524181068487872179402773065",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 2.2415981393729076e-60,
+      "doubleResidual": 2.864324383450416e-14,
+      "doubleSigmaDeviation": 1.7208456881689926e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          92.45,
+          92.5
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        92.4715
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 94.65134404051989,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "94.65134404051988696659792581520815393772802701565485",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 2.127682738817245e-61,
+      "doubleResidual": 8.483835023464609e-15,
+      "doubleSigmaDeviation": 2.55351295663786e-15,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          94.65,
+          94.7
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        94.67150000000001
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 95.87063422824531,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "95.870634228245309758741029219246781695256461224988",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 1.2682816892209367e-60,
+      "doubleResidual": 1.3875258314689951e-12,
+      "doubleSigmaDeviation": 8.215650382226158e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          95.85000000000001,
+          95.9
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        95.87150000000001
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 98.83119421819369,
+      "sigmaDecimal": "0.5",
+      "heightDecimal": "98.8311942181936922333244201386223278206580390634282",
+      "absoluteSigmaDeviation": 0.0,
+      "highPrecisionResidual": 3.1749235173889767e-60,
+      "doubleResidual": 5.2623402646794346e-14,
+      "doubleSigmaDeviation": 1.509903313490213e-14,
+      "scipyReportedSuccess": true,
+      "sourceCell": {
+        "sigmaInterval": [
+          0.49019607843137253,
+          0.5098039215686274
+        ],
+        "tInterval": [
+          98.80000000000001,
+          98.85000000000001
+        ],
+        "winding": 1
+      },
+      "refinementSeed": [
+        0.49745098039215685,
+        98.82150000000001
+      ]
+    }
+  ],
+  "boundaryCounts": [
+    {
+      "step": 0.1,
+      "segments": 2020,
+      "orientation": "counterclockwise",
+      "phaseTurns": 28.999999999999996,
+      "roundedCount": 29,
+      "maximumAdjacentPhaseRadians": 0.38556113215831345,
+      "minimumSampleAbsZeta": 0.3262425133052923,
+      "minimumSampleLocation": [
+        1.0,
+        14.100000000000001
+      ],
+      "logDerivativeTrapezoid": [
+        29.001184128254728,
+        0.00024638695391934187
+      ],
+      "logDerivativeCountError": 0.0012094900804499745
+    },
+    {
+      "step": 0.05,
+      "segments": 4040,
+      "orientation": "counterclockwise",
+      "phaseTurns": 29.0,
+      "roundedCount": 29,
+      "maximumAdjacentPhaseRadians": 0.19321893749936708,
+      "minimumSampleAbsZeta": 0.3262425133052923,
+      "minimumSampleLocation": [
+        1.0,
+        14.100000000000001
+      ],
+      "logDerivativeTrapezoid": [
+        29.000296036039725,
+        6.159644025567352e-05
+      ],
+      "logDerivativeCountError": 0.00030237635203170704
+    },
+    {
+      "step": 0.025,
+      "segments": 8080,
+      "orientation": "counterclockwise",
+      "phaseTurns": 29.000000000000007,
+      "roundedCount": 29,
+      "maximumAdjacentPhaseRadians": 0.09661660468625807,
+      "minimumSampleAbsZeta": 0.3260657451339288,
+      "minimumSampleLocation": [
+        1.0,
+        14.125
+      ],
+      "logDerivativeTrapezoid": [
+        29.000074009063578,
+        1.53991053999795e-05
+      ],
+      "logDerivativeCountError": 7.559413957982953e-05
+    },
+    {
+      "step": 0.0125,
+      "segments": 16160,
+      "orientation": "counterclockwise",
+      "phaseTurns": 29.000000000000007,
+      "roundedCount": 29,
+      "maximumAdjacentPhaseRadians": 0.04832100985388605,
+      "minimumSampleAbsZeta": 0.32605429806079994,
+      "minimumSampleLocation": [
+        1.0,
+        14.1125
+      ],
+      "logDerivativeTrapezoid": [
+        29.00001850226674,
+        3.849776279139185e-06
+      ],
+      "logDerivativeCountError": 1.8898535709209338e-05
+    }
+  ],
+  "highPrecisionBoundaryProbe": {
+    "count": 65,
+    "precisionDecimalDigits": 55,
+    "maximumAbsoluteError": 3.867874253989784e-13
+  },
+  "comparisonAfterDiscovery": {
+    "existingMarkerCount": 29,
+    "discoveredCount": 29,
+    "maximumHeightDifference": 0.0
+  },
+  "summary": {
+    "discoveredCount": 29,
+    "allBoundaryCountsAgree": true,
+    "boundaryCount": 29,
+    "countMatchesDiscovery": true,
+    "maximumSigmaDeviation": 0.0,
+    "maximumDoubleSigmaDeviation": 3.240741008880832e-13,
+    "maximumHighPrecisionResidual": 3.1749235173889767e-60,
+    "maximumDoubleResidual": 1.3875258314689951e-12,
+    "minimumBoundarySampleAbsZeta": 0.32605429806079994
+  },
+  "limitations": [
+    "Finite sampled phase increments are not rigorous control between samples.",
+    "There is no interval enclosure of the whole boundary or certified argument unwrapping.",
+    "Cell searches can miss roots if the mesh is insufficient; agreement under refinement is numerical evidence.",
+    "Small high-precision root residuals do not by themselves certify root inclusion or uniqueness.",
+    "These results are consistent with RH in this bounded window; they do not prove RH or rigorously exclude off-line zeros."
+  ],
+  "sources": [
+    "https://dlmf.nist.gov/1.10#iv",
+    "https://dlmf.nist.gov/25.10"
+  ],
+  "sourceSha256": "6d6156aabd173fad8b6910f725552e14564545da1461c5c2e6b8a9b935d993bd",
+  "numericalProducerSha256": "f6588ccd9508c429222a7dd6c642c0a6c12b21fb18e9af8b8411c4c07c2d562d",
+  "sourceDataSha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+  "figure": {
+    "path": "zeta-root-checks.png",
+    "sha256": "5c557339bc234818fd5061513ed36301d98fa38460080efa84c43c3313f07b0a"
+  }
+}

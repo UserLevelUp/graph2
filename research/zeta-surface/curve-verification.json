@@ -1,0 +1,1205 @@
+{
+  "traceId": "graph.riemann.surface.review",
+  "check": "curve-and-full-strip-coordinate-invariants",
+  "verifiedAtUtc": "2026-11-29T13:47:17.172Z",
+  "nodeVersion": "v24.22.3",
+  "passed": true,
+  "inputs": {
+    "curveSource": {
+      "path": "main.maths.riemann.surface.curves.js",
+      "sha256": "bf9ea2214f8cc0ffbfb7cce26c7ed0f7cfd37d4a1b9bf7c605ddac8cba25a400"
+    },
+    "stripSource": {
+      "path": "main.maths.riemann.surface.strip.js",
+      "sha256": "04796843bf43cd0f415eddace09c52e1069354f3e6fb928cb9513133836b35e6"
+    },
+    "sourceData": {
+      "path": "surface-data.json",
+      "sha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811"
+    },
+    "rendererSource": {
+      "path": "main.maths.riemann.surface.render.py",
+      "sha256": "2266f2bed7632c4b1392f2c3652eb0051111945842015f89118eea2ac6515e9e"
+    },
+    "testSource": {
+      "path": "main.maths.riemann.surface.curves.test.cjs",
+      "sha256": "fdf3e89a802eecb7e0d9ee35da33721386355944e339bd1e4525d58a9790080a"
+    }
+  },
+  "scope": [
+    "Production curve trace builder and camera/label functions executed in a Node VM.",
+    "Geometry, node order, colors, zero markers, windows and camera configuration checked against source data.",
+    "Production grayscale formula extracted from the renderer; palette identity checked with distinct test palettes.",
+    "Full input-strip surface and flat input-plane samples checked for identical data, inverse mapping and literal half-lines.",
+    "Standard input coordinates checked separately: critical line and zero markers at sigma=0.5, edges at 0 and 1."
+  ],
+  "limitations": [
+    "No browser, WebGL, actual pixel colors, fonts, CSS visibility or media playback checked.",
+    "Does not regenerate zeta values, validate the numerical producer, or prove exhaustive zero counts.",
+    "Actual shared palette RGB values and interpolation are covered by separate shading checks."
+  ],
+  "results": [
+    {
+      "mode": "cone",
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "nodes": 2030,
+      "zeros": 29,
+      "radiusMaxError": 8.881784197001252e-16
+    },
+    {
+      "mode": "cone",
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "nodes": 324,
+      "zeros": 3,
+      "radiusMaxError": 3.3306690738754696e-16
+    },
+    {
+      "mode": "cone",
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "nodes": 102,
+      "zeros": 1,
+      "radiusMaxError": 8.881784197001252e-16
+    },
+    {
+      "mode": "cone",
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "nodes": 2030,
+      "zeros": 29,
+      "radiusMaxError": 8.881784197001252e-16
+    },
+    {
+      "mode": "cone",
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "nodes": 324,
+      "zeros": 3,
+      "radiusMaxError": 3.3306690738754696e-16
+    },
+    {
+      "mode": "cone",
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "nodes": 102,
+      "zeros": 1,
+      "radiusMaxError": 8.881784197001252e-16
+    },
+    {
+      "mode": "cone",
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "nodes": 2030,
+      "zeros": 29,
+      "radiusMaxError": 8.881784197001252e-16
+    },
+    {
+      "mode": "cone",
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "nodes": 324,
+      "zeros": 3,
+      "radiusMaxError": 3.3306690738754696e-16
+    },
+    {
+      "mode": "cone",
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "nodes": 102,
+      "zeros": 1,
+      "radiusMaxError": 8.881784197001252e-16
+    },
+    {
+      "mode": "winding",
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "nodes": 2030,
+      "zeros": 29,
+      "radiusMaxError": 8.881784197001252e-16
+    },
+    {
+      "mode": "winding",
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "nodes": 324,
+      "zeros": 3,
+      "radiusMaxError": 4.440892098500626e-16
+    },
+    {
+      "mode": "winding",
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "nodes": 102,
+      "zeros": 1,
+      "radiusMaxError": 4.440892098500626e-16
+    },
+    {
+      "mode": "winding",
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "nodes": 2030,
+      "zeros": 29,
+      "radiusMaxError": 8.881784197001252e-16
+    },
+    {
+      "mode": "winding",
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "nodes": 324,
+      "zeros": 3,
+      "radiusMaxError": 4.440892098500626e-16
+    },
+    {
+      "mode": "winding",
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "nodes": 102,
+      "zeros": 1,
+      "radiusMaxError": 4.440892098500626e-16
+    },
+    {
+      "mode": "winding",
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "nodes": 2030,
+      "zeros": 29,
+      "radiusMaxError": 8.881784197001252e-16
+    },
+    {
+      "mode": "winding",
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "nodes": 324,
+      "zeros": 3,
+      "radiusMaxError": 4.440892098500626e-16
+    },
+    {
+      "mode": "winding",
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "nodes": 102,
+      "zeros": 1,
+      "radiusMaxError": 4.440892098500626e-16
+    }
+  ],
+  "sourceDefaults": {
+    "inputCoordinates": "standard",
+    "colorMode": "hue",
+    "zeroContours": false
+  },
+  "stripResults": [
+    {
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 1001,
+      "columns": 51,
+      "samples": 51051,
+      "zeros": 29,
+      "axisNonzeroExample": {
+        "t": 1,
+        "absZeta": 0.7363054628407149
+      }
+    },
+    {
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 2001,
+      "columns": 51,
+      "samples": 102051,
+      "zeros": 29,
+      "axisNonzeroExample": {
+        "t": 1,
+        "absZeta": 0.7363054628407149
+      }
+    },
+    {
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "rows": 161,
+      "columns": 51,
+      "samples": 8211,
+      "zeros": 3,
+      "axisNonzeroExample": {
+        "t": 12,
+        "absZeta": 1.2598888340882866
+      }
+    },
+    {
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "rows": 321,
+      "columns": 51,
+      "samples": 16371,
+      "zeros": 3,
+      "axisNonzeroExample": {
+        "t": 12,
+        "absZeta": 1.2598888340882866
+      }
+    },
+    {
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 51,
+      "columns": 51,
+      "samples": 2601,
+      "zeros": 1,
+      "axisNonzeroExample": {
+        "t": 96,
+        "absZeta": 0.2377474892731215
+      }
+    },
+    {
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 101,
+      "columns": 51,
+      "samples": 5151,
+      "zeros": 1,
+      "axisNonzeroExample": {
+        "t": 96,
+        "absZeta": 0.2377474892731215
+      }
+    },
+    {
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 1001,
+      "columns": 51,
+      "samples": 51051,
+      "zeros": 29,
+      "axisNonzeroExample": {
+        "t": 1,
+        "absZeta": 0.7363054628407149
+      }
+    },
+    {
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 2001,
+      "columns": 51,
+      "samples": 102051,
+      "zeros": 29,
+      "axisNonzeroExample": {
+        "t": 1,
+        "absZeta": 0.7363054628407149
+      }
+    },
+    {
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "rows": 161,
+      "columns": 51,
+      "samples": 8211,
+      "zeros": 3,
+      "axisNonzeroExample": {
+        "t": 12,
+        "absZeta": 1.2598888340882866
+      }
+    },
+    {
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "rows": 321,
+      "columns": 51,
+      "samples": 16371,
+      "zeros": 3,
+      "axisNonzeroExample": {
+        "t": 12,
+        "absZeta": 1.2598888340882866
+      }
+    },
+    {
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 51,
+      "columns": 51,
+      "samples": 2601,
+      "zeros": 1,
+      "axisNonzeroExample": {
+        "t": 96,
+        "absZeta": 0.2377474892731215
+      }
+    },
+    {
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 101,
+      "columns": 51,
+      "samples": 5151,
+      "zeros": 1,
+      "axisNonzeroExample": {
+        "t": 96,
+        "absZeta": 0.2377474892731215
+      }
+    },
+    {
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 1001,
+      "columns": 51,
+      "samples": 51051,
+      "zeros": 29,
+      "axisNonzeroExample": {
+        "t": 1,
+        "absZeta": 0.7363054628407149
+      }
+    },
+    {
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 2001,
+      "columns": 51,
+      "samples": 102051,
+      "zeros": 29,
+      "axisNonzeroExample": {
+        "t": 1,
+        "absZeta": 0.7363054628407149
+      }
+    },
+    {
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "rows": 161,
+      "columns": 51,
+      "samples": 8211,
+      "zeros": 3,
+      "axisNonzeroExample": {
+        "t": 12,
+        "absZeta": 1.2598888340882866
+      }
+    },
+    {
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "rows": 321,
+      "columns": 51,
+      "samples": 16371,
+      "zeros": 3,
+      "axisNonzeroExample": {
+        "t": 12,
+        "absZeta": 1.2598888340882866
+      }
+    },
+    {
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 51,
+      "columns": 51,
+      "samples": 2601,
+      "zeros": 1,
+      "axisNonzeroExample": {
+        "t": 96,
+        "absZeta": 0.2377474892731215
+      }
+    },
+    {
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 101,
+      "columns": 51,
+      "samples": 5151,
+      "zeros": 1,
+      "axisNonzeroExample": {
+        "t": 96,
+        "absZeta": 0.2377474892731215
+      }
+    }
+  ],
+  "standardInputResults": [
+    {
+      "view": "strip",
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 1001,
+      "columns": 51,
+      "samples": 51051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 2001,
+      "columns": 51,
+      "samples": 102051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "rows": 161,
+      "columns": 51,
+      "samples": 8211,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "rows": 321,
+      "columns": 51,
+      "samples": 16371,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 51,
+      "columns": 51,
+      "samples": 2601,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 101,
+      "columns": 51,
+      "samples": 5151,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 1001,
+      "columns": 51,
+      "samples": 51051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 2001,
+      "columns": 51,
+      "samples": 102051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "rows": 161,
+      "columns": 51,
+      "samples": 8211,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "rows": 321,
+      "columns": 51,
+      "samples": 16371,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 51,
+      "columns": 51,
+      "samples": 2601,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 101,
+      "columns": 51,
+      "samples": 5151,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 1001,
+      "columns": 51,
+      "samples": 51051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 2001,
+      "columns": 51,
+      "samples": 102051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "rows": 161,
+      "columns": 51,
+      "samples": 8211,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "rows": 321,
+      "columns": 51,
+      "samples": 16371,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 51,
+      "columns": 51,
+      "samples": 2601,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "strip",
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 101,
+      "columns": 51,
+      "samples": 5151,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 1001,
+      "columns": 51,
+      "samples": 51051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 2001,
+      "columns": 51,
+      "samples": 102051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "rows": 161,
+      "columns": 51,
+      "samples": 8211,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "rows": 321,
+      "columns": 51,
+      "samples": 16371,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 51,
+      "columns": 51,
+      "samples": 2601,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 101,
+      "columns": 51,
+      "samples": 5151,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 1001,
+      "columns": 51,
+      "samples": 51051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 2001,
+      "columns": 51,
+      "samples": 102051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "rows": 161,
+      "columns": 51,
+      "samples": 8211,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "rows": 321,
+      "columns": 51,
+      "samples": 16371,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 51,
+      "columns": 51,
+      "samples": 2601,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 101,
+      "columns": 51,
+      "samples": 5151,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 1001,
+      "columns": 51,
+      "samples": 51051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 2001,
+      "columns": 51,
+      "samples": 102051,
+      "zeroMarkers": 29,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "rows": 161,
+      "columns": 51,
+      "samples": 8211,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "rows": 321,
+      "columns": 51,
+      "samples": 16371,
+      "zeroMarkers": 3,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "rows": 51,
+      "columns": 51,
+      "samples": 2601,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    },
+    {
+      "view": "input",
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "rows": 101,
+      "columns": 51,
+      "samples": 5151,
+      "zeroMarkers": 1,
+      "criticalLineCoordinate": 0.5,
+      "standardEdges": [
+        0,
+        1
+      ]
+    }
+  ],
+  "summary": {
+    "curveCases": 18,
+    "stripCases": 18,
+    "standardInputCases": 36,
+    "cases": 72,
+    "cameraLayoutChecks": 216,
+    "stripCameraLayoutChecks": 216,
+    "fullRangeNodes": 2030,
+    "fullRangeZeroMarkers": 29,
+    "maxRadiusError": 8.881784197001252e-16,
+    "colorRange": [
+      0,
+      17.4268371959
+    ],
+    "totalStripSamplesChecked": 556308,
+    "totalStandardInputSamplesChecked": 1112616,
+    "contourVerticesChecked": 38736,
+    "inverseMaxError": 2.220446049250313e-16
+  }
+}

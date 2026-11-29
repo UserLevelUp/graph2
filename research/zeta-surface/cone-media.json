@@ -1,0 +1,53 @@
+{
+  "traceId": "graph.riemann.surface.cone",
+  "sourceDataSha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+  "rendererSha256": "78749bb826e96acb6c1def32911b1bf29f5eaf2363d258e5c3e11c08d649fc38",
+  "coordinates": {
+    "x": ".5+R(t)*cos(phi(t))",
+    "y": "t",
+    "z": "R(t)*sin(phi(t))",
+    "R(t)": ".05*(t-1)",
+    "phi(t)": "2*pi*(t-1)/10",
+    "verticalAxis": "y"
+  },
+  "display": {
+    "sampleDt": 0.05,
+    "insertedZeroParameters": 29,
+    "axesStretched": true,
+    "zeroMarkersForeground": true,
+    "color": "shared slope hue multiplied by grayscale brightness",
+    "colorRange": [
+      0,
+      17.4268371959
+    ],
+    "paletteStops": 256,
+    "sharedPalettesSha256": "859107d7098c3fe588e1cc7f25a14675da228e37876bb921470044f63c40a43e"
+  },
+  "verification": {
+    "nodes": 2030,
+    "strictlyIncreasingHeight": true,
+    "radiusIdentityMaxError": 8.881784197001252e-16,
+    "zeroMarkersOnSpiral": true,
+    "chosenGeometryNotZetaOutput": true,
+    "videoFramesDecoded": 144,
+    "videoFps": 12.0,
+    "videoSize": [
+      1400,
+      1000
+    ],
+    "videoDuration": 12.0,
+    "correctedPaletteVerified": true
+  },
+  "outputs": [
+    {
+      "path": "zeta-cone-perspective.png",
+      "bytes": 355057,
+      "sha256": "d7f0b18bd4a473882c1223460e2e82481babe07d4f091e0a523c29d4a5af2966"
+    },
+    {
+      "path": "zeta-cone-rotation.mp4",
+      "bytes": 3257330,
+      "sha256": "1831bf90ce3fe60516dab4a7b9c4fbe02f9a06bcbfa6b721521df4dfb25d568e"
+    }
+  ]
+}

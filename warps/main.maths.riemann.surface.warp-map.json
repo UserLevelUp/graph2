@@ -1,0 +1,35 @@
+{
+  "bubble_uuid": "01a2271f-3e19-751d-bdc4-828a346d1671",
+  "current_slice": "slice-0",
+  "goal": "Render and inspect the 3D imaginary zeta surface with physical-coordinate gradients, curvature, and distinct zero-plane and zeta-zero markers over sigma 0..1 and t 1..101",
+  "intelligence_baseline": "host-current",
+  "invariants": [],
+  "required_slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.surface.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a2271f-3e19-7363-be58-062f1127b3ef"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.surface.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a2271f-3e19-7022-ad14-9ed73eb456b4"
+    }
+  ],
+  "schema": "warp-bubble-map-v1",
+  "warp_id": "main.maths.riemann.surface"
+}

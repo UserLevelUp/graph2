@@ -38,4 +38,14 @@
     </None>
   </ItemGroup>
 
+  <!-- Optional generated artifact: ordinary source builds do not require Python.
+       Generate the self-contained lab before building/publishing to bundle it. -->
+  <ItemGroup Condition="Exists('..\research\zeta-surface\zeta-surface.html')">
+    <Content Include="..\research\zeta-surface\zeta-surface.html">
+      <Link>research\zeta-surface\zeta-surface.html</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
 </Project>

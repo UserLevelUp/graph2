@@ -1,0 +1,823 @@
+{
+  "traceId": "graph.riemann.surface.symmetry",
+  "generatedAtUtc": "2026-11-29T13:46:27.921827+00:00",
+  "passed": true,
+  "claim": "Numerical consistency with the established completed-zeta reflection identity.",
+  "definition": "xi(s)=0.5*s*(s-1)*pi^(-s/2)*Gamma(s/2)*zeta(s)",
+  "identity": "xi(1-sigma+i*t)=conjugate(xi(sigma+i*t))",
+  "sources": [
+    {
+      "title": "NIST DLMF reflection formula",
+      "url": "https://dlmf.nist.gov/25.4.E3"
+    },
+    {
+      "title": "NIST DLMF completed-zeta definition",
+      "url": "https://dlmf.nist.gov/25.4.E4"
+    }
+  ],
+  "inputs": {
+    "sourceData": {
+      "path": "surface.npz",
+      "sha256": "4a340eb429bd39092e773420624d40a0308abe5b72ab139d489be15b3d0a8a50",
+      "format": "unrounded complex128 NPZ"
+    },
+    "sourceCode": {
+      "path": "main.maths.riemann.surface.symmetry.py",
+      "sha256": "6cb32e86acb5cf20839800c6c79efe64e94a3e78323dc87398a18a4dd76f30ab"
+    }
+  },
+  "environment": {
+    "python": "3.14.6",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "mpmath": "1.4.1",
+    "matplotlib": "3.11.2"
+  },
+  "method": {
+    "gridCompletedZeta": "complex128 stored zeta times the prefactor evaluated using scipy.special.loggamma",
+    "relativeDenominator": "max(abs(xi(sigma+it)),abs(xi(1-sigma+it))) with no unit floor",
+    "zeroDenominatorHandling": "Excluded from ratio; any such occurrence fails this check.",
+    "referencePrecisionDecimalDigits": 50,
+    "referenceCount": 40,
+    "randomSeed": 20261129,
+    "gridTolerance": 1e-08,
+    "referenceTolerance": 1e-08,
+    "referenceIdentityTolerance": 1e-45
+  },
+  "grid": {
+    "shape": [
+      2001,
+      51
+    ],
+    "samples": 102051,
+    "sigmaRange": [
+      0.0,
+      1.0
+    ],
+    "tRange": [
+      1.0,
+      101.0
+    ],
+    "allSamplesIncluded": true,
+    "zeroDenominators": 0,
+    "minPairMagnitude": 3.322517394179103e-32,
+    "maxPairMagnitude": 0.4885845248563876,
+    "maxRelativeResidual": 2.6050322160141302e-11,
+    "p99RelativeResidual": 2.41176280044905e-13,
+    "medianRelativeResidual": 3.194845529436263e-14,
+    "maxResidualLocation": {
+      "sigma": 0.5,
+      "t": 94.65,
+      "absZeta": 0.00198961043684291,
+      "absXi": 3.322517394179103e-32
+    },
+    "nearZeroSubset": {
+      "definition": "abs(zeta)<0.01",
+      "samples": 7,
+      "maxRelativeResidual": 2.6050322160141302e-11
+    },
+    "criticalLineMaxRelativeImaginaryPart": 1.3025161080070651e-11
+  },
+  "referenceSummary": {
+    "maxXiRelativeError": 1.793197530006971e-11,
+    "maxReferenceMirrorRelativeError": 3.2621560670317254e-50
+  },
+  "spotChecks": [
+    {
+      "sigma": 0.0,
+      "t": 1.0,
+      "referenceXi": {
+        "re": "0.48845380224722557060715701281170058178659884713189",
+        "im": "-0.011301371570289481547980957617573376669691237193471"
+      },
+      "observedXi": {
+        "re": 0.4884538022471963,
+        "im": -0.011301371570255797
+      },
+      "xiRelativeError": 9.13209063928241e-14,
+      "referenceMirrorRelativeError": 2.0585197779297827e-51,
+      "referenceAbsZeta": 0.4181684721771282
+    },
+    {
+      "sigma": 0.5,
+      "t": 1.0,
+      "referenceXi": {
+        "re": "0.4857574296709834917227971068346188185329566345825",
+        "im": "1.015778081583258964593359736430188516209738504293e-52"
+      },
+      "observedXi": {
+        "re": 0.4857574296709825,
+        "im": 2.098914555326119e-15
+      },
+      "xiRelativeError": 4.770084276690154e-15,
+      "referenceMirrorRelativeError": 4.182244138895715e-52,
+      "referenceAbsZeta": 0.7363054628673177
+    },
+    {
+      "sigma": 1.0,
+      "t": 1.0,
+      "referenceXi": {
+        "re": "0.48845380224722557060715701281170058178659884713189",
+        "im": "0.01130137157028948154798095761757337666969123719347"
+      },
+      "observedXi": {
+        "re": 0.48845380224722607,
+        "im": 0.011301371570289874
+      },
+      "xiRelativeError": 1.2921897852207107e-15,
+      "referenceMirrorRelativeError": 2.0585197779297827e-51,
+      "referenceAbsZeta": 1.0945118856075962
+    },
+    {
+      "sigma": 0.0,
+      "t": 20.0,
+      "referenceXi": {
+        "re": "-0.000029817726542197324182944067129656248269096995571048",
+        "im": "0.000028748235284936161671896484292420785008470298598105"
+      },
+      "observedXi": {
+        "re": -2.981772654219731e-05,
+        "im": 2.8748235284937495e-05
+      },
+      "xiRelativeError": 3.2197278224822255e-14,
+      "referenceMirrorRelativeError": 5.741396931855814e-51,
+      "referenceAbsZeta": 1.7314993473400826
+    },
+    {
+      "sigma": 0.2,
+      "t": 20.0,
+      "referenceXi": {
+        "re": "-0.000034192853288939578692378062786361070546655396620856",
+        "im": "0.000017492904145713479768921809078748518587539830176698"
+      },
+      "observedXi": {
+        "re": -3.41928532889397e-05,
+        "im": 1.749290414571387e-05
+      },
+      "xiRelativeError": 1.0593095375122296e-14,
+      "referenceMirrorRelativeError": 7.730368773885413e-51,
+      "referenceAbsZeta": 1.4305412474234962
+    },
+    {
+      "sigma": 0.5,
+      "t": 20.0,
+      "referenceXi": {
+        "re": "-0.000036655427755609456832232379084606578714878894406065",
+        "im": "1.3380178721035747690101000417684176930405965214689e-55"
+      },
+      "observedXi": {
+        "re": -3.665542775560948e-05,
+        "im": -1.608440029493859e-20
+      },
+      "xiRelativeError": 7.266939253188364e-16,
+      "referenceMirrorRelativeError": 7.300517025879286e-51,
+      "referenceAbsZeta": 1.1478424121851973
+    },
+    {
+      "sigma": 0.8,
+      "t": 20.0,
+      "referenceXi": {
+        "re": "-0.000034192853288939577781238577619117736190683702588177",
+        "im": "-0.00001749290414571348295519322594085718745664723750463"
+      },
+      "observedXi": {
+        "re": -3.4192853288939487e-05,
+        "im": -1.7492904145713493e-05
+      },
+      "xiRelativeError": 2.3888707107293307e-15,
+      "referenceMirrorRelativeError": 6.006718320706369e-51,
+      "referenceAbsZeta": 1.0107739379663405
+    },
+    {
+      "sigma": 1.0,
+      "t": 20.0,
+      "referenceXi": {
+        "re": "-0.000029817726542197324182944067129656248269096995571048",
+        "im": "-0.000028748235284936161671896484292420785008470298598105"
+      },
+      "observedXi": {
+        "re": -2.981772654219715e-05,
+        "im": -2.8748235284936218e-05
+      },
+      "xiRelativeError": 4.45273770075231e-15,
+      "referenceMirrorRelativeError": 5.741396931855814e-51,
+      "referenceAbsZeta": 0.9705038633039909
+    },
+    {
+      "sigma": 0.0,
+      "t": 101.0,
+      "referenceXi": {
+        "re": "-5.8230066475923314594855877424043853317712080066885e-32",
+        "im": "2.4992531958845032315062114421721311698622111816097e-31"
+      },
+      "observedXi": {
+        "re": -5.823006647594164e-32,
+        "im": 2.4992531958843873e-31
+      },
+      "xiRelativeError": 8.45179049378738e-14,
+      "referenceMirrorRelativeError": 3.199071006091555e-50,
+      "referenceAbsZeta": 4.0245170599901074
+    },
+    {
+      "sigma": 0.5,
+      "t": 101.0,
+      "referenceXi": {
+        "re": "-1.2789920494058748884867996126922870693496755629823e-31",
+        "im": "2.0861358368273574294306532709128259993694105049429e-81"
+      },
+      "observedXi": {
+        "re": -1.2789920494059195e-31,
+        "im": -4.9430032926132466e-45
+      },
+      "xiRelativeError": 5.2050127458788716e-14,
+      "referenceMirrorRelativeError": 3.2621560670317254e-50,
+      "referenceAbsZeta": 1.0017663332698439
+    },
+    {
+      "sigma": 1.0,
+      "t": 101.0,
+      "referenceXi": {
+        "re": "-5.8230066475923314594855877424043853317712080066893e-32",
+        "im": "-2.4992531958845032315062114421721311698622111816097e-31"
+      },
+      "observedXi": {
+        "re": -5.823006647591697e-32,
+        "im": -2.4992531958845414e-31
+      },
+      "xiRelativeError": 2.886467725375385e-14,
+      "referenceMirrorRelativeError": 3.199071006091555e-50,
+      "referenceAbsZeta": 1.003790358669224
+    },
+    {
+      "sigma": 0.5,
+      "t": 94.65,
+      "referenceXi": {
+        "re": "3.3225173942200523873669759882824485212538495517933e-32",
+        "im": "-5.036142111818549955073275963354945401320429151276e-82"
+      },
+      "observedXi": {
+        "re": 3.322517394179103e-32,
+        "im": 4.327632425051941e-43
+      },
+      "xiRelativeError": 1.793197530006971e-11,
+      "referenceMirrorRelativeError": 3.031521893958821e-50,
+      "referenceAbsZeta": 0.001989610436867404
+    },
+    {
+      "sigma": 0.22,
+      "t": 97.35000000000001,
+      "referenceXi": {
+        "re": "6.3054184873028240988213400755286305969634522361763e-30",
+        "im": "-9.9140510198464532844230333983672834114428045212362e-31"
+      },
+      "observedXi": {
+        "re": 6.305418487302663e-30,
+        "im": -9.914051019846384e-31
+      },
+      "xiRelativeError": 2.5214019364874134e-14,
+      "referenceMirrorRelativeError": 3.182304351586036e-50,
+      "referenceAbsZeta": 4.451579074288606
+    },
+    {
+      "sigma": 0.16,
+      "t": 87.60000000000001,
+      "referenceXi": {
+        "re": "1.9694908220492652575507488230137828221722448885412e-27",
+        "im": "1.54401280874060599062911438057199509817310322278e-27"
+      },
+      "observedXi": {
+        "re": 1.9694908220488124e-27,
+        "im": 1.5440128087409585e-27
+      },
+      "xiRelativeError": 2.2930845678690946e-13,
+      "referenceMirrorRelativeError": 2.72818886636462e-50,
+      "referenceAbsZeta": 1.0576207051533346
+    },
+    {
+      "sigma": 0.26,
+      "t": 41.6,
+      "referenceXi": {
+        "re": "-0.0000000000045280433868695801889882106270117855152551618476563",
+        "im": "-0.00000000000028952390351656971519420020019858640827751752829482"
+      },
+      "observedXi": {
+        "re": -4.5280433868694255e-12,
+        "im": -2.8952390351661e-13
+      },
+      "xiRelativeError": 3.522183390775045e-14,
+      "referenceMirrorRelativeError": 1.2992002694808142e-50,
+      "referenceAbsZeta": 1.15423105250683
+    },
+    {
+      "sigma": 0.86,
+      "t": 23.75,
+      "referenceXi": {
+        "re": "0.0000028133717588481100932870270602074845385952802246849",
+        "im": "0.000001208452050262610144432005112626644469150979708375"
+      },
+      "observedXi": {
+        "re": 2.8133717588481056e-06,
+        "im": 1.2084520502626178e-06
+      },
+      "xiRelativeError": 2.8943516957308574e-15,
+      "referenceMirrorRelativeError": 7.674939859919674e-51,
+      "referenceAbsZeta": 1.0624062815132713
+    },
+    {
+      "sigma": 0.7000000000000001,
+      "t": 36.6,
+      "referenceXi": {
+        "re": "-0.00000000036484223162316436563153341799088971912351211431992",
+        "im": "-0.00000000012107384015096170426367081241452349936928917009707"
+      },
+      "observedXi": {
+        "re": -3.64842231623166e-10,
+        "im": -1.2107384015096901e-10
+      },
+      "xiRelativeError": 1.94725521573786e-14,
+      "referenceMirrorRelativeError": 1.2355421435669667e-50,
+      "referenceAbsZeta": 1.6109480349608563
+    },
+    {
+      "sigma": 0.62,
+      "t": 77.95,
+      "referenceXi": {
+        "re": "6.9014388498805699609571100011806307855498939833793e-24",
+        "im": "-8.8265624135073495233154645642470042056470227772228e-26"
+      },
+      "observedXi": {
+        "re": 6.901438849880528e-24,
+        "im": -8.826562413498652e-26
+      },
+      "xiRelativeError": 1.3968204367952214e-14,
+      "referenceMirrorRelativeError": 2.368376139827479e-50,
+      "referenceAbsZeta": 1.0044126367056516
+    },
+    {
+      "sigma": 0.46,
+      "t": 79.25,
+      "referenceXi": {
+        "re": "4.8578434019565811937902357643052112666337657825981e-25",
+        "im": "-2.3119563438527438622480445148434120499242734591447e-25"
+      },
+      "observedXi": {
+        "re": 4.857843401957207e-25,
+        "im": -2.3119563438525033e-25
+      },
+      "xiRelativeError": 1.2457871909622876e-13,
+      "referenceMirrorRelativeError": 2.442011184844694e-50,
+      "referenceAbsZeta": 0.2583463096903558
+    },
+    {
+      "sigma": 0.52,
+      "t": 55.400000000000006,
+      "referenceXi": {
+        "re": "-3.7125020930232408610272838689999968988357286462349e-16",
+        "im": "-1.0785103305086647339754114714813941901702010527255e-17"
+      },
+      "observedXi": {
+        "re": -3.71250209302328e-16,
+        "im": -1.078510330509044e-17
+      },
+      "xiRelativeError": 1.4661439453226844e-14,
+      "referenceMirrorRelativeError": 1.968922284179477e-50,
+      "referenceAbsZeta": 2.2740355363822284
+    },
+    {
+      "sigma": 0.76,
+      "t": 89.85000000000001,
+      "referenceXi": {
+        "re": "-2.1216644415475763794988040620798782651097580221274e-27",
+        "im": "8.71528049986333014232264756883526758913297619006e-29"
+      },
+      "observedXi": {
+        "re": -2.1216644415475962e-27,
+        "im": 8.715280499861791e-29
+      },
+      "xiRelativeError": 1.1820254960955609e-14,
+      "referenceMirrorRelativeError": 2.9429276882754274e-50,
+      "referenceAbsZeta": 2.2722073775814837
+    },
+    {
+      "sigma": 0.02,
+      "t": 24.900000000000002,
+      "referenceXi": {
+        "re": "-0.000000030957719285449232310032603527823365741219075769203",
+        "im": "-0.00000067655425480183350100528304429766389233091505177874"
+      },
+      "observedXi": {
+        "re": -3.095771928536227e-08,
+        "im": -6.765542548018887e-07
+      },
+      "xiRelativeError": 1.5210204437118333e-13,
+      "referenceMirrorRelativeError": 8.232885251118058e-51,
+      "referenceAbsZeta": 0.9436413345299068
+    },
+    {
+      "sigma": 0.54,
+      "t": 94.25,
+      "referenceXi": {
+        "re": "1.4882941484481549336834918828526896812687752142431e-29",
+        "im": "1.982743699011028236417536056655768405086478695376e-30"
+      },
+      "observedXi": {
+        "re": 1.4882941484481417e-29,
+        "im": 1.982743699009677e-30
+      },
+      "xiRelativeError": 9.043445443843347e-14,
+      "referenceMirrorRelativeError": 2.9855298826287218e-50,
+      "referenceAbsZeta": 0.6267129070828275
+    },
+    {
+      "sigma": 0.72,
+      "t": 21.900000000000002,
+      "referenceXi": {
+        "re": "0.0000078396577984013961159257629012328964023691290234136",
+        "im": "-0.00000038690886330709054314910151882332449447949943749263"
+      },
+      "observedXi": {
+        "re": 7.8396577984014e-06,
+        "im": -3.869088633070961e-07
+      },
+      "xiRelativeError": 9.056516026618466e-16,
+      "referenceMirrorRelativeError": 9.498637586722081e-51,
+      "referenceAbsZeta": 0.8129055555787361
+    },
+    {
+      "sigma": 0.14,
+      "t": 9.15,
+      "referenceXi": {
+        "re": "0.059880526049363765786527995946760680037474559484258",
+        "im": "-0.011117909664404400006615527644469469682502801093575"
+      },
+      "observedXi": {
+        "re": 0.059880526049364884,
+        "im": -0.011117909664405156
+      },
+      "xiRelativeError": 2.216050324003822e-14,
+      "referenceMirrorRelativeError": 4.457065239198864e-51,
+      "referenceAbsZeta": 1.5902467667407902
+    },
+    {
+      "sigma": 0.98,
+      "t": 7.25,
+      "referenceXi": {
+        "re": "0.13781202092040178556864326428278151971405137953231",
+        "im": "0.024785568612017645931905204242035458042679591392084"
+      },
+      "observedXi": {
+        "re": 0.13781202092040204,
+        "im": 0.02478556861201812
+      },
+      "xiRelativeError": 3.8481284100254975e-15,
+      "referenceMirrorRelativeError": 2.386002825131567e-51,
+      "referenceAbsZeta": 1.1108235401788098
+    },
+    {
+      "sigma": 0.1,
+      "t": 57.85,
+      "referenceXi": {
+        "re": "4.7180267608842593055036333080730605942939346979469e-17",
+        "im": "-1.6789573551200500084020869318825310560183858305182e-17"
+      },
+      "observedXi": {
+        "re": 4.718026760884109e-17,
+        "im": -1.6789573551201943e-17
+      },
+      "xiRelativeError": 4.159627131450773e-14,
+      "referenceMirrorRelativeError": 1.7605684197149201e-50,
+      "referenceAbsZeta": 3.1020879016798677
+    },
+    {
+      "sigma": 0.76,
+      "t": 50.1,
+      "referenceXi": {
+        "re": "0.0000000000000048640553887926634371374889339534462945957801748134",
+        "im": "-0.0000000000000027755540053689975249766689040704808702442102794201"
+      },
+      "observedXi": {
+        "re": 4.864055388792626e-15,
+        "im": -2.77555400536901e-15
+      },
+      "xiRelativeError": 7.066235398308586e-15,
+      "referenceMirrorRelativeError": 1.6720866454645712e-50,
+      "referenceAbsZeta": 0.4965935508387216
+    },
+    {
+      "sigma": 0.08,
+      "t": 43.6,
+      "referenceXi": {
+        "re": "0.00000000000081054253679608839465854004139801332926462356130983",
+        "im": "0.00000000000078074849360444816378424697314978556028005077059544"
+      },
+      "observedXi": {
+        "re": 8.105425367961235e-13,
+        "im": 7.80748493604373e-13
+      },
+      "xiRelativeError": 7.369014088093311e-14,
+      "referenceMirrorRelativeError": 1.2594752399562125e-50,
+      "referenceAbsZeta": 1.518643945400145
+    },
+    {
+      "sigma": 0.36,
+      "t": 78.30000000000001,
+      "referenceXi": {
+        "re": "6.2627293359114976543552906855156732505766546179337e-24",
+        "im": "-5.5755816925925399894641823268352794280367259872065e-25"
+      },
+      "observedXi": {
+        "re": 6.262729335911751e-24,
+        "im": -5.57558169259023e-25
+      },
+      "xiRelativeError": 5.454021018512136e-14,
+      "referenceMirrorRelativeError": 2.514629982026968e-50,
+      "referenceAbsZeta": 1.6584464046802718
+    },
+    {
+      "sigma": 0.74,
+      "t": 8.8,
+      "referenceXi": {
+        "re": "0.071723958261260401435542866703480748220081416469028",
+        "im": "0.0083186416353483831444864000199937759287217401885675"
+      },
+      "observedXi": {
+        "re": 0.07172395826126031,
+        "im": 0.008318641635348619
+      },
+      "xiRelativeError": 3.507575126420082e-15,
+      "referenceMirrorRelativeError": 4.41431121217197e-51,
+      "referenceAbsZeta": 1.3769839276250901
+    },
+    {
+      "sigma": 0.48,
+      "t": 45.6,
+      "referenceXi": {
+        "re": "0.00000000000091681980581904734132576724335404672532386595541881",
+        "im": "-0.000000000000013322139811766195704950689412229633380535062704421"
+      },
+      "observedXi": {
+        "re": 9.168198058190498e-13,
+        "im": -1.3322139811763394e-14
+      },
+      "xiRelativeError": 4.0797712427522704e-15,
+      "referenceMirrorRelativeError": 1.5658238235436852e-50,
+      "referenceAbsZeta": 3.737238122843767
+    },
+    {
+      "sigma": 0.46,
+      "t": 71.10000000000001,
+      "referenceXi": {
+        "re": "-2.1075956825849497511387714345698822677975102858284e-21",
+        "im": "9.3985685874138703836152772858555914063940151723103e-23"
+      },
+      "observedXi": {
+        "re": -2.107595682584961e-21,
+        "im": 9.398568587418034e-23
+      },
+      "xiRelativeError": 2.044752013027229e-14,
+      "referenceMirrorRelativeError": 2.270394897549241e-50,
+      "referenceAbsZeta": 2.0288785564719714
+    },
+    {
+      "sigma": 0.14,
+      "t": 33.4,
+      "referenceXi": {
+        "re": "-0.0000000017246856837711645357690338069539517833568915035016",
+        "im": "-0.00000000082199634781806896555376517066201434082054376996646"
+      },
+      "observedXi": {
+        "re": -1.7246856837712514e-09,
+        "im": -8.219963478180508e-10
+      },
+      "xiRelativeError": 4.6449720024979186e-14,
+      "referenceMirrorRelativeError": 1.1653232435598144e-50,
+      "referenceAbsZeta": 1.2262039135725677
+    },
+    {
+      "sigma": 0.24,
+      "t": 69.85000000000001,
+      "referenceXi": {
+        "re": "-2.2225187612971766084416430865242466670459846391355e-21",
+        "im": "-1.1992173969951785832984675149975861973110361739186e-21"
+      },
+      "observedXi": {
+        "re": -2.222518761297249e-21,
+        "im": -1.1992173969951071e-21
+      },
+      "xiRelativeError": 4.025651950856096e-14,
+      "referenceMirrorRelativeError": 2.0045347152273006e-50,
+      "referenceAbsZeta": 1.2228718384387587
+    },
+    {
+      "sigma": 0.18,
+      "t": 30.35,
+      "referenceXi": {
+        "re": "0.00000000059238657650548248975519216133030669407650250351227",
+        "im": "0.0000000086043519686005160203956731929930370292732257118063"
+      },
+      "observedXi": {
+        "re": 5.923865765050032e-10,
+        "im": 8.60435196860025e-09
+      },
+      "xiRelativeError": 6.352107829202829e-14,
+      "referenceMirrorRelativeError": 8.08116336647792e-51,
+      "referenceAbsZeta": 0.5680713163449164
+    },
+    {
+      "sigma": 0.86,
+      "t": 12.5,
+      "referenceXi": {
+        "re": "0.0050929897775951475987471161153356910682439432415911",
+        "im": "0.002087972966695725090511157133388014001656737242095"
+      },
+      "observedXi": {
+        "re": 0.005092989777595135,
+        "im": 0.002087972966695724
+      },
+      "xiRelativeError": 2.2977487940116537e-15,
+      "referenceMirrorRelativeError": 3.419433811634401e-51,
+      "referenceAbsZeta": 0.9569865389332602
+    },
+    {
+      "sigma": 0.08,
+      "t": 53.050000000000004,
+      "referenceXi": {
+        "re": "-4.600749902436359327741755012917252791720450031858e-16",
+        "im": "-8.9823736573549932116250613452576984394004488458266e-16"
+      },
+      "observedXi": {
+        "re": -4.600749902436058e-16,
+        "im": -8.982373657353973e-16
+      },
+      "xiRelativeError": 1.0542309861200482e-13,
+      "referenceMirrorRelativeError": 1.6839434365191416e-50,
+      "referenceAbsZeta": 1.6838016296223959
+    },
+    {
+      "sigma": 0.58,
+      "t": 49.900000000000006,
+      "referenceXi": {
+        "re": "0.0000000000000019060166074688586531891179789691793749629862791126",
+        "im": "-0.0000000000000011057043345150943829456361838050711358644341242356"
+      },
+      "observedXi": {
+        "re": 1.906016607468923e-15,
+        "im": -1.1057043345150813e-15
+      },
+      "xiRelativeError": 2.988694499794813e-14,
+      "referenceMirrorRelativeError": 1.7669364855453782e-50,
+      "referenceAbsZeta": 0.20274897310000856
+    },
+    {
+      "sigma": 0.9,
+      "t": 30.35,
+      "referenceXi": {
+        "re": "0.0000000020090371598071709292604444826815157506689659463782",
+        "im": "-0.000000010572698306178908577036192297304603830049915269491"
+      },
+      "observedXi": {
+        "re": 2.0090371598071516e-09,
+        "im": -1.057269830617899e-08
+      },
+      "xiRelativeError": 7.844573984004933e-15,
+      "referenceMirrorRelativeError": 1.0829110015409233e-50,
+      "referenceAbsZeta": 0.40206232854783874
+    }
+  ],
+  "rawZetaAsymmetryExamples": [
+    {
+      "t": 20.0,
+      "sigma": 0.0,
+      "mirroredSigma": 1.0,
+      "absZeta": 1.7314993473401188,
+      "mirroredAbsZeta": 0.9705038633039909,
+      "absZetaPrime": 2.148035875630332,
+      "mirroredAbsZetaPrime": 0.7181634656768187,
+      "absXi": 4.1419293187394966e-05,
+      "mirroredAbsXi": 4.1419293187393963e-05,
+      "xiMirrorRelativeResidual": 3.108785999426245e-14
+    },
+    {
+      "t": 20.0,
+      "sigma": 0.2,
+      "mirroredSigma": 0.8,
+      "absZeta": 1.4305412474235082,
+      "mirroredAbsZeta": 1.010773937966341,
+      "absZetaPrime": 1.7180374999259596,
+      "mirroredAbsZetaPrime": 0.8898222266632506,
+      "absXi": 3.840771942578845e-05,
+      "mirroredAbsXi": 3.8407719425788094e-05,
+      "xiMirrorRelativeResidual": 1.1215783796662999e-14
+    },
+    {
+      "t": 50.0,
+      "sigma": 0.2,
+      "mirroredSigma": 0.8,
+      "absZeta": 0.7899808464552507,
+      "mirroredAbsZeta": 0.42401469754724813,
+      "absZetaPrime": 2.978107984801813,
+      "mirroredAbsZetaPrime": 0.925283309125696,
+      "absXi": 5.371360759532696e-15,
+      "mirroredAbsXi": 5.371360759533113e-15,
+      "xiMirrorRelativeResidual": 8.381948558037284e-14
+    }
+  ],
+  "criticalAxisNonzeroCounterexamples": [
+    {
+      "sigma": 0.5,
+      "t": "1.0",
+      "stripPosition": [
+        0,
+        1.0,
+        0
+      ],
+      "zeta": {
+        "re": "0.14393642707718906032438966648372157903562010555575",
+        "im": "-0.7220997435316730891261751345803249250131843953537"
+      },
+      "absZeta": 0.7363054628673177,
+      "conclusion": "The input critical line occupies the central axis even when zeta is nonzero."
+    },
+    {
+      "sigma": 0.5,
+      "t": "17.8455995404109",
+      "stripPosition": [
+        0,
+        17.8455995404109,
+        0
+      ],
+      "zeta": {
+        "re": "2.3401816684967325337237079901690998590755797133117",
+        "im": "-0.00000000000004785366997689772155461196723777815183919480474252"
+      },
+      "absZeta": 2.3401816684967325,
+      "conclusion": "The input critical line occupies the central axis even when zeta is nonzero."
+    },
+    {
+      "sigma": 0.5,
+      "t": "20.0",
+      "stripPosition": [
+        0,
+        20.0,
+        0
+      ],
+      "zeta": {
+        "re": "0.42991386043784337215773967062450345684052197671723",
+        "im": "-1.064291443080589112727395193068938474841871077029"
+      },
+      "absZeta": 1.1478424121851973,
+      "conclusion": "The input critical line occupies the central axis even when zeta is nonzero."
+    }
+  ],
+  "imaginaryPlaneCrossingCounterexample": {
+    "sigma": 0.5,
+    "t": "17.8455995404109",
+    "zeta": {
+      "re": "2.3401816684967325337237079901690998590755797133117",
+      "im": "-0.00000000000004785366997689772155461196723777815183919480474252"
+    },
+    "absZeta": 2.3401816684967325,
+    "note": "Rounded first Gram height: Im zeta is nearly zero, while Re zeta is about 2.34."
+  },
+  "geometricXZeroCounterexample": {
+    "sigma": 0,
+    "t": 3.5,
+    "stripPositionExact": [
+      "0",
+      "3.5",
+      "-0.175"
+    ],
+    "zeta": {
+      "re": "0.48379508965287180713780983947774961311132434018778",
+      "im": "0.051063152722621502268796777395491231963915512939036"
+    },
+    "absZeta": 0.48648240907375473,
+    "reason": "phi=pi/2 makes geometric X=0 across the diameter, including sigma=0."
+  },
+  "limitations": [
+    "This checks a known identity numerically and does not introduce a new theorem or prove RH.",
+    "Grid values are floating-point approximations; observed errors are not rigorous uniform interval bounds.",
+    "The independent high-precision reference recomputes xi with mpmath; the identity itself may also be used internally by numerical libraries.",
+    "Known critical-line markers do not certify the absence of off-line zeros.",
+    "Mirror symmetry of xi does not imply equal raw zeta values, raw magnitudes, or derivative-magnitude colors."
+  ],
+  "figure": {
+    "path": "zeta-symmetry-checks.png",
+    "sha256": "8663e2a4369fecaebae886334bd65bd1c99c4fb46e381bea3f728f3369ea47e1",
+    "bytes": 256708,
+    "sliceHeight": 20,
+    "samples": 51,
+    "horizontalCoordinate": "sigma=Re(s)",
+    "horizontalRange": [
+      0,
+      1
+    ],
+    "criticalLineCoordinate": 0.5
+  },
+  "archivedCenteredFigure": {
+    "path": "zeta-symmetry-centered.png",
+    "sha256": "1e6f4780b7098b422c6f493289a89fd0108be172f82d16a66a5b653e50c590e8",
+    "bytes": 252288,
+    "note": "Preserved earlier rendering in u=sigma-0.5 coordinates; the primary figure uses original sigma."
+  }
+}

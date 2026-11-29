@@ -1,0 +1,56 @@
+{
+  "traceId": "graph.riemann.surface.review",
+  "pass": true,
+  "numericalValidationPass": true,
+  "sourceAndDataHashesMatch": true,
+  "renderHashesMatch": true,
+  "bundledHtmlMatches": true,
+  "video": {
+    "frames": 144,
+    "fps": 12.0,
+    "size": [
+      1280,
+      800
+    ],
+    "duration": 12.0
+  },
+  "build": {
+    "command": "dotnet build windows-app/main.app.windows.winforms.csproj -c Release --no-restore",
+    "exitCode": 0
+  },
+  "browserObservation": {
+    "method": "Direct CUA inspection",
+    "fullMeshDisplayedPoints": 102051,
+    "zeroMarkers": 29,
+    "manualOrbit": "verified by drag and changed camera image",
+    "cameraPresets": "front, side, top, perspective observed",
+    "windowAndOverlays": "10-unit window centered at95, real-zero and rapid-curvature overlays observed",
+    "embeddedVideo": "playing; currentTime3.3953, duration12, 1280x800",
+    "historicalFailure": "Continuous Plotly reconstruction timer crashed embedded browser. Removed timer and replaced auto orbit with embedded MP4; manual orbit verified after fix.",
+    "screenshot": "zeta-browser-proof.jpg",
+    "screenshotSha256": "ff553389dfd6baf98fc6d30254fa3a2cd38b298513e746d6a960b859c577bf24"
+  },
+  "traceCoverage": {
+    "bytes_read": 75650,
+    "complete": true,
+    "entries": 111,
+    "files_read": 18,
+    "max_bytes": 33554432,
+    "max_entries": 50000,
+    "omissions": {}
+  },
+  "limitations": [
+    "Floating-point exploration, no interval guarantee or exhaustive zero proof",
+    "Static/video annotations are foreground guides; WebGL uses depth occlusion",
+    "Display axes stretched; derivatives use original coordinates",
+    "Native launch integration built and packaged; native button itself not UI-click tested"
+  ],
+  "hashes": {
+    "validation.json": "2d85ac8a3772ab398b3e19fc071fd450f19301fc8f591f69325fd5043201acbd",
+    "render-manifest.json": "5c833b09ae9e97f1d8354d70f9f5e9444e53a4260e01124370a67ec77ec151fa",
+    "main.maths.riemann.surface.compute.py": "f6588ccd9508c429222a7dd6c642c0a6c12b21fb18e9af8b8411c4c07c2d562d",
+    "main.maths.riemann.surface.render.py": "4961833234564ef3209ac44c8c1f705757ee11ed67f20186854efa192033dd9c",
+    "main.maths.riemann.surface.analysis.md": "0ed96b0fba9c93156ca329bd3556c3c52503625d41cc2bc0cf7fafc23cce07a5",
+    "README.md": "6555575bcaed94709644402e82db06106ab9f073befd8aa097f77342ae217160"
+  }
+}

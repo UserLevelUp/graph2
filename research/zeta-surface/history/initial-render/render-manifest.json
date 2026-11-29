@@ -1,0 +1,59 @@
+{
+  "traceId": "graph.riemann.surface.viewer",
+  "sourceDataSha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+  "display": {
+    "interactiveDefaultDt": 0.1,
+    "interactiveFullDt": 0.05,
+    "staticDt": 0.1,
+    "videoDt": 0.25,
+    "sigmaStep": 0.02,
+    "axesStretched": true,
+    "staticMarkersForeground": true,
+    "colorRange": [
+      0,
+      17.4268371959
+    ]
+  },
+  "outputs": [
+    {
+      "path": "zeta-surface.html",
+      "sha256": "0a34471d2ef9cf98041abb21896552abb2ed6a5a7d1df3821c05b6f3312b28d3",
+      "bytes": 21171414
+    },
+    {
+      "path": "zeta-camera-overview.png",
+      "sha256": "26e2b091baf584327254238c4bc67ebd273a2c9e0b284f7870093354f9a650bb",
+      "bytes": 419927
+    },
+    {
+      "path": "zeta-detail.png",
+      "sha256": "7bdd0e21cb6435be940d5b9e99df68fe2a4096856780bd7b87cde72c2c7abd65",
+      "bytes": 250705
+    },
+    {
+      "path": "zeta-front.png",
+      "sha256": "105eb9884de7944f9bbaf9700862d4b85682680e2afc0a4b53cecb422ca8f799",
+      "bytes": 105392
+    },
+    {
+      "path": "zeta-perspective.png",
+      "sha256": "c9897e70eff9fd1d3d829cde0d7cf101064694cdaf195e727d1d923873b99cf4",
+      "bytes": 407432
+    },
+    {
+      "path": "zeta-side.png",
+      "sha256": "99f660110000041288c051c9a013237fc8e26d45d0262857a653c604eacc175a",
+      "bytes": 176205
+    },
+    {
+      "path": "zeta-top.png",
+      "sha256": "fb3e96bff7a97e5b7ebc9775c95352cb3e6db6d9630f43f4ee26e425a8a6aaa5",
+      "bytes": 191619
+    },
+    {
+      "path": "zeta-rotation.mp4",
+      "sha256": "3b0b301b1368eedbb586e7ccebc8a10c4529947c41fd1c1edddfbbcaba2ae09b",
+      "bytes": 3791819
+    }
+  ]
+}

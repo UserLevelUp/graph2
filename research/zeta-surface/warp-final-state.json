@@ -1,0 +1,102 @@
+{
+  "blocked": [],
+  "bubble_uuid": "01a2271f-3e19-751d-bdc4-828a346d1671",
+  "completed_slices": [
+    "slice-0",
+    "slice-final"
+  ],
+  "conflicts": [],
+  "contract_status": "declared-gates-satisfied",
+  "counts": {
+    "blocked": 0,
+    "conflicting": 0,
+    "covered": 2,
+    "pending": 0,
+    "required": 2,
+    "stale_contract": 0
+  },
+  "covered": [
+    "slice-0",
+    "slice-final"
+  ],
+  "current_slice": null,
+  "evidence_status": "declared",
+  "gate_evidence": [
+    {
+      "evidence": [
+        {
+          "method": "manual-reference; producer not rerun",
+          "reasons": [],
+          "reference": "warps/main.maths.riemann.surface.baseline.md",
+          "status": "declared"
+        }
+      ],
+      "gate": "baseline",
+      "satisfied": true,
+      "slice_id": "slice-0",
+      "status": "declared"
+    },
+    {
+      "evidence": [
+        {
+          "method": "manual-reference; producer not rerun",
+          "reasons": [],
+          "reference": "research/zeta-surface/integration-review.json",
+          "status": "declared"
+        }
+      ],
+      "gate": "acceptance",
+      "satisfied": true,
+      "slice_id": "slice-final",
+      "status": "declared"
+    }
+  ],
+  "goal": "Render and inspect the 3D imaginary zeta surface with physical-coordinate gradients, curvature, and distinct zero-plane and zeta-zero markers over sigma 0..1 and t 1..101",
+  "layers": [
+    "slice-0@surface-baseline-20261129",
+    "slice-final@surface-reviewed-20261129"
+  ],
+  "manifest": "main.maths.riemann.surface.warp-map.json",
+  "pending": [],
+  "ready_slices": [],
+  "root": "\\\\?\\C:\\src\\graph2\\warps",
+  "schema": "warp-progress-v1",
+  "slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.surface.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "gate_rules": {},
+      "intelligence_tick": 0,
+      "ready": false,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a2271f-3e19-7363-be58-062f1127b3ef",
+      "state": "complete"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.surface.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "gate_rules": {},
+      "intelligence_tick": 0,
+      "ready": false,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a2271f-3e19-7022-ad14-9ed73eb456b4",
+      "state": "complete"
+    }
+  ],
+  "stale_contract": [],
+  "state": "complete",
+  "warnings": [
+    "Declared current_slice 'slice-0' is no longer ready; selection not inferred."
+  ],
+  "warp_id": "main.maths.riemann.surface"
+}
