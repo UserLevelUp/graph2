@@ -1,6 +1,6 @@
 {
   "bubble_uuid": "01a227bd-4de2-73c6-8cdc-3fdb11db5f08",
-  "current_slice": "slice-0",
+  "current_slice": null,
   "goal": "Build and review readable data-driven scenes explaining zeta geometry and continuous slope colorization",
   "intelligence_baseline": "host-current",
   "invariants": [],

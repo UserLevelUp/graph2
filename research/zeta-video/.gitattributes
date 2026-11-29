@@ -3,3 +3,4 @@
 *.jpg binary
 *.mp4 binary
 *.mp3 binary
+app/licenses/*.txt -whitespace

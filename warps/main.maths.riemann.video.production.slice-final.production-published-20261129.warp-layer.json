@@ -1,0 +1,15 @@
+{
+  "schema": "warp-slice-layer-v1",
+  "warp_id": "main.maths.riemann.video.production",
+  "slice_id": "slice-final",
+  "contract_hash": "contract:main.maths.riemann.video.production.slice-final:v1",
+  "attempt_id": "production-published-20261129",
+  "result_state": "accepted",
+  "result_hash": "62ebc01d7b574a45bf01db2960aa86555b7d14c81504d24a379049d59b94e20e",
+  "evidence": {
+    "acceptance": [
+      "research/zeta-video/release/production-acceptance.json"
+    ]
+  },
+  "reason": null
+}

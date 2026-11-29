@@ -4,7 +4,13 @@ consumer: graph.riemann.video.math.carbon
 consumer: graph.riemann.video.animation.hydrogen
 consumer: graph.riemann.video.app
 -->
-# Worker and Warp handoff
+# Worker and published-video handoff
+
+Published on 29 November 2026: https://youtu.be/3QHGlRLvFTw. The final
+production acceptance is backed by release/production-acceptance.json and
+the observed YouTube confirmation in release/publication-receipt.json.
+The frozen MP4, description, captions and thumbnail were not changed after
+upload. Root owns the final source/documentation commit and app distribution.
 
 Actual host: Antigravity CLI `agy` 1.5.14, discovered at
 C:/ProgramData/chocolatey/bin/agy.exe. Its live catalog includes the selected
@@ -27,10 +33,10 @@ version and the inspected stills, not automatically to later narration or a
 finished movie. Root owns final math review, media, UI QA, and publication.
 
 The four new bubbles are main.maths.riemann.video.math, .animation, .production
-and .app. Each has an accepted source-hashed baseline and an open final slice.
-Earlier bubbles and their receipts are untouched. Each new current.md names
-the pending final acceptance criteria. Root can preview and then confirm a
-final completion only once its real evidence file exists, using:
+and .app. All four final gates are accepted. Production completion binds the
+published video to its observed evidence; app acceptance has its own recorded
+build/runtime evidence. Earlier bubbles are untouched. Preview
+and confirm each completion only against its real evidence file, using:
 
     recur-warp complete <warp> slice-final --attempt-id <unique-attempt> --result-hash <sha256> --evidence acceptance=<evidence-path> -d C:/src/graph2 --json
 
@@ -45,4 +51,5 @@ explicitly launches actual workers; topic subscriptions alone do not do so.
     recur-watch topic drain graph.riemann.video.reviews --id coordinator --max-events 20 --confirm -d C:/src/graph2 --json
 
 No host review process remains intentionally active after the four attempts.
-Nothing was committed, pushed, published or finalized by this worker.
+Root performed the actual publishing and Git operations. This worker records
+publication evidence and production acceptance without claiming the UI action.

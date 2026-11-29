@@ -1,41 +1,92 @@
-# Graph2 Windows video-tour integration
+# Graph2 1.2.0: native Windows zeta tour
 
-**Historical implementation note:** the browser-launch workflow below records
-the initial 1.1.0 attempt. The user subsequently required all views inside the
-Windows app. Current 1.2.0 behavior and actual embedded-runtime evidence are in
-[the embedded current capsule](main.app.windows.zeta.embedded.current.md).
-The original receipts remain unchanged so their scope and hashes stay auditable.
-
-consumer: graph.riemann.video.math.audit
 defines: graph.riemann.video.app
-publish: graph.riemann.video.app.verification
+consumer: graph.riemann.video.math.audit
+consumer: graph.riemann.video.math.julia
+publish: graph.riemann.video.app.release
 
-The Windows app adds **Zeta video tour**, a native guide opening five direct browser presets: actual ribbon, raw scale, first-zero neighborhood, prime comparison, and evidence. The existing **Zeta 3D surface** button and previous geometry modes remain available. The executable is `.artifacts/zeta-video-app/Graph2.exe` and reports its assembly informational version in the guide.
+Graph2 opens its interactive zeta lab **inside a native Windows window**, using
+WinForms and WebView2. The existing **Zeta 3D surface** button remains available;
+**Zeta video tour** adds actual-output, raw-scale, first-zero, prime-comparison
+and evidence presets. Source links and the video also open inside the app.
 
-## Build check
+The [public project](https://github.com/UserLevelUp/graph2) contains the source,
+numerical data, reproducible checks and video-generation code. Public source
+commit `785d2f034d0927ae08b3b20eac0587e294a6ef9c` was pushed to `main` and
+`graph/zeta-spiral-versions-20261129`; the coordinator's
+[public-source receipt](../release/public-source.json) records this separately
+from subsequent release packaging. The video is published at
+<https://youtu.be/3QHGlRLvFTw>. The coordinator observed YouTube Studio's
+publication confirmation; `../release/youtube-published.png` records it.
+Configuring a URL does not itself prove public availability.
 
-`dotnet build windows-app/main.app.windows.winforms.csproj -c Release -o .artifacts/zeta-video-app` succeeded. The initial full compile had six existing unused-field warnings and no errors. The final incremental packaging build had no errors; `build.log` records it. `build-info.json` records the executable's actual asset discovery, version, and generated preset URIs.
+## Run the packaged app
 
-## Preset check
+Extract the entire `Graph2-v1.2.0-win-x64.zip` before running `Graph2.exe`.
+The framework-dependent package requires the **.NET 10 Windows Desktop Runtime
+x64** and **Microsoft Edge WebView2 Runtime**. Keep the accompanying DLLs,
+`zeta-video-link.json`, and `research` directory together. No Python or Julia is
+needed to use the bundled graph. Scientific data and help load from the local
+self-contained HTML; viewing YouTube or GitHub needs a network connection.
 
-`node research/zeta-video/app/check-presets.cjs` passes. It checks all five view states, invalid preset rejection, serialized requests, unchanged numerical inputs, and inclusion of the guided JS in the generated viewer. This is a contract-level state check, not browser/WebGL QA. `preset-checks.json` records its scope.
+```powershell
+.\Graph2.exe --zeta-video-tour
+.\Graph2.exe --zeta-surface-lab output
+.\Graph2.exe --zeta-surface-lab zeros
+```
 
-## Packaging and data check
+The ZIP is a separate build artifact; its preparation does not publish a GitHub
+release. [The release builder](main.app.windows.zeta.release.ps1) creates fresh
+staging, checks the actual released executable, records hashes and builds a ZIP.
+The final output path and checksum are in `main.app.windows.zeta.release.json`.
 
-`package-checks.json` verifies that packaged HTML, help, and video-link configuration match their sources byte for byte. It also checks that the original surface JSON, numerical array, and actual-output JSON retain their previous hashes. No numerical data were recomputed or changed. `viewer-generation.json` records the renderer's source and output hashes, including the new guided-video script and help page.
+## Build and verify
 
-## Native and browser check
+From the repository root, with the .NET 10 SDK installed:
 
-The root coordinator performs and records native-dialog and browser verification separately. This report does not claim those checks were already completed. Launch `Graph2.exe --zeta-video-tour`, then select a preset; alternatively use `Graph2.exe --zeta-surface-lab zeros`. Hash URLs also work for the self-contained HTML, for example `#tour=primes`.
+```powershell
+dotnet build windows-app/main.app.windows.winforms.csproj -c Release -o .artifacts/zeta-video-app-embedded
+powershell -NoProfile -ExecutionPolicy Bypass -File research/zeta-video/app/main.app.windows.zeta.release.ps1
+```
 
-## Publication link
+The release script uses `dotnet publish -r win-x64 --self-contained false`.
+It requires the real assigned YouTube URL in the config, runs
+`--zeta-tour-info` and `--zeta-viewer-smoke`, verifies packaged source assets,
+then archives the publish output with licenses and a file manifest. Receipts,
+logs and screenshots stay outside the ZIP. Separate production MP4/MP3/WAV,
+raw prompts and source code are not copied into it. The self-contained viewer
+retains its existing embedded scientific rotating-study assets.
 
-After the final video is published and verified, set `videoUrl` in `windows-app/zeta-video-link.json` to its exact HTTPS YouTube URL and rebuild/repackage. The native watch button stays disabled when that value is blank or invalid. The same JSON is read beside the executable at dialog creation. No placeholder link is published as a real video.
+## Evidence and limits
 
-## Resolution and evidence
+Earlier embedded runtime checks loaded the packaged HTML with WebView2
+158.0.4370.45, observed DOMContentLoaded and a WebGL canvas, and passed all five
+presets. Root also observed the native window and toolbar. Native CUA input did
+not change state, so this is **not** a claim that manual button activation was
+verified. App-owned runtime checks and source wiring are separate evidence.
+The final release rerun passed all five checks and is recorded in
+`main.app.windows.zeta.release.runtime.json`. Its publish build succeeded with
+six pre-existing unused-field warnings and no errors. The ZIP is 22,260,397
+bytes; SHA256: `d3351b2ac463b828eae935cbebeb699275dd251ec0955def9ea401646f8a2003`.
 
-The interactive viewer retains sigma step .02 and t step .05; its default surface uses .10 in t. The explainer renderer uses sigma step .04 plus .5, t step .25, and all 29 refined root-height rows. This difference is disclosed in the native tour's browser evidence panel and packaged help. Higher-height evidence consists of 20 isolated probes through t=10000 and two known-root neighborhoods; the interactive surface remains t=1–101.
+The interactive numerical grid uses sigma step .02 and t step .05; its default
+surface display uses .10 in t. The video renderer uses sigma step .04 plus .5,
+t step .25, and all 29 refined zero-height rows. The independently checked
+original data remain unchanged. Julia checks all 102,051 stored grid nodes,
+55 derivative probes and 29 supplied zero candidates; these are floating-point
+checks, not an interval proof. Higher-height experiments are sparse probes
+through t=10000, not a full surface or a guarantee at every height.
 
-## Narration audit
+See [the mathematical audit](../math/audit-notes.md),
+[independent Julia check](../math/julia/README.md), and packaged help for exact
+identities, sampling limits and prior work. The graph is an exploratory tool;
+it does not create a new RH proof or an instant prime detector.
 
-The script was reviewed against the mathematical audit. The coordinator accepted two precision edits: the human researcher announced the proof while working with Claude; the scale experiment increases the summation **cutoff** N, which includes a separate Euler–Maclaurin tail/corrections. All numerical claims in that reviewed script matched the recorded evidence.
+## Historical receipts
+
+The [initial browser-based implementation](main.app.windows.zeta.browser-attempt.historical.md)
+and its 1.1.0 receipts are preserved. The user then required in-app rendering;
+the [embedded implementation capsule](main.app.windows.zeta.embedded.current.md)
+records that correction and earlier 1.2.0 checks. Those historical receipts were
+not rewritten to imply later tests or publication. Current source inventory,
+release manifests and final acceptance are separate, timestamped artifacts.

@@ -7,5 +7,7 @@
   "verifiedBy": "gh repo view --json isPrivate",
   "visibility": "public",
   "authorization": "User explicitly approved public Graph2 source",
-  "status": "visibility verified; release commit pending"
+  "status": "public source pushed to main and preserved feature branch",
+  "sourceCommit": "785d2f034d0927ae08b3b20eac0587e294a6ef9c",
+  "branch": "graph/zeta-spiral-versions-20261129"
 }

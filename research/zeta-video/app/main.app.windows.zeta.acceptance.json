@@ -1,0 +1,122 @@
+{
+  "schema": "graph-zeta-video-app-acceptance-v1",
+  "traceId": "graph.riemann.video.app.acceptance",
+  "completedUtc": "2026-11-29T15:17:22.0281360Z",
+  "passed": true,
+  "warp": "main.maths.riemann.video.app",
+  "slice": "slice-final",
+  "scope": "Native embedded graph/tour integration, packaged release, public source and final video URL; release publication remains a separate coordinator action.",
+  "checks": [
+    {
+      "name": "Windows publish",
+      "passed": true,
+      "detail": "Framework-dependent win-x64 version1.2.0; publish succeeded with six existing unused-field warnings, no errors."
+    },
+    {
+      "name": "Embedded runtime",
+      "passed": true,
+      "detail": "Actual released executable observed DOMContentLoaded and WebGL canvas; all five scientific presets passed in WebView2 158.0.4370.45."
+    },
+    {
+      "name": "Native app observation",
+      "passed": true,
+      "detail": "Root observed the released native window and its full accessibility graph/control tree. CUA input limitations preserved; no manual button activation claimed."
+    },
+    {
+      "name": "Source, legend and evidence disclosures",
+      "passed": true,
+      "detail": "Source code preserves original main button, hosts every scientific flow in-app, discloses derivative colors/compression/sampling, and exposes evidence view. Math audit accepted separately."
+    },
+    {
+      "name": "Source and video",
+      "passed": true,
+      "detail": "Public repository verified by coordinator, base commit785d2f0 pushed to main and feature branch; exact YouTube URL verified published in Studio."
+    },
+    {
+      "name": "Package",
+      "passed": true,
+      "detail": "HTML/help/config match sources; all scientific datasets unchanged; ZIP contains app dependencies and licenses, with no separate raw production media."
+    }
+  ],
+  "version": "1.2.0+785d2f034d0927ae08b3b20eac0587e294a6ef9c",
+  "zipSha256": "d3351b2ac463b828eae935cbebeb699275dd251ec0955def9ea401646f8a2003",
+  "videoUrl": "https://youtu.be/3QHGlRLvFTw",
+  "sourceRepository": "https://github.com/UserLevelUp/graph2",
+  "sourceBaseCommit": "785d2f034d0927ae08b3b20eac0587e294a6ef9c",
+  "finalPackagingCommitPending": true,
+  "dataChecks": [
+    {
+      "path": "research/zeta-surface/surface-data.json",
+      "sha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+      "unchanged": true
+    },
+    {
+      "path": "research/zeta-surface/surface.npz",
+      "sha256": "4a340eb429bd39092e773420624d40a0308abe5b72ab139d489be15b3d0a8a50",
+      "unchanged": true
+    },
+    {
+      "path": "research/zeta-surface/output-data.json",
+      "sha256": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0",
+      "unchanged": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.release.json",
+      "sha256": "3e8df8e7541c2b7dd5c07512e54acc2d24dfb319d22cdeca050755d9766341f4"
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.release.runtime.json",
+      "sha256": "ac47b8c821cdb0b7fec604a6d78fa5534dd24c7319ded355b3fa7513b5594503"
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.release.build-info.json",
+      "sha256": "3127c0c7545a84ecdc87aee2c122eb7e0c37ae3e6c97df08d069fe9d82e39c97"
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.release.native-qa.json",
+      "sha256": "f3dce848b289464b9282649a28721ec22caeca9232ffd41dbd2b90bead9667d9"
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.source-inventory.current.json",
+      "sha256": "63e3d6d1ebb714a7bec118e983353c2b5ecd1ac0bbdded2d81ee970d60521994"
+    },
+    {
+      "path": "research/zeta-video/app/preset-checks.json",
+      "sha256": "98b665ddaa78f9e7c020cf8eda74c853075b4823f56fbe616665478e03fff380"
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.package.json",
+      "sha256": "02bb7fb292bffa45ddc9b30ebebc8937a3c2d8ade4e2f634559e4b67f117aa99"
+    },
+    {
+      "path": "research/zeta-video/release/public-source.json",
+      "sha256": "aaa2ea91c7242beb26145f4a1be52a48d4eae004bf1cf569ca2c9fd14032f5b1"
+    },
+    {
+      "path": "research/zeta-video/release/youtube-published.png",
+      "sha256": "18068847f095d34eeb935654561335cef3e23a03fec1a119b521067484769bb7"
+    },
+    {
+      "path": "research/zeta-video/math/main.maths.riemann.video.math.acceptance.json",
+      "sha256": "ba15c4b92c761b964769719eab5375b2ea7dff915af33c36185653bc7a22e74e"
+    },
+    {
+      "path": "research/zeta-video/app/README.md",
+      "sha256": "6932ac4cffdc54064eb1d1268b9db9df69bd3e18e62f10b1008e214c21466f29"
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.release.ps1",
+      "sha256": "baeba0b5bdecad261bc2b9221f6890a2fae81de25b092fa07ed1d11c9f83e075"
+    }
+  ],
+  "gateMode": "declared: reviewed actual receipts; Recur itself does not rerun the application",
+  "limitations": [
+    "Framework-dependent .NET Desktop and WebView2 runtimes required",
+    "No manual native button activation result; app-owned actual runtime checks and source wiring verified separately",
+    "No local recompilation of the external RH formal proof; no new theorem or primality algorithm claimed",
+    "Source base commit is embedded; final packaging/config receipt commit belongs to coordinator"
+  ],
+  "next": "Coordinator may publish the verified ZIP as a GitHub release and integrate the accepted app slice."
+}

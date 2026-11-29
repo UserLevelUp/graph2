@@ -1,6 +1,6 @@
 {
   "bubble_uuid": "01a227c2-51a8-7219-8c7f-207470b0118c",
-  "current_slice": "slice-0",
+  "current_slice": null,
   "goal": "Integrate a Windows Graph2 guided tour and verify camera, legend, formula, and source disclosures",
   "intelligence_baseline": "host-current",
   "invariants": [],

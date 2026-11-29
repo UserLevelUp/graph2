@@ -1,0 +1,196 @@
+{
+  "traceId": "graph.riemann.video.production.visual_review",
+  "reviewedAtUtc": "2026-11-29T15:11:59.086918+00:00",
+  "video": "research/zeta-video/release/graph2-zeta-in-color-and-3d.mp4",
+  "videoSha256": "d0a60fcad8cea43d5fc80e4876c54faf2f9307a0494a92165ff2ffb1a34706e6",
+  "durationSeconds": 569.2083333333334,
+  "reviewStatus": "passed_sampled_visual_review",
+  "publicationAcceptance": false,
+  "publicationHandoff": "Root coordinator owns observed YouTube publication; visual review does not assert upload success.",
+  "sourceProject": {
+    "url": "https://github.com/UserLevelUp/graph2",
+    "branch": "graph/zeta-spiral-versions-20261129",
+    "visibility": "public, verified by coordinator on 2026-11-29"
+  },
+  "method": "22 full-resolution frames extracted from the final MP4: at least one per chapter plus all illustrative inserts, grayscale/combined color states, identity/source proof cards, prime detail, native app, and final endcard. Contact sheets inspected, with mathematical-detail and inset frames enlarged.",
+  "checks": [
+    {
+      "id": "chapters",
+      "status": "passed",
+      "observation": "All 11 chapters have readable titles and consistent counters; sampled scenes match their topics."
+    },
+    {
+      "id": "scientific_plots",
+      "status": "passed",
+      "observation": "Computed zeta mesh, zero zoom, magnitude/phase/contour comparisons, prime-power curves, and higher-height error chart present; legends and input/output distinctions visible."
+    },
+    {
+      "id": "unicode",
+      "status": "passed",
+      "observation": "Gradient, equivalence, implication, square-root, Greek letters, half symbols, and prime-power diamond display without missing-glyph squares in reviewed frames."
+    },
+    {
+      "id": "illustration_labels",
+      "status": "passed",
+      "observation": "Opening and paper-study insert marked AI-generated; Adobe chalk and Envato computer inserts credited as illustrative stock and not archival. Scientific citations remain visible beside them."
+    },
+    {
+      "id": "proof_scope",
+      "status": "passed",
+      "observation": "Elementary display identities separated from external theorem provenance; no local formal rebuild claim; finite numerical limits disclosed."
+    },
+    {
+      "id": "native_app",
+      "status": "passed",
+      "observation": "Actual Graph2 native window, toolbar, embedded WebGL plot and controls visible during first 12 seconds of outro."
+    },
+    {
+      "id": "endcard",
+      "status": "passed",
+      "observation": "github.com/UserLevelUp/graph2, branch graph/zeta-spiral-versions-20261129 and git remote -v visible."
+    }
+  ],
+  "samples": [
+    {
+      "id": "01_overview",
+      "timeSeconds": 19.291666666666668,
+      "kind": "scientific chapter",
+      "frameSha256": "95b19686c1d274f15c8557a2ddfc997da56fa71b5556749754689adb3166acd7"
+    },
+    {
+      "id": "01b_history",
+      "timeSeconds": 50.583333333333336,
+      "kind": "scientific chapter",
+      "frameSha256": "f25b0ba95ab903fce9ce9a5234f0f2d72e02c83e018c96d97f05a69cb1242ee1"
+    },
+    {
+      "id": "02_geometry",
+      "timeSeconds": 128.0625,
+      "kind": "scientific chapter",
+      "frameSha256": "36e97693c93e48f3980ee38d80813213acc8fec6abc0ed8498c6f03e2b9ebf7f"
+    },
+    {
+      "id": "03_coloring",
+      "timeSeconds": 177.60416666666669,
+      "kind": "scientific chapter",
+      "frameSha256": "8694e375543671ec4ebffd9ab36c65d33b9f9d840a23d3fa3189ad10e5edc3d4"
+    },
+    {
+      "id": "04_zeros",
+      "timeSeconds": 229.27083333333334,
+      "kind": "scientific chapter",
+      "frameSha256": "2cd18dfc297ef5cd47570322a473c82981aee9f373d7d9f393bbde188893f2bd"
+    },
+    {
+      "id": "05_compression",
+      "timeSeconds": 276.6875,
+      "kind": "scientific chapter",
+      "frameSha256": "24154f3a186aa02fd6ffe0e371e102e633d37b9a269004c19df452a8f825912b"
+    },
+    {
+      "id": "06_proof",
+      "timeSeconds": 327.2291666666667,
+      "kind": "scientific chapter",
+      "frameSha256": "d976dbbc3d200e9347d91117fb206a075595993672836ca98f76db4964eea24b"
+    },
+    {
+      "id": "07_primes",
+      "timeSeconds": 386.1458333333333,
+      "kind": "scientific chapter",
+      "frameSha256": "bc6300263cbe358c77f1234ed282b31c7c9b49c20b0c4c88362361458d354b55"
+    },
+    {
+      "id": "08_scale",
+      "timeSeconds": 441.6875,
+      "kind": "scientific chapter",
+      "frameSha256": "72005d098d3716ca8c7b5f1b8f48755435dd60a003f0d12502d1c3d90b9c7ca8"
+    },
+    {
+      "id": "09_novelty",
+      "timeSeconds": 495.2708333333333,
+      "kind": "scientific chapter",
+      "frameSha256": "3a108b29685a825904f89d113f1b5b2b38ef1ac0c6ce800d2b6d782bd98a6631"
+    },
+    {
+      "id": "10_outro",
+      "timeSeconds": 545.7291666666666,
+      "kind": "scientific chapter",
+      "frameSha256": "5bb185d86f50d054d54e7ef92fbd751b58598c37e49a6e3b2575e1ede9858ff5"
+    },
+    {
+      "id": "art-intro",
+      "timeSeconds": 2,
+      "kind": "AI intro",
+      "frameSha256": "65711ca7418024b942d39514a9251d64ebdb6301e46b5effdd9f96897a883316"
+    },
+    {
+      "id": "history-paper",
+      "timeSeconds": 41.583333333333336,
+      "kind": "illustrative insert",
+      "frameSha256": "f00634f6d021bad8cbc8eaeaac186f772722de8eb790cd990b69569d972b8767"
+    },
+    {
+      "id": "history-chalk",
+      "timeSeconds": 61.583333333333336,
+      "kind": "illustrative insert",
+      "frameSha256": "42c4fe30d2d93cc80fc72d747ae6e5d42290e22edf1d57b2ce835d4a3d6c9d0a"
+    },
+    {
+      "id": "history-computer",
+      "timeSeconds": 81.58333333333334,
+      "kind": "illustrative insert",
+      "frameSha256": "eed1dee8a5324590c14976db8f4fd4e951e643295993e6818ad63e5520b0a356"
+    },
+    {
+      "id": "coloring-gray",
+      "timeSeconds": 185.54416666666668,
+      "kind": "mathematical detail",
+      "frameSha256": "dafb6253e70aebbfa5d7aafddfcaa40c5e52c41eafdfd25f8d1cd34094794015"
+    },
+    {
+      "id": "coloring-combined",
+      "timeSeconds": 195.4691666666667,
+      "kind": "mathematical detail",
+      "frameSha256": "db7e5311098d68ddf35c9a04d0a4abf07ef7bb8f30985cde4fd8cebd53b55df2"
+    },
+    {
+      "id": "proof-identities",
+      "timeSeconds": 309.2416666666667,
+      "kind": "mathematical detail",
+      "frameSha256": "38d6c5cbd479361eed6b2757c7941c1d34885baecd52af542db840b64e69ef2e"
+    },
+    {
+      "id": "proof-external",
+      "timeSeconds": 342.21875,
+      "kind": "mathematical detail",
+      "frameSha256": "049ccfdfa62c648f6bac9c0c1457cea5b305f249d814370a390759cc03b8c3ce"
+    },
+    {
+      "id": "primes-detail",
+      "timeSeconds": 411.03208333333333,
+      "kind": "mathematical detail",
+      "frameSha256": "c02058e0cdd798806432027cf6cc64f5eecb17af559411d22565702c122005cd"
+    },
+    {
+      "id": "outro-native-app",
+      "timeSeconds": 527.25,
+      "kind": "native app",
+      "frameSha256": "06df0e5d58308479e24203707bf5169d49b99e11fa1111959fbcfd4180a1e298"
+    },
+    {
+      "id": "outro-endcard",
+      "timeSeconds": 566.2083333333334,
+      "kind": "publication endcard",
+      "frameSha256": "51a7988bf496874d359bed7df616d4af52f42281eed1c8c26f0099e061884784"
+    }
+  ],
+  "localReviewFrames": ".artifacts/zeta-video-visual-review/ (not redistributed as stock stills)",
+  "technicalValidation": "research/zeta-video/release/validation.json",
+  "limitations": [
+    "Frame sampling is not a claim of continuous end-to-end visual playback.",
+    "This review did not audition every narration sentence; full audio/video decode, duration and loudness checks are recorded separately.",
+    "Raw extracted frames do not render embedded mov_text captions; their timing is approximate sentence-weight timing.",
+    "Miniature history-panel ticks and app controls are best inspected in the interactive application.",
+    "Visual QA does not certify a mathematical theorem or license rights; those have separate source/provenance records."
+  ]
+}

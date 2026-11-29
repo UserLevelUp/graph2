@@ -1,0 +1,255 @@
+{
+  "traceId": "graph.riemann.video.app.public.source",
+  "createdUtc": "2026-11-29T15:16:40.5129109Z",
+  "repository": "https://github.com/UserLevelUp/graph2",
+  "visibility": "public",
+  "visibilityEvidence": "../release/public-source.json",
+  "sourceBaseCommit": "785d2f034d0927ae08b3b20eac0587e294a6ef9c",
+  "basePushedTo": [
+    "main",
+    "graph/zeta-spiral-versions-20261129"
+  ],
+  "latestPackagingCommitPending": true,
+  "videoUrl": "https://youtu.be/3QHGlRLvFTw",
+  "videoPublishedEvidence": "../release/youtube-published.png",
+  "files": [
+    {
+      "path": "research/zeta-surface/guided-video-help.html",
+      "bytes": 5048,
+      "sha256": "bb207f0544ffe956f2d9083fb4cbdb50b0f3faa61d0cd818f16fcf7f392d2cc0"
+    },
+    {
+      "path": "research/zeta-surface/main.maths.riemann.surface.guided-video.js",
+      "bytes": 5451,
+      "sha256": "cb4e2c057f29a548983a0e53618fe1affba26ca0917423af6ed98c20a5c6aa4d"
+    },
+    {
+      "path": "research/zeta-surface/main.maths.riemann.surface.render.py",
+      "bytes": 37327,
+      "sha256": "807f8087f6c8ce7769d95e0812088c3de6764eaa95f61eed1b9f7a7a3093b497"
+    },
+    {
+      "path": "research/zeta-surface/zeta-surface.html",
+      "bytes": 36338423,
+      "sha256": "772b02a7eab1839d889b3dce6b187a26bc040cef9ca0326ef482ec753f4f28d6"
+    },
+    {
+      "path": "research/zeta-video/app/licenses/Plotly-LICENSE.txt",
+      "bytes": 1086,
+      "sha256": "ba712274f8336a5f0828c8e2bf639ab8a632c623800a35f96c8b0a67b5f2ab40"
+    },
+    {
+      "path": "research/zeta-video/app/licenses/WebView2-LICENSE.txt",
+      "bytes": 1487,
+      "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55"
+    },
+    {
+      "path": "research/zeta-video/app/licenses/WebView2-NOTICE.txt",
+      "bytes": 3894,
+      "sha256": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90"
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.release.ps1",
+      "bytes": 8297,
+      "sha256": "baeba0b5bdecad261bc2b9221f6890a2fae81de25b092fa07ed1d11c9f83e075"
+    },
+    {
+      "path": "windows-app/Directory.Build.props",
+      "bytes": 139,
+      "sha256": "a51e7e37a6771976469e56a06e32553a3b2514a280caf95f1222d8bab73c2611"
+    },
+    {
+      "path": "windows-app/main.app.windows.assets.icon.ico",
+      "bytes": 82126,
+      "sha256": "399fcd8f2a02755dc1ac5bed3c063c273b158ecab8a5358c8fdaf25d1a0ade57"
+    },
+    {
+      "path": "windows-app/main.app.windows.entry.cs",
+      "bytes": 10480,
+      "sha256": "853cce2d66c54125e2da014e6b503c7505747a45eb4714d4a554bec3c2291904"
+    },
+    {
+      "path": "windows-app/main.app.windows.graph.constants.cs",
+      "bytes": 296,
+      "sha256": "1422bcf0937cfcb8727abfafaa15068e20e04d354b9ccb4bd359338be28c8468"
+    },
+    {
+      "path": "windows-app/main.app.windows.graph.form.cs",
+      "bytes": 15683,
+      "sha256": "70deae16e2525aecc2897efe7a2a63eff8ea2714a23a3c26d1f748e6cb606219"
+    },
+    {
+      "path": "windows-app/main.app.windows.graph.form.designer.cs",
+      "bytes": 12858,
+      "sha256": "2eea58350b906e6421fbace564e0f91b67de153474dc531fd672d30a26364a70"
+    },
+    {
+      "path": "windows-app/main.app.windows.graph.form.resources.resx",
+      "bytes": 126306,
+      "sha256": "a75dfef234f73674284b83a5bf0c15809d2d3b3d602aea307a0dee1748f28f41"
+    },
+    {
+      "path": "windows-app/main.app.windows.graph.formula.cs",
+      "bytes": 4786,
+      "sha256": "a8ca9b6a19e52721087642e9962820128f0da05cc0b2fc0ecd2bfa85042e8505"
+    },
+    {
+      "path": "windows-app/main.app.windows.graph.paint-command.cs",
+      "bytes": 261,
+      "sha256": "612871ede9164ad5a4d5580adfa5679a57cbd032c924ba1d6be81988e378811b"
+    },
+    {
+      "path": "windows-app/main.app.windows.graph.slope-color.cs",
+      "bytes": 1455,
+      "sha256": "6d09232ef593a8c51f9feffad39ab339172dfd6331466a40d0a2569269881568"
+    },
+    {
+      "path": "windows-app/main.app.windows.graph.state.cs",
+      "bytes": 260,
+      "sha256": "26264c97e7af39e7dbcbff06adafb0a11e74636ecbf823d97c321f96adb6c544"
+    },
+    {
+      "path": "windows-app/main.app.windows.guide.md",
+      "bytes": 4938,
+      "sha256": "a1a1191c48dfcec2d7df200b7d7a0cf2443042aad5789490e3c5710d8030e056"
+    },
+    {
+      "path": "windows-app/main.app.windows.license.txt",
+      "bytes": 1096,
+      "sha256": "028c7416b9699bf6107255d6d90f091f34af36420acad10bbe7c3499b2d9374a"
+    },
+    {
+      "path": "windows-app/main.app.windows.primes.phase.experiment.cs",
+      "bytes": 31977,
+      "sha256": "6f68d0ee0889e53d1e27b8cfd224457cb26869e35ebaa83a8a067de617ffac56"
+    },
+    {
+      "path": "windows-app/main.app.windows.primes.phase.form.cs",
+      "bytes": 12771,
+      "sha256": "3409ab441ad0e1ba4638d2c5739b44bed59a8f2973445bbbf1b0f383ec0f0ef7"
+    },
+    {
+      "path": "windows-app/main.app.windows.primes.primality-function.experiment.cs",
+      "bytes": 17731,
+      "sha256": "3885fd41c518f47b8ccbbe34ac6a4c4c2d3da97bb340eafcfc50ce418909e0c8"
+    },
+    {
+      "path": "windows-app/main.app.windows.primes.quadrant-phase.experiment.cs",
+      "bytes": 19339,
+      "sha256": "414b875b5ff24e0e9ccbbe52991c7212cd1828fa7913bba305a06a6b79f0988b"
+    },
+    {
+      "path": "windows-app/main.app.windows.primes.quadrant-phase.form.cs",
+      "bytes": 5449,
+      "sha256": "921806e9c21fe420b6f989e1a3e49654250412710dbdd6212dfa0456dc996ec8"
+    },
+    {
+      "path": "windows-app/main.app.windows.primes.unwrap.cs",
+      "bytes": 8734,
+      "sha256": "208c26daf26e1c3755e66660cfd4a20eb51993904c2e0485cee8e86708481f27"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.continuation.experiment.cs",
+      "bytes": 27713,
+      "sha256": "55aebcce73f055dd7694bb0b9bcf8ee6901a7fbd64b2301e583ba53f5db43f7c"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.continuation.form.cs",
+      "bytes": 9654,
+      "sha256": "668301e4498418e991dfd6ddc41db6c48c153ca56381ee98b7aa09fe2bc9f6fd"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.contours.cs",
+      "bytes": 9899,
+      "sha256": "16d8f8942ac09c4c7525d1f12212d721ee00b60f67bc1f8c848133bd5a77f307"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.origins.cs",
+      "bytes": 10284,
+      "sha256": "cae1e0f3c821fa5ba6ac8f93847ca39d3c8dd941985f925e11024d33d2d57504"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.preview.cs",
+      "bytes": 9893,
+      "sha256": "8413c634e21f5a8a5c39d29994555504a81d6b9820fdc7a07d75cac3ff5bb2c9"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.surface.launcher.cs",
+      "bytes": 3214,
+      "sha256": "70ccc2bc08e4ae135c8216e879256ad77d8e22f6e518d74ae627ed59e35a8d9f"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.surface.viewer.cs",
+      "bytes": 7147,
+      "sha256": "b3f4994f05f4f5d98b9f20425b3b01bdd9b55c54e65e25aae3b00d8fd721704b"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.surface.viewer.smoke.cs",
+      "bytes": 5726,
+      "sha256": "22fa07e7813f40ddf455e1b61613d8a9330660dd8515c82f6e3e504212b0a062"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.switch.experiment.cs",
+      "bytes": 34865,
+      "sha256": "76517eb77847fb24c6a9249d759be89a5e3421204f07bd14efb40a779c623458"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.switch.form.cs",
+      "bytes": 9129,
+      "sha256": "e804dcfd1129ca91acf227b07e8d3827f85547bc40aa13e0592d145610cbe8c4"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.video-tour.form.cs",
+      "bytes": 5804,
+      "sha256": "f25c7773e7e957dd811fd6ebcf82b44f102aaee9a17a595e7c5768695be0e1f0"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.zero-index.experiment.cs",
+      "bytes": 14033,
+      "sha256": "9dc1be37bfe38c1d92e3a837052db3e1c71e13fcf0180bb811b7176c3fe9854d"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.zero-motion.experiment.cs",
+      "bytes": 25402,
+      "sha256": "5504e393fb322ba496cb8965a2500fc60293fe25bc3253071dbf96fe023e657d"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.zero-motion.form.cs",
+      "bytes": 17753,
+      "sha256": "27b4f4640c06fc912f97ed39140401cfe47cfc0dfeb84930107fc881666a1bc5"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.zero-motion.path.cs",
+      "bytes": 20750,
+      "sha256": "2aef35b959c14dd1a68f5f1644f8831647458fe85a0f11f28ffb909c59fd92fa"
+    },
+    {
+      "path": "windows-app/main.app.windows.settings.designer.cs",
+      "bytes": 1085,
+      "sha256": "dd5de827bf186e1f170119d69f731e4e266c3f7475ae06ca9de984e28f009d2b"
+    },
+    {
+      "path": "windows-app/main.app.windows.settings.settings",
+      "bytes": 233,
+      "sha256": "6fd5dfd9c7171147c5395d52ac220bae0d13efac35e4e7449ebf29dfeedec42b"
+    },
+    {
+      "path": "windows-app/main.app.windows.winforms.csproj",
+      "bytes": 3230,
+      "sha256": "7987d3d44f3b311f517c3da6df2198faa740589d54a09438c4bc557aef8ecf25"
+    },
+    {
+      "path": "windows-app/zeta-video-link.json",
+      "bytes": 174,
+      "sha256": "a756230330f5537a7bed1a4809456f212eca99ce4ba9d0a36a7bcd9fe4848883"
+    }
+  ],
+  "modifiedTrackedPaths": [
+    "research/zeta-video/app/README.md",
+    "windows-app/zeta-video-link.json"
+  ],
+  "largestFileBytes": null,
+  "aboveGitHub50MiBWarning": [],
+  "historicalReceipt": "main.app.windows.zeta.public-source.json",
+  "note": "Current source/package inventory; prior private/uncommitted snapshots retain their historical scope. Coordinator owns final commit and GitHub release publication."
+}

@@ -947,9 +947,13 @@
       {
         "path": "research/zeta-video/assets/envato-license-confirmation.png",
         "ignored": true
+      },
+      {
+        "path": "research/zeta-video/release/visuals/01_overview.mp4",
+        "ignored": true
       }
     ],
-    "remainingRecommendation": "Exclude release/visuals/ intermediate composite MP4s from source Git; production worker notified.",
+    "remainingRecommendation": "Resolved: release/visuals/, raw stock MOVs and license confirmation screenshots are ignored; public source contains redacted provenance only.",
     "notGuarantee": "Heuristic secret patterns and sampled visual review cannot guarantee absence of every sensitive datum."
   }
 }

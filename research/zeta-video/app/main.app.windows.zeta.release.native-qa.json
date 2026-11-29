@@ -1,0 +1,22 @@
+{
+  "traceId": "graph.riemann.video.app.native.qa",
+  "observedUtc": "2026-11-29T15:17:21.9416290Z",
+  "observer": "root coordinator",
+  "appVersion": "1.2.0+785d2f034d0927ae08b3b20eac0587e294a6ef9c",
+  "executable": "C:\\src\\graph2\\.artifacts\\releases\\20261129T151540309Z\\Graph2-v1.2.0-win-x64\\Graph2.exe",
+  "processId": 2420,
+  "windowId": 725936,
+  "windowTitle": "Graph2 · Zeta 3D surface",
+  "observations": [
+    "Exact released executable launched with --zeta-surface-lab",
+    "Embedded file URL points inside the release package",
+    "Native accessibility tree includes full WebGL graph, input plane, controls and toolbar"
+  ],
+  "limitations": [
+    "Screenshot activation failed again",
+    "No successful manual native button activation claimed"
+  ],
+  "priorNativeScreenshot": "embedded-window.png",
+  "runtimeEvidence": "main.app.windows.zeta.release.runtime.json",
+  "evidenceSource": "Coordinator collaboration message after actual native CUA inspection"
+}

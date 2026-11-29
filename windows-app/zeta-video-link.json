@@ -1,4 +1,4 @@
 {
-  "videoUrl": "",
-  "note": "Set videoUrl to the verified final HTTPS YouTube URL after publication. An empty value keeps the watch button disabled."
+  "videoUrl": "https://youtu.be/3QHGlRLvFTw",
+  "note": "Actual video URL assigned by YouTube Studio. Publication status is recorded separately in the release evidence."
 }

@@ -1,0 +1,46 @@
+﻿{
+    "traceId":  "graph.riemann.video.app.release.verification",
+    "createdUtc":  "2026-11-29T15:15:49.3912233Z",
+    "passed":  true,
+    "version":  "1.2.0+785d2f034d0927ae08b3b20eac0587e294a6ef9c",
+    "sourceBaseCommit":  "785d2f034d0927ae08b3b20eac0587e294a6ef9c",
+    "sourceWorkingTreeDirty":  true,
+    "packageDirectory":  "C:\\src\\graph2\\.artifacts\\releases\\20261129T151540309Z\\Graph2-v1.2.0-win-x64",
+    "executable":  "C:\\src\\graph2\\.artifacts\\releases\\20261129T151540309Z\\Graph2-v1.2.0-win-x64\\Graph2.exe",
+    "zip":  "C:\\src\\graph2\\.artifacts\\releases\\20261129T151540309Z\\Graph2-v1.2.0-win-x64.zip",
+    "zipBytes":  22260397,
+    "zipSha256":  "d3351b2ac463b828eae935cbebeb699275dd251ec0955def9ea401646f8a2003",
+    "videoUrl":  "https://youtu.be/3QHGlRLvFTw",
+    "videoPublicationStatus":  "verified separately by coordinator",
+    "opensExternalBrowser":  false,
+    "assetChecks":  [
+                        {
+                            "path":  "zeta-video-link.json",
+                            "sha256":  "a756230330f5537a7bed1a4809456f212eca99ce4ba9d0a36a7bcd9fe4848883",
+                            "sourceMatches":  true
+                        },
+                        {
+                            "path":  "research/zeta-surface/zeta-surface.html",
+                            "sha256":  "772b02a7eab1839d889b3dce6b187a26bc040cef9ca0326ef482ec753f4f28d6",
+                            "sourceMatches":  true
+                        },
+                        {
+                            "path":  "research/zeta-surface/guided-video-help.html",
+                            "sha256":  "bb207f0544ffe956f2d9083fb4cbdb50b0f3faa61d0cd818f16fcf7f392d2cc0",
+                            "sourceMatches":  true
+                        }
+                    ],
+    "embeddedRuntimeVersion":  "158.0.4370.45",
+    "presetsPassed":  5,
+    "runtimeReceipt":  "main.app.windows.zeta.release.runtime.json",
+    "runtimeReceiptSha256":  "ac47b8c821cdb0b7fec604a6d78fa5534dd24c7319ded355b3fa7513b5594503",
+    "manifestSha256":  "7bea73ae64253327ee6c2b7bf0f26ea7fac8b0fc97db14fa826922b1a52d0fa4",
+    "noSeparateRawMediaSourceOrLogs":  true,
+    "publishedRelease":  false,
+    "limitations":  [
+                        "Framework-dependent; external .NET Desktop and WebView2 runtimes required",
+                        "App-owned embedded DOM/preset integration test; manual native button activation was not verified",
+                        "Existing self-contained viewer retains its embedded scientific rotating assets",
+                        "Configuring the assigned URL does not verify video publication"
+                    ]
+}

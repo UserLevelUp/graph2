@@ -7,7 +7,8 @@ consumer: graph.riemann.video.production.captions
 
 research/zeta-video/media-manifest.json records source-data hashes, native
 scene hashes, narration inputs, generated inserts, code, and deliverables.
-It must be regenerated with final verification after pending stock/outro edits.
+It was regenerated after the final stock/outro edits and binds the published
+MP4, whose SHA-256 is recorded in release/publication-receipt.json.
 release/validation.json, audio-normalization.json, audio-timing.json and the
 contact sheet provide distinct numerical, media and inspection evidence.
 

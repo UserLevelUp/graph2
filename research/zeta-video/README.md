@@ -8,6 +8,12 @@ publish: graph.riemann.video.production.visual_review
 -->
 # Graph2: Zeta in Color and 3D
 
+[Watch the published video on YouTube](https://youtu.be/3QHGlRLvFTw) — published
+29 November 2026, runtime **9:29**. The [publication receipt](release/publication-receipt.json)
+binds the observed YouTube confirmation to the uploaded media hash, captions,
+thumbnail, and unchanged description. Source `main` and the feature branch
+were both at `785d2f034d0927ae08b3b20eac0587e294a6ef9c` at publication.
+
 This 11-chapter, approximately 9½-minute explainer combines recorded zeta values, derivative colors, numerical checks, and a classical prime-power comparison. Mark Noon directed the exploration and is the human co-creator. AI tools assisted coding, analysis, writing, narration, and production. The release is dated **29 November 2026**. The source project is [UserLevelUp/graph2](https://github.com/UserLevelUp/graph2), on branch `graph/zeta-spiral-versions-20261129`; repository visibility was verified public by the coordinator on that date.
 
 The film is an exploratory and educational instrument. It does not claim a new theorem, a newly invented zeta visualization, or an exact primality detector. Its contribution is the reproducible integration of views and evidence so a visual impression can become a testable question.
@@ -41,6 +47,7 @@ The target is the weighted **prime-power** staircase ψ; at jumps, ψ₀ is the 
 
 - [Output data and validation](../zeta-surface/output-validation.json) record 29 numerical roots, 122 high-precision sample comparisons, Hardy Z sign checks, 52 finite-sum comparisons, and the integer reference checks. These are finite numerical checks, not an interval-certified exhaustive zero census.
 - [Mathematical audit](math/audit-notes.md) explains the exact identities, numerical limits, and prior work. [Higher-height probes](math/scale-check.json) compare five σ values at each of t = 101, 500, 1000, and 10000 with 50-digit references. At t = 10000, a summation cutoff N = 5064, with Euler–Maclaurin tail/corrections, gives a maximum observed ζ error of about 4.56 × 10⁻¹⁰ across those five points. This does not validate a complete surface at that height or supply an all-height error bound.
+- [Independent Julia validation](math/julia/README.md) uses SpecialFunctions.jl rather than the project's Python evaluator: all 102,051 original grid nodes, 55 derivative probes, and all 29 supplied root candidates passed the recorded tolerances. The maximum grid discrepancy, about 7.07 × 10⁻¹¹, is consistent with the stored export's ten-decimal rounding; it is not a raw evaluator-error measurement. The check covers finite nodes, not the continuum or a complete zero census.
 - [Native render validation](renders/validation.json) records durations, dimensions, hashes, and full decoding checks. [Release validation](release/validation.json) checks the assembled video, audio, chapters, and loudness. [Visual review](release/visual-review.json) identifies the final file and sampled frames actually inspected.
 - [Media manifest](media-manifest.json) records the archived production inputs and their hashes. A trace-ID occurrence identifies lineage; execution evidence comes from the linked records.
 
@@ -76,6 +83,13 @@ To recompute the numerical evidence in a separate checkout, run the following be
 .artifacts/zeta-surface-venv/Scripts/python.exe research/zeta-surface/main.maths.riemann.surface.rootchecks.py
 .artifacts/zeta-surface-venv/Scripts/python.exe research/zeta-surface/main.maths.riemann.surface.outputdata.py
 .artifacts/zeta-surface-venv/Scripts/python.exe research/zeta-video/math/scale-check.py
+```
+
+The independent Julia check has a pinned environment and does not rewrite the scientific inputs:
+
+```powershell
+julia --startup-file=no --project=research/zeta-video/math/julia -e "using Pkg; Pkg.instantiate()"
+julia --startup-file=no --project=research/zeta-video/math/julia research/zeta-video/math/julia/main.maths.riemann.video.julia.check.jl
 ```
 
 ## Restore recorded media and assemble

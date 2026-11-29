@@ -1,0 +1,71 @@
+{
+  "trace_id": "graph.riemann.video.production.acceptance",
+  "accepted_at_utc": "2026-11-29T15:19:13.981553+00:00",
+  "scope": "Narrated video production and observed YouTube publication; no new theorem or locally rebuilt formal proof claimed.",
+  "video_sha256": "d0a60fcad8cea43d5fc80e4876c54faf2f9307a0494a92165ff2ffb1a34706e6",
+  "watch_url": "https://www.youtube.com/watch?v=3QHGlRLvFTw",
+  "duration_seconds": 569.2083333333334,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "full_audio_video_decode": "passed",
+  "loudness_lufs": -16.07,
+  "true_peak_dbtp": -1.59,
+  "sampled_visual_review": "passed_sampled_visual_review",
+  "public_source": {
+    "url": "https://github.com/UserLevelUp/graph2",
+    "visibility": "public",
+    "main_and_feature_head_at_publication": "785d2f034d0927ae08b3b20eac0587e294a6ef9c",
+    "feature_branch": "graph/zeta-spiral-versions-20261129",
+    "verification": "Local refs and git ls-remote origin matched on 2026-11-29."
+  },
+  "frozen_inputs_unchanged": true,
+  "evidence": [
+    {
+      "path": "research/zeta-video/release/publication-receipt.json",
+      "sha256": "5806eb95a75be9cbfba02657e348694e1df2a61e57add3ae8f8801ec83641fd6"
+    },
+    {
+      "path": "research/zeta-video/publication.json",
+      "sha256": "d9144c2e8a3cdcbe40628fe8e359a923a140aea2f79b4a781fe6d045ef15520f"
+    },
+    {
+      "path": "research/zeta-video/release/validation.json",
+      "sha256": "7d808b2705c6af0ce06840ece959597fa2c1b2e26e5c4dc510f498e46bc29b74"
+    },
+    {
+      "path": "research/zeta-video/release/audio-timing.json",
+      "sha256": "4372bb40a0bd57d048278399e5b2c0098b7381ca28c84400e9b7b4511f069ba5"
+    },
+    {
+      "path": "research/zeta-video/release/visual-review.json",
+      "sha256": "edd5a54ac00632a630c9da1dee6abc31043e43eb99f8143c78e983bd1a32e5be"
+    },
+    {
+      "path": "research/zeta-video/media-manifest.json",
+      "sha256": "4397389915a80eb11cfa53dc8a41564445691e37da72b6eba3985e8dba55bcfa"
+    },
+    {
+      "path": "research/zeta-video/math/audit.json",
+      "sha256": "52dbd1750dce4431a9a4853cc044e7d3e7f39827c7ee04f6632ebf754a81d35e"
+    },
+    {
+      "path": "research/zeta-video/math/julia/main.maths.riemann.video.julia.results.json",
+      "sha256": "f5d7c59865d3fdb58cea46d3bce43c7f5a3aa9d46947307dc05b2c812841c144"
+    },
+    {
+      "path": "research/zeta-video/renders/validation.json",
+      "sha256": "c51880f03a9b284b919f9cf312ef4752718c5b7f1071fc856de8c70172d2c330"
+    },
+    {
+      "path": "research/zeta-video/publication-source.json",
+      "sha256": "6dad97c9902984d9da8d8b7b1cca30621b2a6936394f2aa88c3c89c339190512"
+    },
+    {
+      "path": "research/zeta-video/release/youtube-published.png",
+      "sha256": "18068847f095d34eeb935654561335cef3e23a03fec1a119b521067484769bb7"
+    }
+  ]
+}

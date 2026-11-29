@@ -1,0 +1,47 @@
+{
+  "trace_id": "graph.riemann.video.production.publish",
+  "recorded_at_utc": "2026-11-29T15:19:13.981553+00:00",
+  "published_date": "2026-11-29",
+  "video_id": "3QHGlRLvFTw",
+  "share_url": "https://youtu.be/3QHGlRLvFTw",
+  "watch_url": "https://www.youtube.com/watch?v=3QHGlRLvFTw",
+  "status": "published",
+  "observation": "Root coordinator completed YouTube Studio publication and observed Video published. Child coordinator independently inspected the saved confirmation screenshot.",
+  "screenshot": {
+    "path": "research/zeta-video/release/youtube-published.png",
+    "sha256": "18068847f095d34eeb935654561335cef3e23a03fec1a119b521067484769bb7",
+    "privacy_review": "Publication dialog and generic Studio background; no email, checkout, payment or account-settings details visible."
+  },
+  "uploaded_video_sha256": "d0a60fcad8cea43d5fc80e4876c54faf2f9307a0494a92165ff2ffb1a34706e6",
+  "frozen_upload_inputs": {
+    "release/graph2-zeta-in-color-and-3d.mp4": "d0a60fcad8cea43d5fc80e4876c54faf2f9307a0494a92165ff2ffb1a34706e6",
+    "release/youtube-description.txt": "60e83c120a3f867f1c8c7785f43f849b681bb968ba15503e53ebb39078a8f746",
+    "publication-description.txt": "60e83c120a3f867f1c8c7785f43f849b681bb968ba15503e53ebb39078a8f746",
+    "release/captions.en.srt": "ce0d6deba2302f9fb2dcedd6c4e565ed0a2eedaa609d63729e6c8de9de452bf9",
+    "captions.en.srt": "ce0d6deba2302f9fb2dcedd6c4e565ed0a2eedaa609d63729e6c8de9de452bf9",
+    "release/thumbnail.png": "d965c820d3d818c83faf5ce483e8219ece0fe8523604cc2eb010d65dcc40bc58"
+  },
+  "settings": {
+    "visibility": "public",
+    "made_for_kids": false,
+    "altered_or_synthetic_content_disclosed": true,
+    "category": "Education",
+    "paid_promotion": false,
+    "license": "Standard YouTube License",
+    "remixing": "disabled due to licensed stock",
+    "captions": "English SRT uploaded",
+    "thumbnail": "supplied actual-data thumbnail uploaded"
+  },
+  "initial_platform_checks": {
+    "copyright": "No issues found",
+    "community_guidelines": "No issues found",
+    "reported_by": "root coordinator observing Studio"
+  },
+  "source": {
+    "url": "https://github.com/UserLevelUp/graph2",
+    "visibility": "public",
+    "main_and_feature_head_at_publication": "785d2f034d0927ae08b3b20eac0587e294a6ef9c",
+    "feature_branch": "graph/zeta-spiral-versions-20261129",
+    "verification": "Local refs and git ls-remote origin matched on 2026-11-29."
+  }
+}

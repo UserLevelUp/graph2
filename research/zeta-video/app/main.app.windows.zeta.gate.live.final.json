@@ -1,0 +1,100 @@
+{
+  "blocked": [],
+  "bubble_uuid": "01a227c2-51a8-7219-8c7f-207470b0118c",
+  "completed_slices": [
+    "slice-0",
+    "slice-final"
+  ],
+  "conflicts": [],
+  "contract_status": "declared-gates-satisfied",
+  "counts": {
+    "blocked": 0,
+    "conflicting": 0,
+    "covered": 2,
+    "pending": 0,
+    "required": 2,
+    "stale_contract": 0
+  },
+  "covered": [
+    "slice-0",
+    "slice-final"
+  ],
+  "current_slice": null,
+  "evidence_status": "declared",
+  "gate_evidence": [
+    {
+      "evidence": [
+        {
+          "method": "manual-reference; producer not rerun",
+          "reasons": [],
+          "reference": "research/zeta-video/coordination/app-baseline.json",
+          "status": "declared"
+        }
+      ],
+      "gate": "baseline",
+      "satisfied": true,
+      "slice_id": "slice-0",
+      "status": "declared"
+    },
+    {
+      "evidence": [
+        {
+          "method": "manual-reference; producer not rerun",
+          "reasons": [],
+          "reference": "research/zeta-video/app/main.app.windows.zeta.acceptance.json",
+          "status": "declared"
+        }
+      ],
+      "gate": "acceptance",
+      "satisfied": true,
+      "slice_id": "slice-final",
+      "status": "declared"
+    }
+  ],
+  "goal": "Integrate a Windows Graph2 guided tour and verify camera, legend, formula, and source disclosures",
+  "layers": [
+    "slice-0@video-app-baseline-20261129",
+    "slice-final@app-embedded-release-20261129"
+  ],
+  "manifest": "main.maths.riemann.video.app.warp-map.json",
+  "pending": [],
+  "ready_slices": [],
+  "root": "\\\\?\\C:\\src\\graph2\\warps",
+  "schema": "warp-progress-v1",
+  "slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.video.app.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "gate_rules": {},
+      "intelligence_tick": 0,
+      "ready": false,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a227c2-51a8-708f-933f-bf2be1c2421e",
+      "state": "complete"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.video.app.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "gate_rules": {},
+      "intelligence_tick": 0,
+      "ready": false,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a227c2-51a8-7e99-a5b2-3da33e421df9",
+      "state": "complete"
+    }
+  ],
+  "stale_contract": [],
+  "state": "complete",
+  "warnings": [],
+  "warp_id": "main.maths.riemann.video.app"
+}

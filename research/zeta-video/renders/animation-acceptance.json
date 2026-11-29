@@ -1,0 +1,45 @@
+{
+  "traceId": "graph.riemann.video.animation.acceptance",
+  "recordedAtUtc": "2026-11-29T15:12:47.811231+00:00",
+  "status": "accepted_animation_slice",
+  "nativeChapters": 11,
+  "durationSeconds": 569.2083333333334,
+  "videoSha256": "d0a60fcad8cea43d5fc80e4876c54faf2f9307a0494a92165ff2ffb1a34706e6",
+  "evidence": [
+    {
+      "path": "research/zeta-video/renders/validation.json",
+      "sha256": "c51880f03a9b284b919f9cf312ef4752718c5b7f1071fc856de8c70172d2c330"
+    },
+    {
+      "path": "research/zeta-video/release/visual-review.json",
+      "sha256": "edd5a54ac00632a630c9da1dee6abc31043e43eb99f8143c78e983bd1a32e5be"
+    },
+    {
+      "path": "research/zeta-video/release/validation.json",
+      "sha256": "7d808b2705c6af0ce06840ece959597fa2c1b2e26e5c4dc510f498e46bc29b74"
+    },
+    {
+      "path": "research/zeta-video/render.py",
+      "sha256": "f2cad66ee928f2592f0af21e668175990366c58c2450e0a9da0799cce51a0d81"
+    },
+    {
+      "path": "research/zeta-video/script.json",
+      "sha256": "20a53cab1c58ec762cfdb91c196d4df73561e3bfa6321aa254d661bb5c29aaa5"
+    },
+    {
+      "path": "research/zeta-video/README.md",
+      "sha256": "1f4353da6ad49110e48b8e090cefbb47c2616d00d5814d79cf18f7d7b08cb2eb"
+    }
+  ],
+  "observations": [
+    "All native chapters passed full decoding, duration, frame-size and output-hash checks.",
+    "Final mixed-footage release sampled at 22 times across all 11 chapters, illustrative inserts, mathematical details, embedded app and endcard.",
+    "Gradient, equivalence, implication and prime-power symbols render without missing-glyph boxes in reviewed frames.",
+    "Fixed derivative scale, zero/phase/prime-power distinctions, finite-probe limits and external-proof provenance remain visible.",
+    "Current source URL was verified public by the coordinator; raw stock/licensing screenshots excluded from public Git."
+  ],
+  "synchronizationScope": "Narrative topics checked against script, chapter timeline and sampled visuals; not a full word-aligned audio audition.",
+  "publicationPending": true,
+  "publicationOwner": "root coordinator",
+  "publicationLimit": "This acceptance covers animation and visual integration; it does not claim an observed YouTube publication."
+}

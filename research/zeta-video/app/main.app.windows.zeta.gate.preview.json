@@ -1,0 +1,15 @@
+{
+  "schema": "recur-warp-complete-v1",
+  "warp_id": "main.maths.riemann.video.app",
+  "slice_id": "slice-final",
+  "attempt_id": "app-embedded-release-20261129",
+  "state": "planned",
+  "path": "warps/main.maths.riemann.video.app.slice-final.app-embedded-release-20261129.warp-layer.json",
+  "contract_hash": "contract:main.maths.riemann.video.app.slice-final:v1",
+  "result_hash": "6fe70814c39338a6349ca4833b864278d0a3cb72638639e679cf6be9df33d252",
+  "evidence": {
+    "acceptance": [
+      "research/zeta-video/app/main.app.windows.zeta.acceptance.json"
+    ]
+  }
+}

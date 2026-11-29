@@ -3,7 +3,7 @@
   "title": "A New Perspective on the Riemann Hypothesis: Zeta in Color and 3D",
   "description": "Explore the Riemann zeta function as actual computed 3D output geometry, with derivative-magnitude color, zero checks, and a classical connection to prime powers. Mark Noon guided this Graph2 experiment.\n\nFor sigma in [0,1], t in [1,101], we plot (Re zeta(s), t, Im zeta(s)). Elementary identities explain why the output axis detects zeros and why |gradient Im zeta| = |zeta prime|. Radial asinh compression preserves phase and zeros but changes distances and curvature. Finite numerical checks are not an exhaustive interval certificate. The finite zero sum approximates weighted prime powers; it is not an instant primality test.\n\nAn additional Julia check covered all 102,051 grid values (maximum discrepancy about 7.07e-11), 55 derivative points (within 5.01e-11), and 29 zero residuals (at most 5.89e-14). Differences include the grid's 10-decimal export rounding. These finite binary64 checks are not interval certificates. Evidence: math/julia/main.maths.riemann.video.julia.results.json.\n\nThe November 2026 external formal-proof update is attributed to its sources below. We did not rebuild that proof locally. This project claims reproducible integration and educational value, not a new theorem or invention of phase plots, 3D zeta graphs, or the explicit formula.\n\nCHAPTERS\n00:00 Zeta in color and 3D\n00:38 How people have pictured zeta\n01:43 Why the surface looks like ribbons\n02:32 Colors measure local sensitivity\n03:22 What an axis crossing really means\n04:16 Change the scale, preserve the zeros\n04:57 Separate identities, computation, and proof\n05:57 Zeros contribute waves, not prime labels\n06:55 What carries to higher heights?\n07:48 An instrument for asking better questions\n08:42 Explore the same views in Graph2\n\nPROJECT & REPRODUCIBILITY\nhttps://github.com/UserLevelUp/graph2\nBranch: graph/zeta-spiral-versions-20261129\nVideo source, numerical evidence, caption file, media hashes and sources: research/zeta-video/\n\nSOURCES & PRIOR WORK\nAlpoge announcement: https://alpo.ge/remark.pdf\nLean/Mathlib certification: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/\nIndependent verification and scope (MIT): https://math.mit.edu/~drew/grh/\nWegert, phase plots (2010): https://arxiv.org/abs/1007.2295\nStopple, zeta visualizations: https://web.math.ucsb.edu/~stopple/zeta.html\nNIST, graphics: https://dlmf.nist.gov/25.3\nNIST, prime distribution: https://dlmf.nist.gov/25.16\nBelovas & Sabaliauskas, 3D visualization (2020): https://journals.sagepub.com/doi/10.15388/20-INFOR434\nMontgomery & Vaughan, explicit formula: https://personal.science.psu.edu/rcv4/personal/Publications/MNTI/16.0_pp_397_418_Explicit_formulae.pdf\n\nCREDITS & AI DISCLOSURE\nMark Noon: human direction and co-creation; independent researcher.\nCodex assisted implementation, analysis, writing and production. Gemini Hydrogen through Antigravity reviewed the educational outline, script and selected stills. Runway produced the marked artistic introduction and generated illustrative scenes. Licensed illustrative footage is credited on screen. These scenes are not archival footage or mathematical evidence. Narration: Eleven v4, Leslie, through Runway. Voice only, without music.\n\nThe scientific scenes use recorded numerical data. The source package records finite test limits, AI assistance and exact media hashes so others can reproduce and challenge the interpretation.\n\nStock: stokkete / Adobe Stock; asset 378028503; Enhanced. Raw stock is not redistributed.\nStock: seventyfourimages / Envato; asset 1f7eff1f-19ab-40d8-865c-8560424073ec; Automatically licensed; license list dated 2026-11-29. Raw stock is not redistributed.\n",
   "descriptionCharacters": 3639,
-  "status": "assembled_verified_not_uploaded",
+  "status": "published",
   "requested_visibility": "public",
   "category": "Education",
   "video": "C:\\src\\graph2\\research\\zeta-video\\release\\graph2-zeta-in-color-and-3d.mp4",
@@ -19,5 +19,24 @@
     "nameWithOwner": "UserLevelUp/graph2",
     "url": "https://github.com/UserLevelUp/graph2"
   },
-  "source_visibility_verified_utc": "2026-11-29T15:09:30.9593564Z"
+  "source_visibility_verified_utc": "2026-11-29T15:09:30.9593564Z",
+  "publication_ready": true,
+  "visibility": "public",
+  "published_date": "2026-11-29",
+  "youtube_video_id": "3QHGlRLvFTw",
+  "watch_url": "https://www.youtube.com/watch?v=3QHGlRLvFTw",
+  "share_url": "https://youtu.be/3QHGlRLvFTw",
+  "publication_receipt": "research/zeta-video/release/publication-receipt.json",
+  "platform_settings": {
+    "visibility": "public",
+    "made_for_kids": false,
+    "altered_or_synthetic_content_disclosed": true,
+    "category": "Education",
+    "paid_promotion": false,
+    "license": "Standard YouTube License",
+    "remixing": "disabled due to licensed stock",
+    "captions": "English SRT uploaded",
+    "thumbnail": "supplied actual-data thumbnail uploaded"
+  },
+  "source_commit_at_publication": "785d2f034d0927ae08b3b20eac0587e294a6ef9c"
 }
