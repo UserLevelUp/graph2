@@ -1,0 +1,80 @@
+{
+  "traceId": "graph.riemann.surface.proof.review",
+  "verifiedAtUtc": "2026-11-29T14:07:01.738288+00:00",
+  "passed": true,
+  "baselineCommit": "482c45e",
+  "externalSourceCommit": "450fa6a77a3526f227605c83aec24c1e6aa58de7",
+  "scope": "Dedicated externally sourced theorem-consequence mode; original colors and numerical data preserved",
+  "inputsAndOutputs": {
+    "main.maths.riemann.surface.proof.js": {
+      "path": "main.maths.riemann.surface.proof.js",
+      "sha256": "f70cbf6cd2913935f6f1b389a313314620017eca20f647b73b67838da0c12cf5"
+    },
+    "main.maths.riemann.surface.proof-notes.md": {
+      "path": "main.maths.riemann.surface.proof-notes.md",
+      "sha256": "67ec30429c1dde1026a1291f68c15d328da803078051abbc2b5cd45ade88c6c9"
+    },
+    "main.maths.riemann.surface.proof.test.cjs": {
+      "path": "main.maths.riemann.surface.proof.test.cjs",
+      "sha256": "bf2a7f371fd738c8c85d17a399b68b63bddef9311e0290c9006b28fa47383150"
+    },
+    "rh-proof-source.json": {
+      "path": "rh-proof-source.json",
+      "sha256": "3b4612bf45abdd71a8567857b8ab375ba5e288a39c873a32602cb02fb4db2150"
+    },
+    "proof-verification.json": {
+      "path": "proof-verification.json",
+      "sha256": "6374bc3013288a73ff91f2ba575cd0ced7aa303565f5d43a454b4ab41a51be50"
+    },
+    "curve-verification.json": {
+      "path": "curve-verification.json",
+      "sha256": "1a9a4f1bba461d09c6341f0476af8286ae17f51481a4d3f29ad9f7d7b7e5fa8c"
+    },
+    "render-manifest.json": {
+      "path": "render-manifest.json",
+      "sha256": "c1691705ef0c0d1afb4fb140d15fb5ae4244dacda45239636127893c67389339"
+    },
+    "zeta-surface.html": {
+      "path": "zeta-surface.html",
+      "sha256": "5ff0c719b4f9189cf8ea688b357ea0a0f55509c2fb3ccfd0569d4aef469f91bb"
+    },
+    "zeta-rh-mode-browser-proof.jpg": {
+      "path": "zeta-rh-mode-browser-proof.jpg",
+      "sha256": "f60563925121b475a5897ad1d4d751a47d0ed34e82b0c83b7a3c34e22574ea6c"
+    }
+  },
+  "originalNumericalHashes": {
+    "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "surface.npz": "4a340eb429bd39092e773420624d40a0308abe5b72ab139d489be15b3d0a8a50",
+    "main.maths.riemann.surface.compute.py": "f6588ccd9508c429222a7dd6c642c0a6c12b21fb18e9af8b8411c4c07c2d562d"
+  },
+  "packagedHtmlSha256": "5ff0c719b4f9189cf8ea688b357ea0a0f55509c2fb3ccfd0569d4aef469f91bb",
+  "browser": {
+    "url": "http://127.0.0.1:8767/zeta-surface.html",
+    "observed": [
+      "Original multicolor strip default preserved",
+      "Dedicated theorem mode and all 31 focus choices present",
+      "Nonzero axis focus: correct t-window and amber marker after scene rebuild",
+      "First-zero focus and original sigma=1/2 input coordinate",
+      "Source dialog: attribution, pinned links and scope disclosures",
+      "Final user-selected fifth-zero perspective and synchronized input plane"
+    ],
+    "screenshot": "zeta-rh-mode-browser-proof.jpg"
+  },
+  "checks": {
+    "existingCases": 72,
+    "proofCases": 36,
+    "proofCameraChecks": 144,
+    "proofSceneRoutingChecks": 4,
+    "releaseBuild": "passed; 6 pre-existing CS0414 unused-field warnings; 0 errors",
+    "manifestAndReceiptHashes": "all matched",
+    "originalNumericalData": "unchanged"
+  },
+  "limitations": [
+    "No local Lean build or proof-kernel run; external certification is attributed to its primary source",
+    "No certified exhaustive root count; numerical evidence retained as floating-point checks",
+    "New theorem mode has interactive cameras but no newly rendered annotated movie",
+    "Native launcher button not clicked; packaged HTML matches the browser artifact",
+    "Historical accepted Warp evidence is not rewritten or recertified"
+  ]
+}

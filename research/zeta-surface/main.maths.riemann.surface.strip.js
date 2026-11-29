@@ -50,7 +50,7 @@ function stripTraces(){
   }
   out.push({type:'scatter3d',mode:'lines',x:[0,0],y:[lo,hi],z:[0,0],line:{color:'#d1d8ff',width:4,dash:'dash'},showlegend:false,visible:el('critical').checked,hoverinfo:'skip'});
   const zeros=D.zeros.filter(p=>p.t>=lo&&p.t<=hi);
-  out.push({type:'scatter3d',mode:'markers',x:zeros.map(()=>0),y:zeros.map(p=>p.t),z:zeros.map(()=>0),marker:{size:5,color:'#ff8bdf',line:{color:'#fff',width:1}},customdata:zeros.map(p=>[p.index,p.residual]),visible:el('zeros').checked,showlegend:false,hovertemplate:'Refined ζ zero #%{customdata[0]}<br>σ=½ · u=0<br>t=%{y:.10f}<br>Residual=%{customdata[1]:.2e}<extra></extra>'});
+  out.push({type:'scatter3d',mode:'markers',name:'Reference zeta zeros',x:zeros.map(()=>0),y:zeros.map(p=>p.t),z:zeros.map(()=>0),marker:{size:5,color:'#ff8bdf',line:{color:'#fff',width:1}},customdata:zeros.map(p=>[p.index,p.residual]),visible:el('zeros').checked,showlegend:false,hovertemplate:'Refined ζ zero #%{customdata[0]}<br>σ=½ · u=0<br>t=%{y:.10f}<br>Residual=%{customdata[1]:.2e}<extra></extra>'});
   out.push({...stripContour('imaginary-zero','#ffffff',lo,hi),visible:el('imag').checked},{...stripContour('real-zero','#78efd6',lo,hi),visible:el('real').checked});
   const near=[];for(const i of rows)for(let j=0;j<D.sigma.length;j++){const a=Math.hypot(D.re[i][j],D.im[i][j]);if(a<.1)near.push([...stripPosition(D.sigma[j],D.t[i]),a,D.sigma[j]])}
   out.push({type:'scatter3d',mode:'markers',x:near.map(p=>p[0]),y:near.map(p=>p[1]),z:near.map(p=>p[2]),customdata:near.map(p=>[p[3],p[4]]),marker:{size:3,color:'#ffb7e7',symbol:'circle-open'},visible:el('near').checked,showlegend:false,hovertemplate:'Near-zero sample<br>σ=%{customdata[1]:.4f}<br>t=%{y:.4f}<br>|ζ|=%{customdata[0]:.5f}<extra></extra>'});
@@ -58,7 +58,7 @@ function stripTraces(){
   el('rangeLabel').textContent=`${lo.toFixed(1)}–${hi.toFixed(1)}`;
   el('status').textContent=`${(rows.length*D.sigma.length).toLocaleString()} surface samples · ${zeros.length} known zero markers`;
   el('features').innerHTML='<b>Strip coordinates</b><br>Gold edge: σ = 0 (u = −½).<br>Lavender edge: σ = 1 (u = +½).<br>Center: σ = ½ (u = 0).<br><br><b>Same data, two geometries</b><br>The input plane defaults to σ coordinates with the critical line at ½. Optional centered coordinates show literal ±½ boundaries. Symmetric positions need not have equal colors.<br><br><b>Zero evidence</b><br>Both complex components must vanish. These plots do not certify absence of off-line zeros.';
-  if(typeof axisExampleTrace==='function'){const example=axisExampleTrace(false);if(example)out.push(example)}
+  if(el('viewMode').value!=='proof'&&typeof axisExampleTrace==='function'){const example=axisExampleTrace(false);if(example)out.push(example)}
   return out;
 }
 function stripLayout(){
@@ -76,8 +76,11 @@ async function drawInputPlane(){
   if(el('imag').checked)traces.push(stripContour('imaginary-zero','#ffffff',lo,hi,true));
   if(el('real').checked)traces.push(stripContour('real-zero','#78efd6',lo,hi,true));
   const zeros=D.zeros.filter(p=>p.t>=lo&&p.t<=hi);
-  if(el('zeros').checked)traces.push({type:'scatter',mode:'markers',x:zeros.map(p=>p.sigma-offset),y:zeros.map(p=>p.t),marker:{size:inputOnly?8:6,color:'#ff8bdf',line:{color:'#fff',width:.5}},hovertemplate:'ζ zero · σ=½<br>t=%{y:.10f}<extra></extra>',showlegend:false});
-  if(typeof axisExampleTrace==='function'){const example=axisExampleTrace(true);if(example)traces.push(example)}
+  if(el('viewMode').value==='proof')traces.push(...proofInputTraces());
+  else{
+    if(el('zeros').checked)traces.push({type:'scatter',mode:'markers',x:zeros.map(p=>p.sigma-offset),y:zeros.map(p=>p.t),marker:{size:inputOnly?8:6,color:'#ff8bdf',line:{color:'#fff',width:.5}},hovertemplate:'ζ zero · σ=½<br>t=%{y:.10f}<extra></extra>',showlegend:false});
+    if(typeof axisExampleTrace==='function'){const example=axisExampleTrace(true);if(example)traces.push(example)}
+  }
   const axis={color:'#b7c9df',gridcolor:'#304158',zeroline:false};
   await Plotly.react(el('inputPlot'),traces,{paper_bgcolor:'#0b1220',plot_bgcolor:'#0b1220',font:{color:'#dce7f4',family:'system-ui'},margin:{l:58,r:30,t:10,b:50},showlegend:false,
     xaxis:{...axis,title:{text:offset===0?'x = σ = Re(s)':'u = Re(s) − ½'},range:[-.05-offset,1.05-offset],tickvals:[0,.25,.5,.75,1].map(x=>x-offset),ticktext:offset===0?['0','¼','½','¾','1']:['−½','−¼','0','+¼','+½']},yaxis:{...axis,title:{text:'y = t'},range:[lo,hi]},

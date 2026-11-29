@@ -1,0 +1,500 @@
+{
+  "traceId": "graph.riemann.surface.proof.review",
+  "verifiedAtUtc": "2026-11-29T14:05:14.809Z",
+  "nodeVersion": "v24.22.3",
+  "passed": true,
+  "inputs": {
+    "proof": {
+      "path": "main.maths.riemann.surface.proof.js",
+      "sha256": "f70cbf6cd2913935f6f1b389a313314620017eca20f647b73b67838da0c12cf5"
+    },
+    "strip": {
+      "path": "main.maths.riemann.surface.strip.js",
+      "sha256": "acac564222a6558d38207b90403ca934088f29d24b2c951dc48c9f035a219cbc"
+    },
+    "curves": {
+      "path": "main.maths.riemann.surface.curves.js",
+      "sha256": "e1bcc2298e8cf65aa422a83b0142e78cc5be240a6a1b79540f24e1845a9e1546"
+    },
+    "checks": {
+      "path": "main.maths.riemann.surface.checks.js",
+      "sha256": "28f18cdc9795b0c18c4f1c2c1d06f8972520b1ab5648bb85fdcf1dfe32c05dcf"
+    },
+    "renderer": {
+      "path": "main.maths.riemann.surface.render.py",
+      "sha256": "ebb45e385661bbe4bfbf290b0d884f51db3b253149eb12db366be328abeb6bdb"
+    },
+    "source": {
+      "path": "rh-proof-source.json",
+      "sha256": "3b4612bf45abdd71a8567857b8ab375ba5e288a39c873a32602cb02fb4db2150"
+    },
+    "roots": {
+      "path": "root-checks.json",
+      "sha256": "b7d94a9c98694debe988ac68722ba2a6cb81989428838d61a2fbadeb7d6ea2db"
+    },
+    "symmetry": {
+      "path": "symmetry-checks.json",
+      "sha256": "e44b8df63df2425fc3d9b7d5f84c445aaf8326269aa909aaf11c5698c2c5d6f4"
+    },
+    "data": {
+      "path": "surface-data.json",
+      "sha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811"
+    },
+    "test": {
+      "path": "main.maths.riemann.surface.proof.test.cjs",
+      "sha256": "bf2a7f371fd738c8c85d17a399b68b63bddef9311e0290c9006b28fa47383150"
+    }
+  },
+  "limitations": [
+    "Executes production JavaScript with a DOM and Plotly stub, not a browser or WebGL renderer.",
+    "Does not compile or validate the external Lean development or independently verify its certification.",
+    "Does not recompute zeta or certify the local numerical root count."
+  ],
+  "results": [
+    {
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "standard",
+      "samples": 51051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "centered",
+      "samples": 51051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "standard",
+      "samples": 102051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "hue",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "centered",
+      "samples": 102051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "standard",
+      "samples": 8211,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "centered",
+      "samples": 8211,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "standard",
+      "samples": 16371,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "hue",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "centered",
+      "samples": 16371,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "standard",
+      "samples": 2601,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "centered",
+      "samples": 2601,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "standard",
+      "samples": 5151,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "hue",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "centered",
+      "samples": 5151,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "standard",
+      "samples": 51051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "centered",
+      "samples": 51051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "standard",
+      "samples": 102051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "combined",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "centered",
+      "samples": 102051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "standard",
+      "samples": 8211,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "centered",
+      "samples": 8211,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "standard",
+      "samples": 16371,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "combined",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "centered",
+      "samples": 16371,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "standard",
+      "samples": 2601,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "centered",
+      "samples": 2601,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "standard",
+      "samples": 5151,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "combined",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "centered",
+      "samples": 5151,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "standard",
+      "samples": 51051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "centered",
+      "samples": 51051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "standard",
+      "samples": 102051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "gray",
+      "range": [
+        1,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "centered",
+      "samples": 102051,
+      "rootMarkers": 29,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "standard",
+      "samples": 8211,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "centered",
+      "samples": 8211,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "standard",
+      "samples": 16371,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "gray",
+      "range": [
+        12,
+        28
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "centered",
+      "samples": 16371,
+      "rootMarkers": 3,
+      "nonzeroAxisMarker": true
+    },
+    {
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "standard",
+      "samples": 2601,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": false,
+      "inputCoordinates": "centered",
+      "samples": 2601,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "standard",
+      "samples": 5151,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    },
+    {
+      "color": "gray",
+      "range": [
+        96,
+        101
+      ],
+      "fullMesh": true,
+      "inputCoordinates": "centered",
+      "samples": 5151,
+      "rootMarkers": 1,
+      "nonzeroAxisMarker": false
+    }
+  ],
+  "summary": {
+    "cases": 36,
+    "surfaceSamplesChecked": 1112616,
+    "cameraLayoutChecks": 144,
+    "independentRoots": 29,
+    "syntheticOffLineMarkerPreserved": true,
+    "focusChoicesChecked": 31,
+    "drawRequestsObserved": 32,
+    "sceneRoutingChecks": 4,
+    "dataUnchanged": true,
+    "numericalEvidenceUnchanged": true,
+    "sourceCommit": "450fa6a77a3526f227605c83aec24c1e6aa58de7"
+  }
+}

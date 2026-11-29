@@ -1,0 +1,45 @@
+{
+  "author": "Levent Alpöge",
+  "collaborator": "Claude",
+  "announcedDate": "2026-11-20",
+  "certificationDate": "2026-11-21",
+  "inspectedDate": "2026-11-29",
+  "repository": "https://github.com/leanprover-community/riemann-hypothesis",
+  "commit": "450fa6a77a3526f227605c83aec24c1e6aa58de7",
+  "theorem": "riemannZeta_eq_zero_re : RiemannZetaZerosOnLine",
+  "statement": "The source theorem says that a zero of zeta other than a negative even integer, and excluding s=1, has real part 1/2. Restricted to this display: for 0 <= sigma <= 1 and 1 <= t <= 101, zeta(sigma+i*t)=0 implies sigma=1/2.",
+  "sources": [
+    {
+      "label": "Lean FRO and Mathlib Initiative certification of the original proof",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+    },
+    {
+      "label": "Pinned theorem declarations",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/450fa6a77a3526f227605c83aec24c1e6aa58de7/src/Main.lean"
+    },
+    {
+      "label": "Pinned explicit statements and exceptions",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/450fa6a77a3526f227605c83aec24c1e6aa58de7/src/Statements.lean"
+    },
+    {
+      "label": "Pinned passage from zero-free half-plane to critical line",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/450fa6a77a3526f227605c83aec24c1e6aa58de7/src/New/Main.lean"
+    },
+    {
+      "label": "Pinned main inequality",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/450fa6a77a3526f227605c83aec24c1e6aa58de7/src/New/Reduction/MainInequality.lean"
+    },
+    {
+      "label": "Pinned eventual prime-remainder bound",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/450fa6a77a3526f227605c83aec24c1e6aa58de7/src/New/Reduction/OneSidedBound.lean"
+    }
+  ],
+  "limitations": [
+    "The November 21 certification concerns the original proof and its exported proof object. The pinned repository commit is a later condensed community source inspected here.",
+    "No local Lean build, comparator run, or independent proof-checker execution was performed for this pinned commit.",
+    "The graphical implication is a translation of the cited theorem into a chosen coordinate embedding, not a new proof.",
+    "The entire central axis represents sigma=1/2; most points on it are not zeros. Geometric X=0 by itself is not a zero test.",
+    "The source's eventual prime-remainder bounds concern a separate prime-sum cutoff, not the imaginary height t. They do not supply a numerical bound on abs(zeta) or on our gradient colors throughout t=1..101.",
+    "Existing numerical samples, residuals and root-count comparisons remain floating-point checks and are not a rerun of the formal proof."
+  ]
+}

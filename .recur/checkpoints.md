@@ -55,3 +55,17 @@
 - lane.separator.warps: .
 - evidence.julia-tests.tree_cmd: recur tree "**" -d julia-tests/ --sep .
 - evidence.warps.tree_cmd: recur tree "**" -d warps/ --sep .
+
+### zeta-rh-theorem-mode-20261129
+- date: unix:1795961242
+- lane.state.julia-tests.current: none
+- lane.state.warps.current: warps/main.maths.riemann.priority.todo.current.md
+- lane.state.tests.passed: none
+- lane.state.tests.failed: none
+- lane.git.branch: graph/zeta-spiral-versions-20261129
+- lane.git.head: 482c45e Preserve zeta spiral variants and finite numerical checks
+- lane.git.worktree: dirty=16
+- lane.separator.julia-tests: .
+- lane.separator.warps: .
+- evidence.julia-tests.tree_cmd: recur tree "**" -d julia-tests/ --sep .
+- evidence.warps.tree_cmd: recur tree "**" -d warps/ --sep .

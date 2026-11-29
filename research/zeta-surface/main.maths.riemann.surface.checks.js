@@ -15,7 +15,7 @@ function setupChecks(){
   }
   button.addEventListener('click',()=>el('checksDialog').showModal());
   el('closeChecks').addEventListener('click',()=>el('checksDialog').close());
-  const label=document.createElement('label');label.className='stripOnly';
+  const label=document.createElement('label');label.className='stripOnly comparisonOnly';
   const checkbox=document.createElement('input');checkbox.type='checkbox';checkbox.id='axisExample';
   label.append(checkbox,'Nonzero point on the critical line');el('near').closest('label').after(label);
   label.hidden=!['strip','input'].includes(el('viewMode').value);
