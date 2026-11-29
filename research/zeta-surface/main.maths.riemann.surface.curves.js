@@ -13,16 +13,18 @@ function selectedCamera(){
   return{eye,center:{x:0,y:0,z:0},up:cameraMode==='front'?{x:0,y:0,z:1}:{x:0,y:1,z:0},projection:{type:cameraMode==='perspective'?'perspective':'orthographic'}};
 }
 function updateViewLabels(){
-  const mode=el('viewMode').value,surface=mode==='surface',cone=mode==='cone',strip=mode==='strip'||mode==='proof',input=mode==='input';
+  const mode=el('viewMode').value,surface=mode==='surface',cone=mode==='cone',strip=mode==='strip'||mode==='proof',input=mode==='input',output=mode==='output';
+  el('outputControls').hidden=!output;el('outputBand').hidden=!output;
   el('proofControls').hidden=mode!=='proof';el('proofBand').hidden=mode!=='proof';
   document.querySelectorAll('.surfaceOnly').forEach(e=>e.hidden=!surface);
   document.querySelectorAll('.coneOnly').forEach(e=>e.hidden=!cone);
-  document.querySelectorAll('.meshOnly,.zeroContours').forEach(e=>e.hidden=!(surface||strip||input));
-  document.querySelectorAll('.heightOnly').forEach(e=>e.hidden=strip||input);
+  document.querySelectorAll('.meshOnly,.zeroContours').forEach(e=>e.hidden=!(surface||strip||input||output));
+  document.querySelectorAll('.heightOnly').forEach(e=>e.hidden=strip||input||output);
   document.querySelectorAll('.stripOnly').forEach(e=>e.hidden=!(strip||input));
   document.querySelectorAll('.comparisonOnly').forEach(e=>e.hidden=mode==='proof'||!(strip||input));
   graph.hidden=input;el('inputPlot').style.height=input?'calc(100vh - 280px)':'260px';
   document.querySelectorAll('.cameras').forEach(e=>e.hidden=input);
+  if(output){updateOutputLabels();return}
   if(input){updateInputLabels();return}
   if(mode==='proof'){updateProofLabels();return}
   if(strip){updateStripLabels();return}

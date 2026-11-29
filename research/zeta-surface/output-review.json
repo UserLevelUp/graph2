@@ -1,0 +1,178 @@
+{
+  "traceId": "graph.riemann.surface.output.review",
+  "verifiedAtUtc": "2026-11-29T14:24:44.428247+00:00",
+  "passed": true,
+  "baselineCommit": "7e65be4",
+  "scope": "Actual complex-zeta output surface, reversible radial compression, local zero evidence and a truncated explicit-formula prime comparison",
+  "inputsAndOutputs": {
+    "main.maths.riemann.surface.render.py": {
+      "path": "main.maths.riemann.surface.render.py",
+      "sha256": "3259ffbd4eb2ab0b3a1ab15eca6658a899ce17c86ce8396e18f3a25ad480f57c"
+    },
+    "main.maths.riemann.surface.curves.js": {
+      "path": "main.maths.riemann.surface.curves.js",
+      "sha256": "3c972e527775336655994f2c4cd672edba4c07d64d991136f70ab99a392b5f77"
+    },
+    "main.maths.riemann.surface.strip.js": {
+      "path": "main.maths.riemann.surface.strip.js",
+      "sha256": "6310674a9712ea3ba309053ed3b1bfd3ed4d8f86ac15757439cb71728ef859ad"
+    },
+    "main.maths.riemann.surface.checks.js": {
+      "path": "main.maths.riemann.surface.checks.js",
+      "sha256": "28f18cdc9795b0c18c4f1c2c1d06f8972520b1ab5648bb85fdcf1dfe32c05dcf"
+    },
+    "main.maths.riemann.surface.proof.js": {
+      "path": "main.maths.riemann.surface.proof.js",
+      "sha256": "f70cbf6cd2913935f6f1b389a313314620017eca20f647b73b67838da0c12cf5"
+    },
+    "rh-proof-source.json": {
+      "path": "rh-proof-source.json",
+      "sha256": "3b4612bf45abdd71a8567857b8ab375ba5e288a39c873a32602cb02fb4db2150"
+    },
+    "main.maths.riemann.surface.output.js": {
+      "path": "main.maths.riemann.surface.output.js",
+      "sha256": "5e94edbba6c6ed1762fc664b9e69583d7573df973a7f2b1733a026c1d20cf91e"
+    },
+    "main.maths.riemann.surface.primes.js": {
+      "path": "main.maths.riemann.surface.primes.js",
+      "sha256": "143b7ba5ff0bc5ff44bd16923da5dd5a9ce5d01caa0d5408ab3eca2996e7b433"
+    },
+    "output-data.json": {
+      "path": "output-data.json",
+      "sha256": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+    },
+    "curve-verification.json": {
+      "path": "curve-verification.json",
+      "sha256": "46371ee4a1e908fb943b13e31b0793ed54eb2386461502d2d38c2cd453dc310d"
+    },
+    "proof-verification.json": {
+      "path": "proof-verification.json",
+      "sha256": "5cfb3b05761084e21a78155858d02d2b8381f4ec2cff937ed7ac02b272def549"
+    },
+    "output-verification.json": {
+      "path": "output-verification.json",
+      "sha256": "f90ee6113a6e1fca8681f220f516808cef4034e1f2e527d002d083d0ded43311"
+    },
+    "output-validation.json": {
+      "path": "output-validation.json",
+      "sha256": "61a4c7c591662d2030fdd99f5682cda2cd6b5bf2a3bb4f9dd5c68460cdb89ca7"
+    },
+    "render-manifest.json": {
+      "path": "render-manifest.json",
+      "sha256": "65702523829105d253fa74d3b5b5639a88d565e09b1dc15a0d9be05240d2b586"
+    },
+    "output-trace-review.json": {
+      "path": "output-trace-review.json",
+      "sha256": "0ed1bf79b46f47a56fda71f8c1aa674ee15718f5767ed02fe25061fe6bf08bc7"
+    },
+    "zeta-surface.html": {
+      "path": "zeta-surface.html",
+      "sha256": "35781a576e5c20a38f33a9cc4e34f5e4d2c744249c048341fa3f3f2f44350284"
+    },
+    "zeta-output-browser-proof.jpg": {
+      "path": "zeta-output-browser-proof.jpg",
+      "sha256": "6b56b5a2c68d65d59e4f45d5f4389d8f5b72393b0c4961673a2660024069aa24"
+    },
+    "zeta-output-root-browser-proof.jpg": {
+      "path": "zeta-output-root-browser-proof.jpg",
+      "sha256": "867678aad77805c22c0dffae3f8a90499dfbf8acc7e5fc3ea3197de5bf299e5d"
+    },
+    "zeta-primes-browser-proof.jpg": {
+      "path": "zeta-primes-browser-proof.jpg",
+      "sha256": "4e90f275f87e56458f67b7fade8db676936af66849abc7335e34835b507cb91a"
+    },
+    "zeta-prime97-browser-proof.jpg": {
+      "path": "zeta-prime97-browser-proof.jpg",
+      "sha256": "d49936f88c5ef235228760ce7696092e95a9a30147c50ed27a8fa2e3cb6b0d38"
+    }
+  },
+  "originalNumericalHashes": {
+    "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "surface.npz": "4a340eb429bd39092e773420624d40a0308abe5b72ab139d489be15b3d0a8a50",
+    "main.maths.riemann.surface.compute.py": "f6588ccd9508c429222a7dd6c642c0a6c12b21fb18e9af8b8411c4c07c2d562d"
+  },
+  "packagedHtmlSha256": "35781a576e5c20a38f33a9cc4e34f5e4d2c744249c048341fa3f3f2f44350284",
+  "numericalResults": {
+    "newRows": 29,
+    "sigmaColumns": 51,
+    "newSamples": 1479,
+    "referencePrecision": 50,
+    "zetaReferenceProbes": 122,
+    "maximumZetaAbsoluteError": 3.9394525600534163e-13,
+    "maximumDerivativeAbsoluteError": 1.8333226799293906e-12,
+    "maximumFloatCoordinateRootResidual": 2.0905025173378786e-14,
+    "maximumSerializedDecimalRootResidual": 1.7483744387353573e-49,
+    "hardySignChanges": 29,
+    "finiteExplicitFormulaReferenceChecks": 52,
+    "maximumFiniteFormulaAbsoluteError": 2.842170943040401e-14,
+    "primeCount": 25,
+    "properPrimePowerCount": 10,
+    "jumpCount": 35,
+    "primeReference": "Sieve agrees with independent integer trial division for 0..100",
+    "jumpConvention": "All 35 prime-power midpoint and right-continuous values checked",
+    "explicitApproximationErrors": [
+      {
+        "pairs": 0,
+        "halfIntegerCount": 98,
+        "halfIntegerRmse": 1.544702672184431,
+        "halfIntegerMaxAbs": 5.19157637833635,
+        "jumpMidpointRmse": 0.9851704026732976,
+        "jumpMidpointMaxAbs": 3.404220336919124
+      },
+      {
+        "pairs": 5,
+        "halfIntegerCount": 98,
+        "halfIntegerRmse": 1.0689417007349047,
+        "halfIntegerMaxAbs": 2.7334343767787743,
+        "jumpMidpointRmse": 0.4369797265077688,
+        "jumpMidpointMaxAbs": 1.2172857282404408
+      },
+      {
+        "pairs": 10,
+        "halfIntegerCount": 98,
+        "halfIntegerRmse": 0.932991941927706,
+        "halfIntegerMaxAbs": 2.619860273599457,
+        "jumpMidpointRmse": 0.3275111766534743,
+        "jumpMidpointMaxAbs": 1.160033886045511
+      },
+      {
+        "pairs": 29,
+        "halfIntegerCount": 98,
+        "halfIntegerRmse": 0.6472209790538513,
+        "halfIntegerMaxAbs": 1.861475459430082,
+        "jumpMidpointRmse": 0.22481596571638457,
+        "jumpMidpointMaxAbs": 0.6983477561220042
+      }
+    ]
+  },
+  "javascriptChecks": {},
+  "existingCases": 108,
+  "browser": {
+    "url": "http://127.0.0.1:8767/zeta-surface.html",
+    "observed": [
+      "Full colored actual-zeta surface with asinh radius",
+      "First-root focus in raw coordinates with actual sigma, real/imaginary residuals and Hardy sign evidence",
+      "Nonzero sigma=1/2 comparison stays off the output axis; neighbors visible and surface hidden",
+      "Prime comparison at all29pairs, detrended curve and midpoint markers",
+      "90..100 arithmetic zoom and rawpsi jump at97; visible-data yscales verified",
+      "Full colored output view restored"
+    ],
+    "consoleErrors": []
+  },
+  "releaseBuild": {
+    "passed": true,
+    "errors": 0,
+    "warnings": 6,
+    "warningKind": "Existing CS0414 unused fields in unchanged WinForms source"
+  },
+  "limitations": [
+    "Numerical zero checks and Hardy signs are not interval certificates or exhaustive counts",
+    "Finite zero sum approximates psi0; no rigorous omitted-tail bound or instantaneous primality test",
+    "Asinh radius changes geometry; original derivative colors and raw mode retained",
+    "Output surface can overlap, and display aspect ratios are stretched",
+    "New output mode provides interactive cameras; no new annotated rotation video",
+    "Output Node tests used --jitless and record earlier native V8/VM runtime irregularities; browser checks are separate",
+    "Native launcher not clicked; packaged HTML hash verified",
+    "Historical review and Warp acceptance records retained, not refreshed as new formal acceptance"
+  ]
+}

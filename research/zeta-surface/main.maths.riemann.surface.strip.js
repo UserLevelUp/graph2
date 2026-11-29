@@ -76,7 +76,8 @@ async function drawInputPlane(){
   if(el('imag').checked)traces.push(stripContour('imaginary-zero','#ffffff',lo,hi,true));
   if(el('real').checked)traces.push(stripContour('real-zero','#78efd6',lo,hi,true));
   const zeros=D.zeros.filter(p=>p.t>=lo&&p.t<=hi);
-  if(el('viewMode').value==='proof')traces.push(...proofInputTraces());
+  if(el('viewMode').value==='output')traces.push(...outputInputTraces());
+  else if(el('viewMode').value==='proof')traces.push(...proofInputTraces());
   else{
     if(el('zeros').checked)traces.push({type:'scatter',mode:'markers',x:zeros.map(p=>p.sigma-offset),y:zeros.map(p=>p.t),marker:{size:inputOnly?8:6,color:'#ff8bdf',line:{color:'#fff',width:.5}},hovertemplate:'ζ zero · σ=½<br>t=%{y:.10f}<extra></extra>',showlegend:false});
     if(typeof axisExampleTrace==='function'){const example=axisExampleTrace(true);if(example)traces.push(example)}

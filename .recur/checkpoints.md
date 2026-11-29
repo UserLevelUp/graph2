@@ -69,3 +69,17 @@
 - lane.separator.warps: .
 - evidence.julia-tests.tree_cmd: recur tree "**" -d julia-tests/ --sep .
 - evidence.warps.tree_cmd: recur tree "**" -d warps/ --sep .
+
+### zeta-actual-output-primes-20261129
+- date: unix:1795962307
+- lane.state.julia-tests.current: none
+- lane.state.warps.current: warps/main.maths.riemann.priority.todo.current.md
+- lane.state.tests.passed: none
+- lane.state.tests.failed: none
+- lane.git.branch: graph/zeta-spiral-versions-20261129
+- lane.git.head: 7e65be4 Add sourced RH theorem mode to the colored spiral
+- lane.git.worktree: dirty=21
+- lane.separator.julia-tests: .
+- lane.separator.warps: .
+- evidence.julia-tests.tree_cmd: recur tree "**" -d julia-tests/ --sep .
+- evidence.warps.tree_cmd: recur tree "**" -d warps/ --sep .

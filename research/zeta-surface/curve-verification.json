@@ -1,17 +1,17 @@
 {
   "traceId": "graph.riemann.surface.review",
   "check": "curve-and-full-strip-coordinate-invariants",
-  "verifiedAtUtc": "2026-11-29T14:04:03.415Z",
+  "verifiedAtUtc": "2026-11-29T14:24:02.886Z",
   "nodeVersion": "v24.22.3",
   "passed": true,
   "inputs": {
     "curveSource": {
       "path": "main.maths.riemann.surface.curves.js",
-      "sha256": "e1bcc2298e8cf65aa422a83b0142e78cc5be240a6a1b79540f24e1845a9e1546"
+      "sha256": "3c972e527775336655994f2c4cd672edba4c07d64d991136f70ab99a392b5f77"
     },
     "stripSource": {
       "path": "main.maths.riemann.surface.strip.js",
-      "sha256": "acac564222a6558d38207b90403ca934088f29d24b2c951dc48c9f035a219cbc"
+      "sha256": "6310674a9712ea3ba309053ed3b1bfd3ed4d8f86ac15757439cb71728ef859ad"
     },
     "sourceData": {
       "path": "surface-data.json",
@@ -19,7 +19,7 @@
     },
     "rendererSource": {
       "path": "main.maths.riemann.surface.render.py",
-      "sha256": "ebb45e385661bbe4bfbf290b0d884f51db3b253149eb12db366be328abeb6bdb"
+      "sha256": "3259ffbd4eb2ab0b3a1ab15eca6658a899ce17c86ce8396e18f3a25ad480f57c"
     },
     "testSource": {
       "path": "main.maths.riemann.surface.curves.test.cjs",

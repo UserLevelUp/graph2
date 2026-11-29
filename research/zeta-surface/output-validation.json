@@ -1,0 +1,105 @@
+{
+  "traceId": "graph.riemann.surface.outputdata.review",
+  "passed": true,
+  "verifiedAtUtc": "2026-11-29T14:18:03.392629+00:00",
+  "inputs": {
+    "main.maths.riemann.surface.outputdata.py": {
+      "path": "main.maths.riemann.surface.outputdata.py",
+      "sha256": "7003c88d29f0af7a4066cca54b3b337319ce5fd4417583e52ae07fe3b9468621"
+    },
+    "main.maths.riemann.surface.compute.py": {
+      "path": "main.maths.riemann.surface.compute.py",
+      "sha256": "f6588ccd9508c429222a7dd6c642c0a6c12b21fb18e9af8b8411c4c07c2d562d"
+    },
+    "surface-data.json": {
+      "path": "surface-data.json",
+      "sha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811"
+    },
+    "root-checks.json": {
+      "path": "root-checks.json",
+      "sha256": "b7d94a9c98694debe988ac68722ba2a6cb81989428838d61a2fbadeb7d6ea2db"
+    }
+  },
+  "output": {
+    "path": "output-data.json",
+    "sha256": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+  },
+  "results": {
+    "newRows": 29,
+    "sigmaColumns": 51,
+    "newSamples": 1479,
+    "referencePrecision": 50,
+    "zetaReferenceProbes": 122,
+    "maximumZetaAbsoluteError": 3.9394525600534163e-13,
+    "maximumDerivativeAbsoluteError": 1.8333226799293906e-12,
+    "maximumFloatCoordinateRootResidual": 2.0905025173378786e-14,
+    "maximumSerializedDecimalRootResidual": 1.7483744387353573e-49,
+    "hardySignChanges": 29,
+    "finiteExplicitFormulaReferenceChecks": 52,
+    "maximumFiniteFormulaAbsoluteError": 2.842170943040401e-14,
+    "primeCount": 25,
+    "properPrimePowerCount": 10,
+    "jumpCount": 35,
+    "primeReference": "Sieve agrees with independent integer trial division for 0..100",
+    "jumpConvention": "All 35 prime-power midpoint and right-continuous values checked",
+    "explicitApproximationErrors": [
+      {
+        "pairs": 0,
+        "halfIntegerCount": 98,
+        "halfIntegerRmse": 1.544702672184431,
+        "halfIntegerMaxAbs": 5.19157637833635,
+        "jumpMidpointRmse": 0.9851704026732976,
+        "jumpMidpointMaxAbs": 3.404220336919124
+      },
+      {
+        "pairs": 5,
+        "halfIntegerCount": 98,
+        "halfIntegerRmse": 1.0689417007349047,
+        "halfIntegerMaxAbs": 2.7334343767787743,
+        "jumpMidpointRmse": 0.4369797265077688,
+        "jumpMidpointMaxAbs": 1.2172857282404408
+      },
+      {
+        "pairs": 10,
+        "halfIntegerCount": 98,
+        "halfIntegerRmse": 0.932991941927706,
+        "halfIntegerMaxAbs": 2.619860273599457,
+        "jumpMidpointRmse": 0.3275111766534743,
+        "jumpMidpointMaxAbs": 1.160033886045511
+      },
+      {
+        "pairs": 29,
+        "halfIntegerCount": 98,
+        "halfIntegerRmse": 0.6472209790538513,
+        "halfIntegerMaxAbs": 1.861475459430082,
+        "jumpMidpointRmse": 0.22481596571638457,
+        "jumpMidpointMaxAbs": 0.6983477561220042
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "Montgomery and Vaughan, Explicit formulae, \u00a712.1, (12.1) and Theorem 12.5",
+      "url": "https://personal.science.psu.edu/rcv4/personal/Publications/MNTI/16.0_pp_397_418_Explicit_formulae.pdf"
+    },
+    {
+      "label": "NIST DLMF 25.16: Chebyshev psi and distribution of primes",
+      "url": "https://dlmf.nist.gov/25.16"
+    },
+    {
+      "label": "NIST DLMF 25.10: Hardy Z and critical-line zeros",
+      "url": "https://dlmf.nist.gov/25.10"
+    }
+  ],
+  "limitations": [
+    "Finite numerical sampling and Hardy-Z sign observations are not interval-certified zero counts or a new RH proof.",
+    "The output coordinates use actual evaluated Re(zeta), t and Im(zeta); geometric overlaps can occur between distinct sigma values.",
+    "Only 29 positive-height zeros and their conjugates enter the finite explicit sum; omitted zeros create truncation error and ringing.",
+    "The exact infinite explicit formula targets psi0: half the jump weight at a prime power. The right-continuous psi staircase has full jumps.",
+    "A jump occurs at every prime power p^k, not only at a prime. The finite sum is not an instant primality test.",
+    "The integer comparison coordinate x is different from the zero height t. A zero is not assigned to one prime.",
+    "Prime locations come independently from an exact integer sieve; the zero-based approximation is not fitted to those prime locations.",
+    "Natural-log weights and reported errors use floating-point arithmetic. No certified bound on the omitted-zero tail is supplied.",
+    "Adding zero pairs need not reduce error at every x. The selected finite-window error statistics are empirical comparisons, not a convergence theorem."
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "traceId": "graph.riemann.surface.output.review",
+  "verifiedAtUtc": "2026-11-29T14:22:53.664Z",
+  "nodeVersion": "v24.22.3",
+  "nodeExecArgv": [
+    "--jitless"
+  ],
+  "passed": true,
+  "inputs": {
+    "output": {
+      "path": "main.maths.riemann.surface.output.js",
+      "sha256": "5e94edbba6c6ed1762fc664b9e69583d7573df973a7f2b1733a026c1d20cf91e"
+    },
+    "primes": {
+      "path": "main.maths.riemann.surface.primes.js",
+      "sha256": "143b7ba5ff0bc5ff44bd16923da5dd5a9ce5d01caa0d5408ab3eca2996e7b433"
+    },
+    "curves": {
+      "path": "main.maths.riemann.surface.curves.js",
+      "sha256": "3c972e527775336655994f2c4cd672edba4c07d64d991136f70ab99a392b5f77"
+    },
+    "strip": {
+      "path": "main.maths.riemann.surface.strip.js",
+      "sha256": "6310674a9712ea3ba309053ed3b1bfd3ed4d8f86ac15757439cb71728ef859ad"
+    },
+    "renderer": {
+      "path": "main.maths.riemann.surface.render.py",
+      "sha256": "3259ffbd4eb2ab0b3a1ab15eca6658a899ce17c86ce8396e18f3a25ad480f57c"
+    },
+    "data": {
+      "path": "surface-data.json",
+      "sha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811"
+    },
+    "outputData": {
+      "path": "output-data.json",
+      "sha256": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+    },
+    "outputValidation": {
+      "path": "output-validation.json",
+      "sha256": "61a4c7c591662d2030fdd99f5682cda2cd6b5bf2a3bb4f9dd5c68460cdb89ca7"
+    },
+    "roots": {
+      "path": "root-checks.json",
+      "sha256": "b7d94a9c98694debe988ac68722ba2a6cb81989428838d61a2fbadeb7d6ea2db"
+    },
+    "symmetry": {
+      "path": "symmetry-checks.json",
+      "sha256": "e44b8df63df2425fc3d9b7d5f84c445aaf8326269aa909aaf11c5698c2c5d6f4"
+    },
+    "test": {
+      "path": "main.maths.riemann.surface.output.test.cjs",
+      "sha256": "d0cff4284024875710ef0d2b3c559c4c51c049e573d38c729d8f5af44eda0af7"
+    }
+  },
+  "limitations": [
+    "Production JavaScript executes with DOM and Plotly stubs, not a browser or a WebGL renderer.",
+    "This Windows Node v24.22.3 run used --jitless after an initial JIT-enabled process terminated in a native V8 fatal error before reporting assertions.",
+    "One later --jitless run transiently reported a missing VM global el during outputLayout; an unchanged rerun passed. This harness is supplemented by separate browser observations.",
+    "Finite explicit-formula terms are checked arithmetically; no bound for omitted zeros is certified.",
+    "No interval root inclusion, exhaustive zero count, or external Lean proof is certified."
+  ],
+  "results": [
+    {
+      "scale": "raw",
+      "color": "hue",
+      "fullMesh": false,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 52530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "raw",
+      "color": "hue",
+      "fullMesh": false,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 8364,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "raw",
+      "color": "hue",
+      "fullMesh": false,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 2652,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "raw",
+      "color": "hue",
+      "fullMesh": true,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 103530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "raw",
+      "color": "hue",
+      "fullMesh": true,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 16524,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "raw",
+      "color": "hue",
+      "fullMesh": true,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 5202,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "raw",
+      "color": "combined",
+      "fullMesh": false,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 52530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "raw",
+      "color": "combined",
+      "fullMesh": false,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 8364,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "raw",
+      "color": "combined",
+      "fullMesh": false,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 2652,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "raw",
+      "color": "combined",
+      "fullMesh": true,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 103530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "raw",
+      "color": "combined",
+      "fullMesh": true,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 16524,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "raw",
+      "color": "combined",
+      "fullMesh": true,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 5202,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "raw",
+      "color": "gray",
+      "fullMesh": false,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 52530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "raw",
+      "color": "gray",
+      "fullMesh": false,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 8364,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "raw",
+      "color": "gray",
+      "fullMesh": false,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 2652,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "raw",
+      "color": "gray",
+      "fullMesh": true,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 103530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "raw",
+      "color": "gray",
+      "fullMesh": true,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 16524,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "raw",
+      "color": "gray",
+      "fullMesh": true,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 5202,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "asinh",
+      "color": "hue",
+      "fullMesh": false,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 52530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "asinh",
+      "color": "hue",
+      "fullMesh": false,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 8364,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "asinh",
+      "color": "hue",
+      "fullMesh": false,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 2652,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "asinh",
+      "color": "hue",
+      "fullMesh": true,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 103530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "asinh",
+      "color": "hue",
+      "fullMesh": true,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 16524,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "asinh",
+      "color": "hue",
+      "fullMesh": true,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 5202,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "asinh",
+      "color": "combined",
+      "fullMesh": false,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 52530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "asinh",
+      "color": "combined",
+      "fullMesh": false,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 8364,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "asinh",
+      "color": "combined",
+      "fullMesh": false,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 2652,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "asinh",
+      "color": "combined",
+      "fullMesh": true,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 103530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "asinh",
+      "color": "combined",
+      "fullMesh": true,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 16524,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "asinh",
+      "color": "combined",
+      "fullMesh": true,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 5202,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "asinh",
+      "color": "gray",
+      "fullMesh": false,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 52530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "asinh",
+      "color": "gray",
+      "fullMesh": false,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 8364,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "asinh",
+      "color": "gray",
+      "fullMesh": false,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 2652,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    },
+    {
+      "scale": "asinh",
+      "color": "gray",
+      "fullMesh": true,
+      "range": [
+        1,
+        101
+      ],
+      "surfaceSamples": 103530,
+      "criticalNodes": 2030,
+      "rootMarkers": 29
+    },
+    {
+      "scale": "asinh",
+      "color": "gray",
+      "fullMesh": true,
+      "range": [
+        12,
+        28
+      ],
+      "surfaceSamples": 16524,
+      "criticalNodes": 324,
+      "rootMarkers": 3
+    },
+    {
+      "scale": "asinh",
+      "color": "gray",
+      "fullMesh": true,
+      "range": [
+        96,
+        101
+      ],
+      "surfaceSamples": 5202,
+      "criticalNodes": 102,
+      "rootMarkers": 1
+    }
+  ],
+  "primeChecks": {
+    "primeCount": 25,
+    "higherPrimePowerCount": 10,
+    "finiteTerms": [
+      0,
+      5,
+      10,
+      29
+    ],
+    "pairIdentityChecks": 217,
+    "focusChoices": 31,
+    "midpointConvention": true,
+    "detrendedBetweenJumpSlope": -1,
+    "detailYRange": [
+      88.2495426787462,
+      95.84959733293812
+    ],
+    "detailWaveYRange": [
+      -1.5290849857830122,
+      -0.8189289291646128
+    ],
+    "detailAxesFollowVisibleData": true
+  },
+  "geometryChecks": {
+    "cases": 36,
+    "samplesChecked": 1132812,
+    "cameraLayoutChecks": 144,
+    "refinedZeroRows": 29,
+    "focusChoices": 31,
+    "compressionInverseAndZeroLimit": true,
+    "syntheticMarkerNotClamped": true,
+    "nonzeroCriticalPointOffAxis": true
+  }
+}
