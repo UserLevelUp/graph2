@@ -1,0 +1,26 @@
+{
+  "trace_id": "graph.riemann.video.app.baseline",
+  "recorded_at": "2026-11-29T14:43:33.7655182Z",
+  "goal": "Windows guided tour sharing scientific coordinates, color explanation, proof provenance and explicit-formula caveats with the video",
+  "evidence": [
+    {
+      "path": "windows-app/main.app.windows.winforms.csproj",
+      "sha256": "16e829c982117c9d54363afdae52b64a6d4d8adf1c8986f599bddd027e5ae271"
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.surface.launcher.cs",
+      "sha256": "d75d4da2bb26918ff60118819bd0a0e5de15063501aa393e3ef42294cde92a8e"
+    },
+    {
+      "path": "research/zeta-video/coordination/script-review-input.json",
+      "sha256": "2cf63ead2213ed6f8cb5f3bbcf0030d2888e61966b3be2ff48b2c15ceaaf6467"
+    }
+  ],
+  "final_acceptance_requires": [
+    "successful Windows build",
+    "tour UI inspection",
+    "working scene links and controls",
+    "clear source and numerical-evidence labels"
+  ],
+  "state": "baseline_only"
+}

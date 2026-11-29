@@ -1,0 +1,10 @@
+{
+  "traceId": "graph.riemann.video.app.verification",
+  "passed": true,
+  "presets": 5,
+  "unknownRejected": true,
+  "serializedDraws": true,
+  "dataUnchanged": true,
+  "generatedHtmlIntegrated": true,
+  "scope": "Contract-level JS state transitions; actual browser/WebGL and native dialog QA are separate."
+}

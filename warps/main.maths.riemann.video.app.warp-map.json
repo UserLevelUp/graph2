@@ -1,0 +1,35 @@
+{
+  "bubble_uuid": "01a227c2-51a8-7219-8c7f-207470b0118c",
+  "current_slice": "slice-0",
+  "goal": "Integrate a Windows Graph2 guided tour and verify camera, legend, formula, and source disclosures",
+  "intelligence_baseline": "host-current",
+  "invariants": [],
+  "required_slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.video.app.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a227c2-51a8-708f-933f-bf2be1c2421e"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.video.app.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a227c2-51a8-7e99-a5b2-3da33e421df9"
+    }
+  ],
+  "schema": "warp-bubble-map-v1",
+  "warp_id": "main.maths.riemann.video.app"
+}

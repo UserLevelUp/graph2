@@ -1,0 +1,33 @@
+{
+  "traceId": "graph.riemann.video.animation",
+  "chapter": "07_primes",
+  "kind": "primes",
+  "frames": 1389,
+  "fps": 24,
+  "duration": 57.875,
+  "size": [
+    1920,
+    1080
+  ],
+  "renderSeconds": 14.73296140000457,
+  "sourceHashes": {
+    "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+  },
+  "rendererSha256": "e0fe4b4ad1e71790d1b5d082cfc671c9189132b6be2c24fb55860ee7e8da3b85",
+  "output": {
+    "path": "C:\\src\\graph2\\research\\zeta-video\\renders\\07_primes.mp4",
+    "bytes": 753348,
+    "sha256": "3d8e08f5e4b3d772b109ba08ad99271fc6118c326d7ab27364194160021afa43"
+  },
+  "display": {
+    "geometryFramesPerSecond": 12,
+    "tMeshStep": 0.25,
+    "sigmaMeshStep": 0.04,
+    "criticalSigmaRetained": true,
+    "refinedRootRows": 29,
+    "projection": "orthographic; aspect ratios stretched",
+    "markersAndCriticalTrace": "foreground guides",
+    "source": "computed zeta samples, not generated mathematical evidence"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "trace_id": "graph.riemann.video.production.publish",
+  "verified_utc": "2026-11-29T15:09:30.9593564Z",
+  "source_repository": {
+    "isPrivate": false,
+    "nameWithOwner": "UserLevelUp/graph2",
+    "url": "https://github.com/UserLevelUp/graph2"
+  },
+  "command": "gh repo view UserLevelUp/graph2 --json url,isPrivate,nameWithOwner"
+}

@@ -1,0 +1,112 @@
+{
+  "schema": "graph-zeta-video-scientific-acceptance-v1",
+  "traceId": "graph.riemann.video.math.acceptance",
+  "completedUtc": "2026-11-29T15:07:55.671106+00:00",
+  "passed": true,
+  "warp": "main.maths.riemann.video.math",
+  "slice": "slice-final",
+  "scope": "Mathematical claims, formulas, source attribution and numerical evidence for the current 11-chapter script and scientific renderer. Not final media/publishing or app-release acceptance.",
+  "checks": [
+    {
+      "name": "Exact display identities",
+      "accepted": true,
+      "evidence": "Radius equals abs(zeta); radial asinh preserves phase/zeros; input gradient magnitude equals abs(zeta prime). Elementary derivations are recorded, not claimed as new theorems."
+    },
+    {
+      "name": "Current narration and rendering formulas",
+      "accepted": true,
+      "evidence": "Current script reread, including the history and updated outro. Numeric claims match recorded output and scale evidence. Rendering formulas were inspected; camera compression and sampling limitations are disclosed."
+    },
+    {
+      "name": "External theorem and prior art",
+      "accepted": true,
+      "evidence": "Live author announcement, Lean community certification and MIT verification checked. Renderer does not locally recheck that proof. Wegert, Stopple, Belovas/Sabaliauskas and NIST prior visualization work distinguished from this integration."
+    },
+    {
+      "name": "Higher-height numerical probes",
+      "accepted": true,
+      "evidence": "20 points through t=10000, doubled cutoff comparison and 50-digit independent references; fixed N128 failure explicitly recorded; no whole-mesh bound claimed."
+    },
+    {
+      "name": "Independent Julia validation",
+      "accepted": true,
+      "evidence": "SpecialFunctions2.9.2; 102051 grid values, 55 Cauchy-derived gradient probes, 29 root residuals and Hardy brackets. Binary64 and ten-decimal serialization limits recorded."
+    },
+    {
+      "name": "Evidence freshness",
+      "accepted": true,
+      "evidence": "Input, producer, scale script, Julia script, Project and Manifest hashes match the completed receipts."
+    }
+  ],
+  "juliaSummary": {
+    "gridPoints": 102051,
+    "maxGridDiscrepancy": 7.073957465744071e-11,
+    "gradientProbes": 55,
+    "maxGradientDiscrepancy": 5.005418302062026e-11,
+    "rootCount": 29,
+    "maxRootResidual": 5.890459651681838e-14,
+    "hardySignChanges": 29
+  },
+  "externalWorkerReview": "Gemini Carbon attempts timed out; neither is counted as scientific approval. This gate relies on the coordinator/math-worker audit and actual numerical evidence.",
+  "evidence": [
+    {
+      "path": "research/zeta-video/script.json",
+      "sha256": "20a53cab1c58ec762cfdb91c196d4df73561e3bfa6321aa254d661bb5c29aaa5"
+    },
+    {
+      "path": "research/zeta-video/render.py",
+      "sha256": "f2cad66ee928f2592f0af21e668175990366c58c2450e0a9da0799cce51a0d81"
+    },
+    {
+      "path": "research/zeta-video/math/audit.json",
+      "sha256": "52dbd1750dce4431a9a4853cc044e7d3e7f39827c7ee04f6632ebf754a81d35e"
+    },
+    {
+      "path": "research/zeta-video/math/audit-notes.md",
+      "sha256": "7c2b386456cb60ae2df5d01ac51e019b2f2da549ae55637ce806c3ea2e60c02e"
+    },
+    {
+      "path": "research/zeta-video/math/scale-check.py",
+      "sha256": "81ec3c391b2aa630d6a1239c7b6ceabcb4a56223950886d514a2b650dac21df4"
+    },
+    {
+      "path": "research/zeta-video/math/scale-check.json",
+      "sha256": "30d52a0807efcb6beff9cabe0daa1804894db6c437340401da0bf6a877247589"
+    },
+    {
+      "path": "research/zeta-video/math/julia/Project.toml",
+      "sha256": "e7fe7a1ca35cba56b28912aba96d6268b06be84c5b520e667c2e8a3875519ff4"
+    },
+    {
+      "path": "research/zeta-video/math/julia/Manifest.toml",
+      "sha256": "b2e6db51afa07ffa1e7186ab0c06330d2d036adce7a8e3ddd8944628a2aa4a42"
+    },
+    {
+      "path": "research/zeta-video/math/julia/main.maths.riemann.video.julia.check.jl",
+      "sha256": "64a17b4e4a7079342e9f8d5d8e10afee485991135064afd3b0b125fd31cd9d79"
+    },
+    {
+      "path": "research/zeta-video/math/julia/main.maths.riemann.video.julia.results.json",
+      "sha256": "f5d7c59865d3fdb58cea46d3bce43c7f5a3aa9d46947307dc05b2c812841c144"
+    },
+    {
+      "path": "research/zeta-video/math/julia/README.md",
+      "sha256": "0a0e17b1e9f3c3b2c329b9ef8e2d671e8426f74ff7fa302b12f10e88372205e8"
+    },
+    {
+      "path": "research/zeta-surface/output-validation.json",
+      "sha256": "61a4c7c591662d2030fdd99f5682cda2cd6b5bf2a3bb4f9dd5c68460cdb89ca7"
+    },
+    {
+      "path": "research/zeta-surface/rh-proof-source.json",
+      "sha256": "3b4612bf45abdd71a8567857b8ab375ba5e288a39c873a32602cb02fb4db2150"
+    }
+  ],
+  "additionalHistorySource": "https://dlmf.nist.gov/25.3",
+  "excludedAcceptance": [
+    "Native app final release and final video URL",
+    "Final video visual/audio finishing and publication",
+    "A new RH proof, certified zero census, new primality test or priority claim"
+  ],
+  "next": "Coordinator may integrate this accepted math slice; app and publication gates remain separate."
+}

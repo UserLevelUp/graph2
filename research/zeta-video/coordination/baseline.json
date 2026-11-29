@@ -1,0 +1,39 @@
+{
+  "trace_id": "graph.riemann.video.baseline",
+  "recorded_at": "2026-11-29T14:40:04.4816919Z",
+  "git_branch": "graph/zeta-spiral-versions-20261129",
+  "git_head": "950837317bb4b6d3e51806850a5ada1faa046f62",
+  "source_files": [
+    {
+      "path": "warps/main.maths.riemann.surface.output.complete.md",
+      "sha256": "df7bcec246ff5b944f99da267fd952d9a64d19227fd22616009ed5ff03da9aaa"
+    },
+    {
+      "path": "warps/main.maths.riemann.surface.proof.complete.md",
+      "sha256": "85032e7261e74a042133c22202a64e1fc664b3848d8943457f1d5b5cf790c5da"
+    },
+    {
+      "path": "research/zeta-surface/output-validation.json",
+      "sha256": "61a4c7c591662d2030fdd99f5682cda2cd6b5bf2a3bb4f9dd5c68460cdb89ca7"
+    },
+    {
+      "path": "research/zeta-surface/output-verification.json",
+      "sha256": "f90ee6113a6e1fca8681f220f516808cef4034e1f2e527d002d083d0ded43311"
+    },
+    {
+      "path": "research/zeta-surface/rh-proof-source.json",
+      "sha256": "3b4612bf45abdd71a8567857b8ab375ba5e288a39c873a32602cb02fb4db2150"
+    },
+    {
+      "path": "research/zeta-video/coordination/graph.riemann.video.coordination.current.md",
+      "sha256": "66ec3560834fa05960b2ed527a91775f6cb6393fa426cfedc0bb84712aadb6eb"
+    }
+  ],
+  "worker_host": "C:/ProgramData/chocolatey/bin/agy.exe",
+  "host_version": "1.5.14",
+  "models": [
+    "gemini-4-carbon-medium",
+    "gemini-4-hydrogen-medium"
+  ],
+  "acceptance_scope": "Baseline sources and assigned review contracts only; no final scene or publication acceptance."
+}

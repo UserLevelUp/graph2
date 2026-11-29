@@ -1,0 +1,957 @@
+{
+  "traceId": "graph.riemann.video.math.scale",
+  "version": 1,
+  "purpose": "Twenty bounded higher-height probes and two reference-root neighborhoods, not a full higher-height render or zero census.",
+  "software": {
+    "python": "3.14.6",
+    "numpy": "2.5.3",
+    "mpmath": "1.4.1",
+    "referenceDecimalDigits": 50,
+    "arithmetic": "Euler\u2013Maclaurin: complex128; reference: mpmath at 50 decimal digits, converted to complex128 for error comparison."
+  },
+  "method": {
+    "bernoulliCorrections": 12,
+    "adaptiveN": "max(128, ceil(abs(t)/4)+32)",
+    "scaledErrorDefinition": "abs(approx-reference)/max(1,abs(reference))",
+    "sigmas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "heights": [
+      101.0,
+      500.0,
+      1000.0,
+      10000.0
+    ],
+    "referencePointPolicy": "Both evaluators receive exactly the same binary64 input coordinates."
+  },
+  "groups": [
+    {
+      "t": 101.0,
+      "sampleCount": 5,
+      "mpmathReferenceSeconds": 0.04086830001324415,
+      "methods": {
+        "fixed128": {
+          "n": 128,
+          "batchSeconds": 0.0003459000145085156,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 3.6668567338597625e-13,
+              "maxScaledError": 9.111296285246151e-14
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 1.5495628669090788e-12,
+              "maxScaledError": 1.1998791632647754e-13
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 6.6501495456700965e-12,
+              "maxScaledError": 1.9040856960278247e-13
+            }
+          }
+        },
+        "adaptive": {
+          "n": 128,
+          "batchSeconds": 0.00016589998267591,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 3.6668567338597625e-13,
+              "maxScaledError": 9.111296285246151e-14
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 1.5495628669090788e-12,
+              "maxScaledError": 1.1998791632647754e-13
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 6.6501495456700965e-12,
+              "maxScaledError": 1.9040856960278247e-13
+            }
+          }
+        },
+        "doubled": {
+          "n": 256,
+          "batchSeconds": 0.00019639998208731413,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 3.7160821473277484e-13,
+              "maxScaledError": 9.233610124979524e-14
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 1.4906206096308323e-12,
+              "maxScaledError": 1.154238171308746e-13
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 6.0521152707469895e-12,
+              "maxScaledError": 1.7328551844738596e-13
+            }
+          }
+        }
+      },
+      "adaptiveVsDoubled": {
+        "zeta": {
+          "maxAbsoluteError": 1.68943115905329e-13,
+          "maxScaledError": 4.197848173756785e-14
+        },
+        "firstDerivative": {
+          "maxAbsoluteError": 8.525980830658629e-13,
+          "maxScaledError": 6.601956566956339e-14
+        },
+        "secondDerivative": {
+          "maxAbsoluteError": 4.338132538441977e-12,
+          "maxScaledError": 1.242103813935761e-13
+        }
+      },
+      "samples": [
+        {
+          "sigma": 0.0,
+          "reference": {
+            "zeta": {
+              "re": -2.830777961107088,
+              "im": -2.860670148944442
+            },
+            "firstDerivative": {
+              "re": 11.120250925758864,
+              "im": 6.566566241420525
+            },
+            "secondDerivative": {
+              "re": -30.717850183823238,
+              "im": -16.619780012359133
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 3.666856733859763e-13,
+            "firstDerivative": 1.5495628669090788e-12,
+            "secondDerivative": 6.6501495456700965e-12
+          }
+        },
+        {
+          "sigma": 0.25,
+          "reference": {
+            "zeta": {
+              "re": -0.8242782390431026,
+              "im": -1.642040578686543
+            },
+            "firstDerivative": {
+              "re": 5.561877328134041,
+              "im": 3.5103946062776106
+            },
+            "secondDerivative": {
+              "re": -15.476581109888519,
+              "im": -8.69236904195817
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 1.2895349158818565e-13,
+            "firstDerivative": 5.291570318764834e-13,
+            "secondDerivative": 2.2378952085968187e-12
+          }
+        },
+        {
+          "sigma": 0.5,
+          "reference": {
+            "zeta": {
+              "re": 0.17647620351869445,
+              "im": -0.9860993540534018
+            },
+            "firstDerivative": {
+              "re": 2.7617805409305873,
+              "im": 1.9074326361455682
+            },
+            "secondDerivative": {
+              "re": -7.794198145412378,
+              "im": -4.575963426434422
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 4.613123625906502e-14,
+            "firstDerivative": 1.8783293731486722e-13,
+            "secondDerivative": 7.73060210548773e-13
+          }
+        },
+        {
+          "sigma": 0.75,
+          "reference": {
+            "zeta": {
+              "re": 0.6707180731355867,
+              "im": -0.6261866095424118
+            },
+            "firstDerivative": {
+              "re": 1.3523428018071784,
+              "im": 1.0607483307810903
+            },
+            "secondDerivative": {
+              "re": -3.919747021055481,
+              "im": -2.4278213577239582
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 1.71255275369607e-14,
+            "firstDerivative": 6.856038441675011e-14,
+            "secondDerivative": 2.7261797085506777e-13
+          }
+        },
+        {
+          "sigma": 1.0,
+          "reference": {
+            "zeta": {
+              "re": 0.9102082994214763,
+              "im": -0.4232209066451629
+            },
+            "firstDerivative": {
+              "re": 0.6444038380639483,
+              "im": 0.6095912115090949
+            },
+            "secondDerivative": {
+              "re": -1.964873128694555,
+              "im": -1.301312012002619
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 6.73059832257867e-15,
+            "firstDerivative": 2.590414653107921e-14,
+            "secondDerivative": 1.001369471348642e-13
+          }
+        }
+      ]
+    },
+    {
+      "t": 500.0,
+      "sampleCount": 5,
+      "mpmathReferenceSeconds": 0.14359920000424609,
+      "methods": {
+        "fixed128": {
+          "n": 128,
+          "batchSeconds": 0.0002730999840423465,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 3.6040319959773564e-06,
+              "maxScaledError": 3.5804225770266833e-07
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 1.748473182569495e-05,
+              "maxScaledError": 3.885637591319226e-07
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 8.482638278576629e-05,
+              "maxScaledError": 4.450401668556964e-07
+            }
+          }
+        },
+        "adaptive": {
+          "n": 157,
+          "batchSeconds": 0.00018350000027567148,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 1.80953357531503e-08,
+              "maxScaledError": 1.7976796194310072e-09
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 9.147993513698021e-08,
+              "maxScaledError": 2.032961548185293e-09
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 4.6247283538368035e-07,
+              "maxScaledError": 2.4263558231073853e-09
+            }
+          }
+        },
+        "doubled": {
+          "n": 314,
+          "batchSeconds": 0.0002050000475719571,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 2.079635203880691e-12,
+              "maxScaledError": 2.0660118567939312e-13
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 1.1727293106020717e-11,
+              "maxScaledError": 2.606160128244446e-13
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 6.72223663626354e-11,
+              "maxScaledError": 3.5268099569939423e-13
+            }
+          }
+        }
+      },
+      "adaptiveVsDoubled": {
+        "zeta": {
+          "maxAbsoluteError": 1.80949644825586e-08,
+          "maxScaledError": 1.7976427355854413e-09
+        },
+        "firstDerivative": {
+          "maxAbsoluteError": 9.147733482325013e-08,
+          "maxScaledError": 2.0329037613298993e-09
+        },
+        "secondDerivative": {
+          "maxAbsoluteError": 4.6245598816641183e-07,
+          "maxScaledError": 2.4262674344707504e-09
+        }
+      },
+      "samples": [
+        {
+          "sigma": 0.0,
+          "reference": {
+            "zeta": {
+              "re": -9.825372174733253,
+              "im": -2.1875136653148846
+            },
+            "firstDerivative": {
+              "re": 44.995244350230095,
+              "im": -0.5294974511169139
+            },
+            "secondDerivative": {
+              "re": -189.1941044179798,
+              "im": 23.139362980975783
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 1.80953357531503e-08,
+            "firstDerivative": 9.147993513698021e-08,
+            "secondDerivative": 4.6247283538368035e-07
+          }
+        },
+        {
+          "sigma": 0.25,
+          "reference": {
+            "zeta": {
+              "re": -2.8565321559102657,
+              "im": -1.902699758586289
+            },
+            "firstDerivative": {
+              "re": 15.80331031791155,
+              "im": 1.9499458261185332
+            },
+            "secondDerivative": {
+              "re": -65.7805995852185,
+              "im": 1.866259202513546
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 5.113381041895638e-09,
+            "firstDerivative": 2.5850321662470572e-08,
+            "secondDerivative": 1.306847043995697e-07
+          }
+        },
+        {
+          "sigma": 0.5,
+          "reference": {
+            "zeta": {
+              "re": -0.3962565072751466,
+              "im": -1.4181267413453709
+            },
+            "firstDerivative": {
+              "re": 5.627976831135779,
+              "im": 1.7730985750390067
+            },
+            "secondDerivative": {
+              "re": -23.023026837652885,
+              "im": -2.0071368223841026
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 1.4449460016752238e-09,
+            "firstDerivative": 7.30478703245857e-09,
+            "secondDerivative": 3.6928829080015564e-08
+          }
+        },
+        {
+          "sigma": 0.75,
+          "reference": {
+            "zeta": {
+              "re": 0.48771092621230616,
+              "im": -1.0405185297014443
+            },
+            "firstDerivative": {
+              "re": 2.052478053358652,
+              "im": 1.253484769153275
+            },
+            "secondDerivative": {
+              "re": -8.144687892840942,
+              "im": -1.916425334972922
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 4.083187120925887e-10,
+            "firstDerivative": 2.064190772463781e-09,
+            "secondDerivative": 1.0435372078193655e-08
+          }
+        },
+        {
+          "sigma": 1.0,
+          "reference": {
+            "zeta": {
+              "re": 0.8149671404471603,
+              "im": -0.7804440211173169
+            },
+            "firstDerivative": {
+              "re": 0.7786654859857536,
+              "im": 0.8538064615286564
+            },
+            "secondDerivative": {
+              "re": -2.9371898555733913,
+              "im": -1.2843153374358647
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 1.1538791550860971e-10,
+            "firstDerivative": 5.832991020732556e-10,
+            "secondDerivative": 2.9488338278725146e-09
+          }
+        }
+      ]
+    },
+    {
+      "t": 1000.0,
+      "sampleCount": 5,
+      "mpmathReferenceSeconds": 0.20083919999888167,
+      "methods": {
+        "fixed128": {
+          "n": 128,
+          "batchSeconds": 0.0002725999802350998,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 144.89345257744174,
+              "maxScaledError": 13.68359054247685
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 705.0939759740153,
+              "maxScaledError": 11.576501629335956
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 3431.6064000744573,
+              "maxScaledError": 11.71698618459178
+            }
+          }
+        },
+        "adaptive": {
+          "n": 282,
+          "batchSeconds": 0.00020150002092123032,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 2.8802112451978326e-07,
+              "maxScaledError": 2.423553962543122e-08
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 1.6249374540333577e-06,
+              "maxScaledError": 2.603439935130251e-08
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 9.167459272787057e-06,
+              "maxScaledError": 2.9345785798481328e-08
+            }
+          }
+        },
+        "doubled": {
+          "n": 564,
+          "batchSeconds": 0.0002595999976620078,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 7.768151405260852e-13,
+              "maxScaledError": 4.3809593630490163e-13
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 5.101716634995889e-12,
+              "maxScaledError": 3.5452201944425025e-13
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 6.333931467849358e-11,
+              "maxScaledError": 3.5279502571375173e-13
+            }
+          }
+        }
+      },
+      "adaptiveVsDoubled": {
+        "zeta": {
+          "maxAbsoluteError": 2.880218007938468e-07,
+          "maxScaledError": 2.4235596530516557e-08
+        },
+        "firstDerivative": {
+          "maxAbsoluteError": 1.6249358283801165e-06,
+          "maxScaledError": 2.6034373305433916e-08
+        },
+        "secondDerivative": {
+          "maxAbsoluteError": 9.167424699817727e-06,
+          "maxScaledError": 2.9345675127581316e-08
+        }
+      },
+      "samples": [
+        {
+          "sigma": 0.0,
+          "reference": {
+            "zeta": {
+              "re": -8.463090988518069,
+              "im": 8.343344856271342
+            },
+            "firstDerivative": {
+              "re": 49.53950958694078,
+              "im": -37.9667120201138
+            },
+            "secondDerivative": {
+              "re": -255.08255902444762,
+              "im": 180.3417641868309
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 2.880211245197832e-07,
+            "firstDerivative": 1.6249374540333577e-06,
+            "secondDerivative": 9.167459272787057e-06
+          }
+        },
+        {
+          "sigma": 0.25,
+          "reference": {
+            "zeta": {
+              "re": -1.514954795718215,
+              "im": 2.747119454809295
+            },
+            "firstDerivative": {
+              "re": 13.517188128323099,
+              "im": -11.950529557482156
+            },
+            "secondDerivative": {
+              "re": -71.02031334731475,
+              "im": 53.56446080857368
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 7.028905668569631e-08,
+            "firstDerivative": 3.9655194440163205e-07,
+            "secondDerivative": 2.2372387595671e-06
+          }
+        },
+        {
+          "sigma": 0.5,
+          "reference": {
+            "zeta": {
+              "re": 0.35633436719439604,
+              "im": 0.9319978312329936
+            },
+            "firstDerivative": {
+              "re": 3.5468396144336456,
+              "im": -4.063991586646596
+            },
+            "secondDerivative": {
+              "re": -19.43077136287646,
+              "im": 16.816173213266982
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 1.715342617850605e-08,
+            "firstDerivative": 9.677506391558923e-08,
+            "secondDerivative": 5.459789825740692e-07
+          }
+        },
+        {
+          "sigma": 0.75,
+          "reference": {
+            "zeta": {
+              "re": 0.8337131300031521,
+              "im": 0.2916234246335925
+            },
+            "firstDerivative": {
+              "re": 0.8527243376602756,
+              "im": -1.5106866686395308
+            },
+            "secondDerivative": {
+              "re": -5.120047928113341,
+              "im": 5.720641413077564
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 4.1861407412934406e-09,
+            "firstDerivative": 2.3617079396965638e-08,
+            "secondDerivative": 1.3324146364233315e-07
+          }
+        },
+        {
+          "sigma": 1.0,
+          "reference": {
+            "zeta": {
+              "re": 0.9409368682927534,
+              "im": 0.0452266520720951
+            },
+            "firstDerivative": {
+              "re": 0.1625574712336421,
+              "im": -0.6061160543292414
+            },
+            "secondDerivative": {
+              "re": -1.2341712139174457,
+              "im": 2.15177323177381
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 1.0215953196589856e-09,
+            "firstDerivative": 5.763514304879473e-09,
+            "secondDerivative": 3.2516366803709855e-08
+          }
+        }
+      ]
+    },
+    {
+      "t": 10000.0,
+      "sampleCount": 5,
+      "mpmathReferenceSeconds": 1.0256855000043288,
+      "methods": {
+        "fixed128": {
+          "n": 128,
+          "batchSeconds": 0.00027810002211481333,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 4.8051868991037285e+24,
+              "maxScaledError": 4.2472307782664256e+23
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 2.331490275812973e+25,
+              "maxScaledError": 3.467360627927973e+23
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 1.1312456879128236e+26,
+              "maxScaledError": 3.653592594738106e+23
+            }
+          }
+        },
+        "adaptive": {
+          "n": 2532,
+          "batchSeconds": 0.000781599956098944,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 4.787280100169893e-06,
+              "maxScaledError": 1.679499844327384e-07
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 3.7516781724687916e-05,
+              "maxScaledError": 1.5404704892432867e-07
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 0.000294010460354067,
+              "maxScaledError": 1.5732524348853403e-07
+            }
+          }
+        },
+        "doubled": {
+          "n": 5064,
+          "batchSeconds": 0.000810900004580617,
+          "errors": {
+            "zeta": {
+              "maxAbsoluteError": 4.564786318108268e-10,
+              "maxScaledError": 1.9647637233581844e-11
+            },
+            "firstDerivative": {
+              "maxAbsoluteError": 3.3204304619500695e-09,
+              "maxScaledError": 1.6097827152885438e-11
+            },
+            "secondDerivative": {
+              "maxAbsoluteError": 2.4931237454304023e-08,
+              "maxScaledError": 1.4238283892727307e-11
+            }
+          }
+        }
+      },
+      "adaptiveVsDoubled": {
+        "zeta": {
+          "maxAbsoluteError": 4.787326840375925e-06,
+          "maxScaledError": 1.679508785857116e-07
+        },
+        "firstDerivative": {
+          "maxAbsoluteError": 3.751716327255276e-05,
+          "maxScaledError": 1.540486155920759e-07
+        },
+        "secondDerivative": {
+          "maxAbsoluteError": 0.0002940132470988394,
+          "maxScaledError": 1.5732673467796507e-07
+        }
+      },
+      "samples": [
+        {
+          "sigma": 0.0,
+          "reference": {
+            "zeta": {
+              "re": 14.306224558321446,
+              "im": 27.18302580823117
+            },
+            "firstDerivative": {
+              "re": -147.2025057967243,
+              "im": -194.01976867081356
+            },
+            "secondDerivative": {
+              "re": 1311.804046573684,
+              "im": 1331.0178125513726
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 4.787280100169893e-06,
+            "firstDerivative": 3.7516781724687916e-05,
+            "secondDerivative": 0.000294010460354067
+          }
+        },
+        {
+          "sigma": 0.25,
+          "reference": {
+            "zeta": {
+              "re": 0.17285904630794194,
+              "im": 4.014602039097371
+            },
+            "firstDerivative": {
+              "re": -11.384381061176912,
+              "im": -34.63320334831553
+            },
+            "secondDerivative": {
+              "re": 147.2290873127811,
+              "im": 241.402064125189
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 6.748770773580121e-07,
+            "firstDerivative": 5.288826908368539e-06,
+            "secondDerivative": 4.144727097978549e-05
+          }
+        },
+        {
+          "sigma": 0.5,
+          "reference": {
+            "zeta": {
+              "re": -0.33937380263883443,
+              "im": -0.03709150597320603
+            },
+            "firstDerivative": {
+              "re": 1.8820941914214186,
+              "im": -5.637459018898369
+            },
+            "secondDerivative": {
+              "re": 7.588231980548502,
+              "im": 43.90781741095662
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 9.5141237474653e-08,
+            "firstDerivative": 7.455831471386436e-07,
+            "secondDerivative": 5.842919097385801e-06
+          }
+        },
+        {
+          "sigma": 0.75,
+          "reference": {
+            "zeta": {
+              "re": 0.16401904470520565,
+              "im": -0.6146875296582803
+            },
+            "firstDerivative": {
+              "re": 1.7350907532215056,
+              "im": -0.4326848077370461
+            },
+            "secondDerivative": {
+              "re": -3.483118118123508,
+              "im": 7.508223285121053
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 1.3413469580939552e-08,
+            "firstDerivative": 1.0510987878704983e-07,
+            "secondDerivative": 8.236980824636826e-07
+          }
+        },
+        {
+          "sigma": 1.0,
+          "reference": {
+            "zeta": {
+              "re": 0.49732792297163086,
+              "im": -0.587823824319401
+            },
+            "firstDerivative": {
+              "re": 0.9867778959819128,
+              "im": 0.38228324625107407
+            },
+            "secondDerivative": {
+              "re": -2.26799794951531,
+              "im": 0.8411498060237845
+            }
+          },
+          "adaptiveAbsoluteErrors": {
+            "zeta": 1.89152214841977e-09,
+            "firstDerivative": 1.481918458794211e-08,
+            "secondDerivative": 1.1612369212902939e-07
+          }
+        }
+      ]
+    }
+  ],
+  "higherReferenceZeros": [
+    {
+      "index": 100,
+      "heightDecimal": "236.5242296658162058024755079556629786895294952121892",
+      "floatInput": {
+        "re": 0.5,
+        "im": 236.5242296658162
+      },
+      "n": 256,
+      "baseN": 128,
+      "highPrecisionRootResidual": "4.73003391067e-49",
+      "floatInputReferenceResidual": 4.97620380686359e-14,
+      "adaptiveRootResidual": 1.447454211110981e-13,
+      "baseNRootResidual": 1.1203191842275195e-13,
+      "evaluationNote": "Root neighborhoods use twice the candidate adaptive N; compare baseNRootResidual.",
+      "rootDerivativeMagnitude": 3.995024594193872,
+      "nearbySigmaSamples": [
+        {
+          "sigma": 0.49,
+          "t": 236.5242296658162,
+          "absZeta": 0.040684043115003295,
+          "referenceAbsZeta": 0.04068404311503641,
+          "absoluteError": 2.0058658176636717e-13
+        },
+        {
+          "sigma": 0.5,
+          "t": 236.5242296658162,
+          "absZeta": 1.447454211110981e-13,
+          "referenceAbsZeta": 4.97620380686359e-14,
+          "absoluteError": 1.935313198599857e-13
+        },
+        {
+          "sigma": 0.51,
+          "t": 236.5242296658162,
+          "absZeta": 0.03923441228412685,
+          "referenceAbsZeta": 0.039234412284093724,
+          "absoluteError": 1.8594339927347055e-13
+        }
+      ],
+      "seconds": 0.13860140001634136
+    },
+    {
+      "index": 1000,
+      "heightDecimal": "1419.422480945995686465989038079916819232100601064167",
+      "floatInput": {
+        "re": 0.5,
+        "im": 1419.4224809459956
+      },
+      "n": 774,
+      "baseN": 387,
+      "highPrecisionRootResidual": "2.72687700869e-48",
+      "floatInputReferenceResidual": 1.5593344346526404e-13,
+      "adaptiveRootResidual": 4.297245681021719e-13,
+      "baseNRootResidual": 3.5143303380986056e-08,
+      "evaluationNote": "Root neighborhoods use twice the candidate adaptive N; compare baseNRootResidual.",
+      "rootDerivativeMagnitude": 2.784406256489678,
+      "nearbySigmaSamples": [
+        {
+          "sigma": 0.49,
+          "t": 1419.4224809459956,
+          "absZeta": 0.028614525344110447,
+          "referenceAbsZeta": 0.028614525344572234,
+          "absoluteError": 4.641717012268961e-13
+        },
+        {
+          "sigma": 0.5,
+          "t": 1419.4224809459956,
+          "absZeta": 4.297245681021719e-13,
+          "referenceAbsZeta": 1.5593344346526404e-13,
+          "absoluteError": 4.218898538279664e-13
+        },
+        {
+          "sigma": 0.51,
+          "t": 1419.4224809459956,
+          "absZeta": 0.027104863732909715,
+          "referenceAbsZeta": 0.02710486373253251,
+          "absoluteError": 3.8263527349011177e-13
+        }
+      ],
+      "seconds": 0.2983612999669276
+    }
+  ],
+  "finiteDifferenceGradientChecks": [
+    {
+      "sigma": 0.5,
+      "t": 101.0,
+      "steps": [
+        {
+          "step": 0.01,
+          "dsigmaError": 0.00019464174069087136,
+          "dtError": 0.0003566664742964407,
+          "gradientMagnitudeError": 0.00018284299906831344
+        },
+        {
+          "step": 0.001,
+          "dsigmaError": 1.946351499484734e-06,
+          "dtError": 3.5667972414423388e-06,
+          "gradientMagnitudeError": 1.8287706446834957e-06
+        }
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 500.0,
+      "steps": [
+        {
+          "step": 0.01,
+          "dsigmaError": 5.868995815782444e-05,
+          "dtError": 0.0016044615079297215,
+          "gradientMagnitudeError": 0.0015479313275717978
+        },
+        {
+          "step": 0.001,
+          "dsigmaError": 5.866063447349912e-07,
+          "dtError": 1.6046036619511956e-05,
+          "gradientMagnitudeError": 1.5480733387702145e-05
+        }
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 1000.0,
+      "steps": [
+        {
+          "step": 0.01,
+          "dsigmaError": 0.0012586052688781718,
+          "dtError": 0.0016967804675893938,
+          "gradientMagnitudeError": 0.00016704040990376178
+        },
+        {
+          "step": 0.001,
+          "dsigmaError": 1.2584578184561703e-05,
+          "dtError": 1.696999682756317e-05,
+          "gradientMagnitudeError": 1.6770265548859636e-06
+        }
+      ]
+    },
+    {
+      "sigma": 0.5,
+      "t": 10000.0,
+      "steps": [
+        {
+          "step": 0.01,
+          "dsigmaError": 0.005023976014891819,
+          "dtError": 0.00230645160201655,
+          "gradientMagnitudeError": 0.005495836892850997
+        },
+        {
+          "step": 0.001,
+          "dsigmaError": 5.0228378407926536e-05,
+          "dtError": 2.3075001744006905e-05,
+          "gradientMagnitudeError": 5.495059715572182e-05
+        }
+      ]
+    }
+  ],
+  "hashes": {
+    "script": "81ec3c391b2aa630d6a1239c7b6ceabcb4a56223950886d514a2b650dac21df4",
+    "producer": "f6588ccd9508c429222a7dd6c642c0a6c12b21fb18e9af8b8411c4c07c2d562d",
+    "originalData": {
+      "research/zeta-surface/surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+      "research/zeta-surface/surface.npz": "4a340eb429bd39092e773420624d40a0308abe5b72ab139d489be15b3d0a8a50",
+      "research/zeta-surface/output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0",
+      "research/zeta-surface/output-validation.json": "61a4c7c591662d2030fdd99f5682cda2cd6b5bf2a3bb4f9dd5c68460cdb89ca7"
+    }
+  },
+  "elapsedSeconds": 2.7860063000116497,
+  "limits": [
+    "Empirical accuracy only; no outward-rounded interval arithmetic or mathematical remainder bound.",
+    "Sparse probes do not establish accuracy between points, completeness of zeros, or mesh fidelity.",
+    "The N rule is a tested heuristic for these points, not an all-height error guarantee.",
+    "Timings are single local runs, not benchmark medians or a general speed guarantee.",
+    "Reference-root checks start with known mpmath roots and are validation, not independent discovery.",
+    "Fixed color range may saturate at greater height; sampling, color normalization and evaluation precision need separate reassessment.",
+    "Radial asinh compression changes distances and curvature, so geometry in compressed coordinates must be identified as such."
+  ]
+}

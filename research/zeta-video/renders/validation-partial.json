@@ -1,0 +1,24 @@
+{
+  "traceId": "graph.riemann.video.animation.validation",
+  "chapters": [
+    {
+      "id": "10_outro",
+      "duration": 46.958333333333336,
+      "frames": 1127,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 24.0,
+      "sha256": "5c078d38cbedeedc8c93400bbb2fcede0868b5383833212a520e1db1dc356ed1",
+      "fullDecode": "passed"
+    }
+  ],
+  "sourceHashes": {
+    "zeta-video\\render.py": "f2cad66ee928f2592f0af21e668175990366c58c2450e0a9da0799cce51a0d81",
+    "zeta-video\\script.json": "20a53cab1c58ec762cfdb91c196d4df73561e3bfa6321aa254d661bb5c29aaa5",
+    "zeta-video\\math\\scale-check.json": "30d52a0807efcb6beff9cabe0daa1804894db6c437340401da0bf6a877247589",
+    "zeta-surface\\surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "zeta-surface\\output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+  }
+}

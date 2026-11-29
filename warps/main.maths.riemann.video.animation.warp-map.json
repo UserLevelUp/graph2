@@ -1,0 +1,35 @@
+{
+  "bubble_uuid": "01a227bd-4de2-73c6-8cdc-3fdb11db5f08",
+  "current_slice": "slice-0",
+  "goal": "Build and review readable data-driven scenes explaining zeta geometry and continuous slope colorization",
+  "intelligence_baseline": "host-current",
+  "invariants": [],
+  "required_slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.video.animation.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a227bd-4de2-7dab-b79e-adab13d26e17"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.video.animation.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a227bd-4de2-72c2-8bde-043a4d06a87b"
+    }
+  ],
+  "schema": "warp-bubble-map-v1",
+  "warp_id": "main.maths.riemann.video.animation"
+}

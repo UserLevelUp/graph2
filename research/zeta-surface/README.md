@@ -5,12 +5,18 @@ consumer: graph.riemann.surface.viewer
 -->
 # Graph2: zeta geometry and the filled critical strip
 
-Open **Zeta 3D surface** in Graph2, or open `zeta-surface.html` directly in a
-WebGL-capable browser. The HTML contains its data and Plotly runtime and works
-offline. It makes no server calls to calculate zeta. The Windows application
-opens this browser lab; it does not substitute a 2D native drawing.
+Open **Zeta 3D surface** in Graph2. The lab stays inside the Windows application
+using an embedded WinForms WebView2 control. The packaged HTML contains its data
+and Plotly runtime and works offline; it makes no server calls to calculate
+zeta. **Zeta video tour** opens direct presets and evidence in the same native
+host. See [the current guide](guided-video-help.html) for the actual-output mode,
+zero checks, prime comparison and resolution differences from the video.
 
-The default view wraps the **whole input strip** into a filled twisting ribbon.
+The current default is the actual output surface `(Re ζ, t, Im ζ)`, with optional
+zero-preserving radial asinh compression. A linked input plane retains σ. The
+following prescribed-strip mode is an earlier view, preserved in the selector.
+
+The prescribed-strip view wraps the **whole input strip** into a filled twisting ribbon.
 Write `u = sigma - 1/2`, `R = t/20`, and `phi = 2*pi*(t-1)/10`. Its coordinates are
 `(X,Y,Z) = (2*R*u*cos(phi), t, 2*R*u*sin(phi))`. All 51 sigma columns are used.
 The colored input plane defaults to the original `x=sigma` coordinate, with

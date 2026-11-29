@@ -1,0 +1,45 @@
+Explore the Riemann zeta function as actual computed 3D output geometry, with derivative-magnitude color, zero checks, and a classical connection to prime powers. Mark Noon guided this Graph2 experiment.
+
+For sigma in [0,1], t in [1,101], we plot (Re zeta(s), t, Im zeta(s)). Elementary identities explain why the output axis detects zeros and why |gradient Im zeta| = |zeta prime|. Radial asinh compression preserves phase and zeros but changes distances and curvature. Finite numerical checks are not an exhaustive interval certificate. The finite zero sum approximates weighted prime powers; it is not an instant primality test.
+
+An additional Julia check covered all 102,051 grid values (maximum discrepancy about 7.07e-11), 55 derivative points (within 5.01e-11), and 29 zero residuals (at most 5.89e-14). Differences include the grid's 10-decimal export rounding. These finite binary64 checks are not interval certificates. Evidence: math/julia/main.maths.riemann.video.julia.results.json.
+
+The November 2026 external formal-proof update is attributed to its sources below. We did not rebuild that proof locally. This project claims reproducible integration and educational value, not a new theorem or invention of phase plots, 3D zeta graphs, or the explicit formula.
+
+CHAPTERS
+00:00 Zeta in color and 3D
+00:38 How people have pictured zeta
+01:43 Why the surface looks like ribbons
+02:32 Colors measure local sensitivity
+03:22 What an axis crossing really means
+04:16 Change the scale, preserve the zeros
+04:57 Separate identities, computation, and proof
+05:57 Zeros contribute waves, not prime labels
+06:55 What carries to higher heights?
+07:48 An instrument for asking better questions
+08:42 Explore the same views in Graph2
+
+PROJECT & REPRODUCIBILITY
+https://github.com/UserLevelUp/graph2
+Branch: graph/zeta-spiral-versions-20261129
+Video source, numerical evidence, caption file, media hashes and sources: research/zeta-video/
+
+SOURCES & PRIOR WORK
+Alpoge announcement: https://alpo.ge/remark.pdf
+Lean/Mathlib certification: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+Independent verification and scope (MIT): https://math.mit.edu/~drew/grh/
+Wegert, phase plots (2010): https://arxiv.org/abs/1007.2295
+Stopple, zeta visualizations: https://web.math.ucsb.edu/~stopple/zeta.html
+NIST, graphics: https://dlmf.nist.gov/25.3
+NIST, prime distribution: https://dlmf.nist.gov/25.16
+Belovas & Sabaliauskas, 3D visualization (2020): https://journals.sagepub.com/doi/10.15388/20-INFOR434
+Montgomery & Vaughan, explicit formula: https://personal.science.psu.edu/rcv4/personal/Publications/MNTI/16.0_pp_397_418_Explicit_formulae.pdf
+
+CREDITS & AI DISCLOSURE
+Mark Noon: human direction and co-creation; independent researcher.
+Codex assisted implementation, analysis, writing and production. Gemini Hydrogen through Antigravity reviewed the educational outline, script and selected stills. Runway produced the marked artistic introduction and generated illustrative scenes. Licensed illustrative footage is credited on screen. These scenes are not archival footage or mathematical evidence. Narration: Eleven v4, Leslie, through Runway. Voice only, without music.
+
+The scientific scenes use recorded numerical data. The source package records finite test limits, AI assistance and exact media hashes so others can reproduce and challenge the interpretation.
+
+Stock: stokkete / Adobe Stock; asset 378028503; Enhanced. Raw stock is not redistributed.
+Stock: seventyfourimages / Envato; asset 1f7eff1f-19ab-40d8-865c-8560424073ec; Automatically licensed; license list dated 2026-11-29. Raw stock is not redistributed.

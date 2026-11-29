@@ -1,0 +1,41 @@
+{
+  "traceId": "graph.riemann.video.app.embedded.package",
+  "passed": true,
+  "executable": "C:\\src\\graph2\\.artifacts\\zeta-video-app-embedded\\Graph2.exe",
+  "buildVersion": "1.2.0+950837317bb4b6d3e51806850a5ada1faa046f62",
+  "sha256": {
+    "Graph2.exe": "f1810f496cf9450967586e28eefc62b2c1978d7088c01541f7bb886d60a9dff6",
+    "Graph2.dll": "b315874426712dbdf9de045d3da5b20b314b8af6367fa4550e4fd8c7d7ababa9",
+    "Microsoft.Web.WebView2.Core.dll": "43319abb99f77a74cc7e05c987e8e3dc9029bfd95bb2bbb9eef61c4976998313",
+    "Microsoft.Web.WebView2.WinForms.dll": "8419329e63a8f20c3ebd7acb45895779d252c06c47a325eb5d21a00c78441fb5"
+  },
+  "files": [
+    {
+      "source": "research/zeta-surface/zeta-surface.html",
+      "packaged": "research/zeta-surface/zeta-surface.html",
+      "sha256": "772b02a7eab1839d889b3dce6b187a26bc040cef9ca0326ef482ec753f4f28d6",
+      "matchesSource": true
+    },
+    {
+      "source": "research/zeta-surface/guided-video-help.html",
+      "packaged": "research/zeta-surface/guided-video-help.html",
+      "sha256": "bb207f0544ffe956f2d9083fb4cbdb50b0f3faa61d0cd818f16fcf7f392d2cc0",
+      "matchesSource": true
+    },
+    {
+      "source": "windows-app/zeta-video-link.json",
+      "packaged": "zeta-video-link.json",
+      "sha256": "dd33ffdc018a971f92beb884496c05bbab5d1efefed481ef75714c64acd71642",
+      "matchesSource": true
+    }
+  ],
+  "originalDataUnchanged": true,
+  "runtimeReport": "main.app.windows.zeta.embedded.runtime.final.json",
+  "nativeRootObservation": {
+    "window": "Graph2 \u00b7 Zeta 3D surface rendered native toolbar and embedded actual WebGL graph",
+    "screenshot": "embedded-window.png",
+    "nativeInput": "CUA input did not change state; do not claim successful manual/native button activation. Runtime preset checks independently passed."
+  },
+  "rootAcceptance": "Separate coordinator responsibility",
+  "finalVideoLink": null
+}

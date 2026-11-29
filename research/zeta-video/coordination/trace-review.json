@@ -1,0 +1,387 @@
+{
+  "artifacts": [],
+  "coverage": {
+    "bytes_read": 180860,
+    "complete": true,
+    "entries": 576,
+    "files_read": 52,
+    "max_bytes": 33554432,
+    "max_entries": 50000,
+    "omissions": {}
+  },
+  "declarations": [
+    {
+      "id": "graph.riemann.video.production.reproduction",
+      "role": "defines",
+      "span": {
+        "end_column": 53,
+        "line": 2,
+        "path": "research/zeta-video/README.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.math.audit",
+      "role": "consumer",
+      "span": {
+        "end_column": 41,
+        "line": 4,
+        "path": "research/zeta-video/README.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.animation",
+      "role": "consumer",
+      "span": {
+        "end_column": 40,
+        "line": 5,
+        "path": "research/zeta-video/README.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.app.embedded.runtime",
+      "role": "consumer",
+      "span": {
+        "end_column": 51,
+        "line": 6,
+        "path": "research/zeta-video/README.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.visual_review",
+      "role": "publish",
+      "span": {
+        "end_column": 54,
+        "line": 7,
+        "path": "research/zeta-video/README.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.coordination",
+      "role": "defines",
+      "span": {
+        "end_column": 42,
+        "line": 2,
+        "path": "research/zeta-video/coordination/graph.riemann.video.coordination.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.coordination.handoff",
+      "role": "defines",
+      "span": {
+        "end_column": 50,
+        "line": 2,
+        "path": "research/zeta-video/coordination/handoff.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.math.carbon",
+      "role": "consumer",
+      "span": {
+        "end_column": 42,
+        "line": 3,
+        "path": "research/zeta-video/coordination/handoff.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.animation.hydrogen",
+      "role": "consumer",
+      "span": {
+        "end_column": 49,
+        "line": 4,
+        "path": "research/zeta-video/coordination/handoff.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.app",
+      "role": "consumer",
+      "span": {
+        "end_column": 34,
+        "line": 5,
+        "path": "research/zeta-video/coordination/handoff.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.animation",
+      "role": "defines",
+      "span": {
+        "end_column": 39,
+        "line": 2,
+        "path": "warps/main.maths.riemann.video.animation.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.animation.hydrogen",
+      "role": "consumer",
+      "span": {
+        "end_column": 49,
+        "line": 3,
+        "path": "warps/main.maths.riemann.video.animation.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.script",
+      "role": "consumer",
+      "span": {
+        "end_column": 48,
+        "line": 4,
+        "path": "warps/main.maths.riemann.video.animation.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.app.coordination",
+      "role": "defines",
+      "span": {
+        "end_column": 46,
+        "line": 2,
+        "path": "warps/main.maths.riemann.video.app.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.app",
+      "role": "consumer",
+      "span": {
+        "end_column": 34,
+        "line": 3,
+        "path": "warps/main.maths.riemann.video.app.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.math",
+      "role": "defines",
+      "span": {
+        "end_column": 34,
+        "line": 2,
+        "path": "warps/main.maths.riemann.video.math.complete.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.math.audit",
+      "role": "consumer",
+      "span": {
+        "end_column": 41,
+        "line": 3,
+        "path": "warps/main.maths.riemann.video.math.complete.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.math.carbon",
+      "role": "consumer",
+      "span": {
+        "end_column": 42,
+        "line": 4,
+        "path": "warps/main.maths.riemann.video.math.complete.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.math.julia",
+      "role": "consumer",
+      "span": {
+        "end_column": 41,
+        "line": 5,
+        "path": "warps/main.maths.riemann.video.math.complete.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.math.scale",
+      "role": "consumer",
+      "span": {
+        "end_column": 41,
+        "line": 6,
+        "path": "warps/main.maths.riemann.video.math.complete.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.math.acceptance",
+      "role": "publish",
+      "span": {
+        "end_column": 45,
+        "line": 7,
+        "path": "warps/main.maths.riemann.video.math.complete.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.assembly",
+      "role": "defines",
+      "span": {
+        "end_column": 49,
+        "line": 2,
+        "path": "warps/main.maths.riemann.video.production.assembly.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.script",
+      "role": "consumer",
+      "span": {
+        "end_column": 48,
+        "line": 3,
+        "path": "warps/main.maths.riemann.video.production.assembly.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.animation",
+      "role": "consumer",
+      "span": {
+        "end_column": 40,
+        "line": 4,
+        "path": "warps/main.maths.riemann.video.production.assembly.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.app",
+      "role": "consumer",
+      "span": {
+        "end_column": 34,
+        "line": 5,
+        "path": "warps/main.maths.riemann.video.production.assembly.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.captions",
+      "role": "defines",
+      "span": {
+        "end_column": 49,
+        "line": 2,
+        "path": "warps/main.maths.riemann.video.production.captions.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.script",
+      "role": "consumer",
+      "span": {
+        "end_column": 48,
+        "line": 3,
+        "path": "warps/main.maths.riemann.video.production.captions.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.audio",
+      "role": "consumer",
+      "span": {
+        "end_column": 47,
+        "line": 4,
+        "path": "warps/main.maths.riemann.video.production.captions.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production",
+      "role": "defines",
+      "span": {
+        "end_column": 40,
+        "line": 2,
+        "path": "warps/main.maths.riemann.video.production.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.math",
+      "role": "consumer",
+      "span": {
+        "end_column": 35,
+        "line": 3,
+        "path": "warps/main.maths.riemann.video.production.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.animation",
+      "role": "consumer",
+      "span": {
+        "end_column": 40,
+        "line": 4,
+        "path": "warps/main.maths.riemann.video.production.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.app",
+      "role": "consumer",
+      "span": {
+        "end_column": 34,
+        "line": 5,
+        "path": "warps/main.maths.riemann.video.production.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.media",
+      "role": "defines",
+      "span": {
+        "end_column": 46,
+        "line": 2,
+        "path": "warps/main.maths.riemann.video.production.media.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.assembly",
+      "role": "consumer",
+      "span": {
+        "end_column": 50,
+        "line": 3,
+        "path": "warps/main.maths.riemann.video.production.media.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.captions",
+      "role": "consumer",
+      "span": {
+        "end_column": 50,
+        "line": 4,
+        "path": "warps/main.maths.riemann.video.production.media.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.publish",
+      "role": "defines",
+      "span": {
+        "end_column": 48,
+        "line": 2,
+        "path": "warps/main.maths.riemann.video.production.publish.current.md",
+        "start_column": 1
+      }
+    },
+    {
+      "id": "graph.riemann.video.production.media",
+      "role": "consumer",
+      "span": {
+        "end_column": 47,
+        "line": 3,
+        "path": "warps/main.maths.riemann.video.production.publish.current.md",
+        "start_column": 1
+      }
+    }
+  ],
+  "diagnostics": [],
+  "pins": [],
+  "schema": "recur-trace-id-declarations-v1"
+}

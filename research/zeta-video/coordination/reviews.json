@@ -1,0 +1,63 @@
+{
+  "trace_id": "graph.riemann.video.coordination.handoff",
+  "recorded_at": "2026-11-29T14:46:31.7836501Z",
+  "host": "Antigravity CLI agy 1.5.14",
+  "reviewed_script": "research/zeta-video/coordination/script-review-input.json",
+  "reviewed_script_sha256": "2cf63ead2213ed6f8cb5f3bbcf0030d2888e61966b3be2ff48b2c15ceaaf6467",
+  "runs": [
+    {
+      "worker": "carbon",
+      "model": "gemini-4-carbon-medium",
+      "run_id": "20261129T143858Z-4afcd780",
+      "state": "review_incomplete",
+      "exit_code": 3,
+      "elapsed_seconds": 174.08,
+      "report": "research/zeta-video/coordination/carbon/20261129T143858Z-4afcd780/review.md",
+      "report_bytes": 0,
+      "report_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "worker_verdict": null,
+      "acceptance_claimed": false
+    },
+    {
+      "worker": "carbon",
+      "model": "gemini-4-carbon-medium",
+      "run_id": "20261129T144245Z-ab5168a1",
+      "state": "review_incomplete",
+      "exit_code": 3,
+      "elapsed_seconds": 174.07,
+      "report": "research/zeta-video/coordination/carbon/20261129T144245Z-ab5168a1/review.md",
+      "report_bytes": 0,
+      "report_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "worker_verdict": null,
+      "acceptance_claimed": false
+    },
+    {
+      "worker": "hydrogen",
+      "model": "gemini-4-hydrogen-medium",
+      "run_id": "20261129T143908Z-917d2ffd",
+      "state": "review_returned",
+      "exit_code": 0,
+      "elapsed_seconds": 48.03,
+      "report": "research/zeta-video/coordination/hydrogen/20261129T143908Z-917d2ffd/review.md",
+      "report_bytes": 12047,
+      "report_sha256": "bb6a0b1bd43870a2f583e70d88fb067fd2d492f3991944ed05f73bfaa1d8a12b",
+      "worker_verdict": "READY_WITH_LIMITATIONS",
+      "acceptance_claimed": false
+    },
+    {
+      "worker": "hydrogen",
+      "model": "gemini-4-hydrogen-medium",
+      "run_id": "20261129T144223Z-d0721ec0",
+      "state": "review_returned",
+      "exit_code": 0,
+      "elapsed_seconds": 38.04,
+      "report": "research/zeta-video/coordination/hydrogen/20261129T144223Z-d0721ec0/review.md",
+      "report_bytes": 4906,
+      "report_sha256": "0624aaca5484681ff4d7f9c10f4f8c1263aa05da3ddda1e419c052962ba9b2ae",
+      "worker_verdict": "READY_WITH_LIMITATIONS",
+      "acceptance_claimed": false
+    }
+  ],
+  "final_gates": "Open: mathematical review, final media, Windows app, publication",
+  "carbon_failure": "Two bounded host timeouts, retryable=false; no scientific review returned."
+}

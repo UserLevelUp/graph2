@@ -1,0 +1,44 @@
+{
+  "traceId": "graph.riemann.video.app.package",
+  "passed": true,
+  "executable": "C:\\src\\graph2\\.artifacts\\zeta-video-app\\Graph2.exe",
+  "executableSha256": "e1abbba01fab5e9d5961b239455a87e207731d725c1da642c49577f760c87b20",
+  "assemblySha256": "2dd7f63759f4cf3671b4ec65532f588d0f38008c3680d86695ca2aa603dadda3",
+  "buildVersion": "1.1.0+950837317bb4b6d3e51806850a5ada1faa046f62",
+  "packagedFiles": [
+    {
+      "source": "research/zeta-surface/zeta-surface.html",
+      "packaged": "C:\\src\\graph2\\.artifacts\\zeta-video-app\\research\\zeta-surface\\zeta-surface.html",
+      "sha256": "772b02a7eab1839d889b3dce6b187a26bc040cef9ca0326ef482ec753f4f28d6",
+      "matchesSource": true
+    },
+    {
+      "source": "research/zeta-surface/guided-video-help.html",
+      "packaged": "C:\\src\\graph2\\.artifacts\\zeta-video-app\\research\\zeta-surface\\guided-video-help.html",
+      "sha256": "5905f2b8662d298dc3cddccdd3bd18b2ab00a22c3eb2af15253b979896458a0b",
+      "matchesSource": true
+    },
+    {
+      "source": "windows-app/zeta-video-link.json",
+      "packaged": "C:\\src\\graph2\\.artifacts\\zeta-video-app\\zeta-video-link.json",
+      "sha256": "dd33ffdc018a971f92beb884496c05bbab5d1efefed481ef75714c64acd71642",
+      "matchesSource": true
+    }
+  ],
+  "originalData": {
+    "surface-data.json": {
+      "sha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+      "unchanged": true
+    },
+    "output-data.json": {
+      "sha256": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0",
+      "unchanged": true
+    },
+    "surface.npz": {
+      "sha256": "4a340eb429bd39092e773420624d40a0308abe5b72ab139d489be15b3d0a8a50",
+      "unchanged": true
+    }
+  },
+  "nativeBrowserQa": "Pending root agent UI verification; no claim here of a completed UI check.",
+  "releaseConfig": "windows-app/zeta-video-link.json; watch disabled until verified final URL is set."
+}

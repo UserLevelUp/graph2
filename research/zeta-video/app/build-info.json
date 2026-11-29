@@ -1,0 +1,30 @@
+{
+  "traceId": "graph.riemann.video.app.verification",
+  "buildVersion": "1.1.0\u002B950837317bb4b6d3e51806850a5ada1faa046f62",
+  "html": "C:\\src\\graph2\\.artifacts\\zeta-video-app\\research\\zeta-surface\\zeta-surface.html",
+  "htmlExists": true,
+  "videoConfig": "C:\\src\\graph2\\.artifacts\\zeta-video-app\\zeta-video-link.json",
+  "videoUrl": null,
+  "presets": [
+    {
+      "preset": "output",
+      "url": "file:///C:/src/graph2/.artifacts/zeta-video-app/research/zeta-surface/zeta-surface.html#tour=output"
+    },
+    {
+      "preset": "raw",
+      "url": "file:///C:/src/graph2/.artifacts/zeta-video-app/research/zeta-surface/zeta-surface.html#tour=raw"
+    },
+    {
+      "preset": "zeros",
+      "url": "file:///C:/src/graph2/.artifacts/zeta-video-app/research/zeta-surface/zeta-surface.html#tour=zeros"
+    },
+    {
+      "preset": "primes",
+      "url": "file:///C:/src/graph2/.artifacts/zeta-video-app/research/zeta-surface/zeta-surface.html#tour=primes"
+    },
+    {
+      "preset": "evidence",
+      "url": "file:///C:/src/graph2/.artifacts/zeta-video-app/research/zeta-surface/zeta-surface.html#tour=evidence"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+[
+  {
+    "path": "research/zeta-surface/zeta-browser-proof.jpg",
+    "object": "9da09b124c61f73ec657340ffe287626bff7aaa4"
+  },
+  {
+    "path": "research/zeta-surface/zeta-camera-overview.png",
+    "object": "d3fa9888480682a71774b4b705322ace3d8225a7"
+  },
+  {
+    "path": "research/zeta-surface/zeta-color-gray.png",
+    "object": "dc204c88affa83a1f51b168883dc891af8e5e2de"
+  },
+  {
+    "path": "research/zeta-surface/zeta-color-hue.png",
+    "object": "d1809042c18d8ab855ca824fe4720ef89f0315e9"
+  },
+  {
+    "path": "research/zeta-surface/zeta-cone-perspective.png",
+    "object": "2dbdbfed15642f551ee16d322c637a2a351f1072"
+  },
+  {
+    "path": "research/zeta-surface/zeta-detail.png",
+    "object": "5abe6522c26aa6bd41b8214c4bc909ec89711162"
+  },
+  {
+    "path": "research/zeta-surface/zeta-front.png",
+    "object": "73f56d5291a089060281112a610f2c8e68486ccc"
+  },
+  {
+    "path": "research/zeta-surface/zeta-geometry-browser-proof.jpg",
+    "object": "2842ee77a133155a6268d9ed02f341342f4b3bb6"
+  },
+  {
+    "path": "research/zeta-surface/zeta-output-browser-proof.jpg",
+    "object": "5fe0d23e7b0e35aaca2fdcbb92dac297dd3c2424"
+  },
+  {
+    "path": "research/zeta-surface/zeta-output-root-browser-proof.jpg",
+    "object": "36836c23f84d8f1c0cc16254a725026e6a4f7e1f"
+  },
+  {
+    "path": "research/zeta-surface/zeta-perspective.png",
+    "object": "a9d0d1547fc75a3eea14e3e285c48a90df3ec43a"
+  },
+  {
+    "path": "research/zeta-surface/zeta-prime97-browser-proof.jpg",
+    "object": "b00e4e4317417f6b74c812a82c1f8e19d09f7a92"
+  },
+  {
+    "path": "research/zeta-surface/zeta-primes-browser-proof.jpg",
+    "object": "62b0cea1b1a628b17cce99f79d91fe1160b7dfd9"
+  },
+  {
+    "path": "research/zeta-surface/zeta-rh-mode-browser-proof.jpg",
+    "object": "34e6bf4e6be742d825ae116d7ead186a369d43dd"
+  },
+  {
+    "path": "research/zeta-surface/zeta-root-checks-centered.png",
+    "object": "60e5416a2575a423180ad6b4c1bda04d5cb045c8"
+  },
+  {
+    "path": "research/zeta-surface/zeta-root-checks.png",
+    "object": "b20506e99955226702d90d0fe62354b92681537a"
+  },
+  {
+    "path": "research/zeta-surface/zeta-side.png",
+    "object": "10ca78e55f9063008083edbb2430853d4d8025d3"
+  },
+  {
+    "path": "research/zeta-surface/zeta-strip-detail.png",
+    "object": "5da9e69ba5a2d9a66b76e52c4d2d5287ba7b9392"
+  },
+  {
+    "path": "research/zeta-surface/zeta-strip-perspective.png",
+    "object": "d5573fbc382abce5689ca011c708ecbe050f76d4"
+  },
+  {
+    "path": "research/zeta-surface/zeta-symmetry-centered.png",
+    "object": "166c0f8dcbe5d9587534f4d23403a5a4aa26bee4"
+  },
+  {
+    "path": "research/zeta-surface/zeta-symmetry-checks.png",
+    "object": "f3a4286a8241f1c206ee073c365e6930f5efc8d6"
+  },
+  {
+    "path": "research/zeta-surface/zeta-top.png",
+    "object": "af6ef0040cc1db3a5ae6b9e8e77643db265a54e3"
+  },
+  {
+    "path": "research/zeta-surface/zeta-winding-detail.png",
+    "object": "d51ac9c596bc42824211c037336872883127b0b5"
+  },
+  {
+    "path": "research/zeta-surface/zeta-winding-end-on.png",
+    "object": "88eaf408aca23ecc0253f449739cae27c795f67f"
+  },
+  {
+    "path": "research/zeta-surface/zeta-winding-perspective.png",
+    "object": "07aa65b865c50a35c74d0914083268f9724145f6"
+  },
+  {
+    "path": "research/zeta-surface/zeta-winding-video-proof.png",
+    "object": "20949b639bea6e7e0b0a0ee79a73b580d0c5fdb1"
+  },
+  {
+    "path": "research/zeta-video/app/embedded-window.png",
+    "object": "worktree"
+  },
+  {
+    "path": "research/zeta-video/app/main.app.windows.zeta.embedded.runtime.final.png",
+    "object": "worktree"
+  },
+  {
+    "path": "research/zeta-video/app/main.app.windows.zeta.embedded.runtime.png",
+    "object": "worktree"
+  },
+  {
+    "path": "research/zeta-video/app/primes-preset.jpg",
+    "object": "worktree"
+  },
+  {
+    "path": "research/zeta-video/app/zero-preset.jpg",
+    "object": "worktree"
+  },
+  {
+    "path": "research/zeta-video/release/overlays/embedded-app.png",
+    "object": "worktree"
+  },
+  {
+    "path": "research/zeta-video/release/overlays/history-badge.png",
+    "object": "worktree"
+  },
+  {
+    "path": "research/zeta-video/release/overlays/history-chalk-badge.png",
+    "object": "worktree"
+  },
+  {
+    "path": "research/zeta-video/release/overlays/history-computer-badge.png",
+    "object": "worktree"
+  },
+  {
+    "path": "research/zeta-video/release/overlays/history-paper-badge.png",
+    "object": "worktree"
+  },
+  {
+    "path": "research/zeta-video/release/overlays/intro-title.png",
+    "object": "worktree"
+  }
+]

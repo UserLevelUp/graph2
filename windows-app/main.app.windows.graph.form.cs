@@ -39,6 +39,9 @@ namespace Graphics
             };
             surface.Click += (sender, args) => ZetaSurfaceLauncher.Open(this);
             zetaButtons.Controls.Add(surface);
+            var videoTour = new Button { Text = "Zeta video tour", AutoSize = true, Margin = new Padding(0, 0, 0, spacing) };
+            videoTour.Click += (sender, args) => { using var tour = new ZetaVideoTourForm(); tour.ShowDialog(this); };
+            zetaButtons.Controls.Add(videoTour);
             var experiment = new Button
             {
                 Text = "Zeta experiment",

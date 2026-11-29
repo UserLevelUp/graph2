@@ -1,0 +1,33 @@
+{
+  "traceId": "graph.riemann.video.animation",
+  "chapter": "01b_history",
+  "kind": "history",
+  "frames": 1554,
+  "fps": 24,
+  "duration": 64.75,
+  "size": [
+    1920,
+    1080
+  ],
+  "renderSeconds": 50.847951899981126,
+  "sourceHashes": {
+    "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+  },
+  "rendererSha256": "f2cad66ee928f2592f0af21e668175990366c58c2450e0a9da0799cce51a0d81",
+  "output": {
+    "path": "C:\\src\\graph2\\research\\zeta-video\\renders\\01b_history.mp4",
+    "bytes": 5233039,
+    "sha256": "c0854ecc36b382f16d5fc907775c275763a77dae6d9266269b67ee97c76ef711"
+  },
+  "display": {
+    "geometryFramesPerSecond": 12,
+    "tMeshStep": 0.25,
+    "sigmaMeshStep": 0.04,
+    "criticalSigmaRetained": true,
+    "refinedRootRows": 29,
+    "projection": "orthographic; aspect ratios stretched",
+    "markersAndCriticalTrace": "foreground guides",
+    "source": "computed zeta samples, not generated mathematical evidence"
+  }
+}

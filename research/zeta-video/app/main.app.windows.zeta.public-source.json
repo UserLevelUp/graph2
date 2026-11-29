@@ -1,0 +1,703 @@
+{
+  "traceId": "graph.riemann.video.app.public.source",
+  "stagedOrCommitted": false,
+  "changedFiles": [
+    {
+      "path": "research/zeta-surface/README.md",
+      "bytes": 11904
+    },
+    {
+      "path": "research/zeta-surface/guided-video-help.html",
+      "bytes": 5048
+    },
+    {
+      "path": "research/zeta-surface/main.maths.riemann.surface.guided-video.js",
+      "bytes": 5451
+    },
+    {
+      "path": "research/zeta-surface/main.maths.riemann.surface.render.py",
+      "bytes": 37327
+    },
+    {
+      "path": "research/zeta-surface/render-manifest.json",
+      "bytes": 6222
+    },
+    {
+      "path": "research/zeta-surface/zeta-surface.html",
+      "bytes": 36338423
+    },
+    {
+      "path": "research/zeta-video/.gitattributes",
+      "bytes": 81
+    },
+    {
+      "path": "research/zeta-video/.gitignore",
+      "bytes": 170
+    },
+    {
+      "path": "research/zeta-video/README.md",
+      "bytes": 13269
+    },
+    {
+      "path": "research/zeta-video/app/README.md",
+      "bytes": 3707
+    },
+    {
+      "path": "research/zeta-video/app/build-info.json",
+      "bytes": 1170
+    },
+    {
+      "path": "research/zeta-video/app/check-presets.cjs",
+      "bytes": 3127
+    },
+    {
+      "path": "research/zeta-video/app/embedded-window.png",
+      "bytes": 143137
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.build-info.json",
+      "bytes": 1320
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.current.md",
+      "bytes": 1760
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.package.json",
+      "bytes": 1937
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.runtime.final.json",
+      "bytes": 3151
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.runtime.final.png",
+      "bytes": 140434
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.runtime.json",
+      "bytes": 3145
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.runtime.png",
+      "bytes": 140434
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.trace.txt",
+      "bytes": 1489
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.viewer-generation.json",
+      "bytes": 6224
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.root-qa.json",
+      "bytes": 1235
+    },
+    {
+      "path": "research/zeta-video/app/package-checks.json",
+      "bytes": 1963
+    },
+    {
+      "path": "research/zeta-video/app/preset-checks.json",
+      "bytes": 311
+    },
+    {
+      "path": "research/zeta-video/app/primes-preset.jpg",
+      "bytes": 103557
+    },
+    {
+      "path": "research/zeta-video/app/viewer-generation.json",
+      "bytes": 6224
+    },
+    {
+      "path": "research/zeta-video/app/zero-preset.jpg",
+      "bytes": 78958
+    },
+    {
+      "path": "research/zeta-video/assemble.py",
+      "bytes": 24835
+    },
+    {
+      "path": "research/zeta-video/audio/receipts.json",
+      "bytes": 2197
+    },
+    {
+      "path": "research/zeta-video/captions.en.srt",
+      "bytes": 14063
+    },
+    {
+      "path": "research/zeta-video/coordination/antigravity-model-catalog.txt",
+      "bytes": 1257
+    },
+    {
+      "path": "research/zeta-video/coordination/app-baseline.json",
+      "bytes": 1005
+    },
+    {
+      "path": "research/zeta-video/coordination/baseline.json",
+      "bytes": 1553
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon-prompt.txt",
+      "bytes": 3009
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon-script-prompt.txt",
+      "bytes": 10593
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T143858Z-4afcd780/assignment.txt",
+      "bytes": 3020
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T143858Z-4afcd780/events.jsonl",
+      "bytes": 2233
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T143858Z-4afcd780/invocation.json",
+      "bytes": 686
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T143858Z-4afcd780/review.md",
+      "bytes": 0
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T143858Z-4afcd780/status.json",
+      "bytes": 994
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T143858Z-4afcd780/stderr.txt",
+      "bytes": 354
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T144245Z-ab5168a1/assignment.txt",
+      "bytes": 10645
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T144245Z-ab5168a1/events.jsonl",
+      "bytes": 2233
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T144245Z-ab5168a1/invocation.json",
+      "bytes": 686
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T144245Z-ab5168a1/received-traces.json",
+      "bytes": 160
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T144245Z-ab5168a1/review.md",
+      "bytes": 0
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T144245Z-ab5168a1/status.json",
+      "bytes": 994
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T144245Z-ab5168a1/stderr.txt",
+      "bytes": 354
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/20261129T144245Z-ab5168a1/watch-stderr.txt",
+      "bytes": 0
+    },
+    {
+      "path": "research/zeta-video/coordination/carbon/latest.json",
+      "bytes": 686
+    },
+    {
+      "path": "research/zeta-video/coordination/eventness/graph.riemann.video.animation.hydrogen.20261129T143908Z-917d2ffd.current.md",
+      "bytes": 215
+    },
+    {
+      "path": "research/zeta-video/coordination/eventness/graph.riemann.video.animation.hydrogen.20261129T144223Z-d0721ec0.current.md",
+      "bytes": 215
+    },
+    {
+      "path": "research/zeta-video/coordination/eventness/graph.riemann.video.app.current.md",
+      "bytes": 290
+    },
+    {
+      "path": "research/zeta-video/coordination/eventness/graph.riemann.video.coordination.current.md",
+      "bytes": 262
+    },
+    {
+      "path": "research/zeta-video/coordination/eventness/graph.riemann.video.coordination.handoff.current.md",
+      "bytes": 395
+    },
+    {
+      "path": "research/zeta-video/coordination/eventness/graph.riemann.video.math.carbon.20261129T143858Z-4afcd780.current.md",
+      "bytes": 208
+    },
+    {
+      "path": "research/zeta-video/coordination/eventness/graph.riemann.video.math.carbon.20261129T144245Z-ab5168a1.current.md",
+      "bytes": 208
+    },
+    {
+      "path": "research/zeta-video/coordination/graph.riemann.video.coordination.current.md",
+      "bytes": 2962
+    },
+    {
+      "path": "research/zeta-video/coordination/handoff.md",
+      "bytes": 2675
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen-prompt.txt",
+      "bytes": 2284
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen-script-prompt.txt",
+      "bytes": 10627
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T143908Z-917d2ffd/assignment.txt",
+      "bytes": 2293
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T143908Z-917d2ffd/events.jsonl",
+      "bytes": 2277
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T143908Z-917d2ffd/invocation.json",
+      "bytes": 701
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T143908Z-917d2ffd/review.md",
+      "bytes": 12047
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T143908Z-917d2ffd/status.json",
+      "bytes": 1008
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T143908Z-917d2ffd/stderr.txt",
+      "bytes": 0
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T144223Z-d0721ec0/assignment.txt",
+      "bytes": 10679
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T144223Z-d0721ec0/events.jsonl",
+      "bytes": 2277
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T144223Z-d0721ec0/invocation.json",
+      "bytes": 701
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T144223Z-d0721ec0/received-traces.json",
+      "bytes": 110
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T144223Z-d0721ec0/review.md",
+      "bytes": 4906
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T144223Z-d0721ec0/status.json",
+      "bytes": 1008
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T144223Z-d0721ec0/stderr.txt",
+      "bytes": 0
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/20261129T144223Z-d0721ec0/watch-stderr.txt",
+      "bytes": 0
+    },
+    {
+      "path": "research/zeta-video/coordination/hydrogen/latest.json",
+      "bytes": 701
+    },
+    {
+      "path": "research/zeta-video/coordination/pre-release-checkpoint.txt",
+      "bytes": 613
+    },
+    {
+      "path": "research/zeta-video/coordination/reviews.json",
+      "bytes": 2607
+    },
+    {
+      "path": "research/zeta-video/coordination/run-worker.py",
+      "bytes": 4959
+    },
+    {
+      "path": "research/zeta-video/coordination/script-review-input.json",
+      "bytes": 9086
+    },
+    {
+      "path": "research/zeta-video/coordination/trace-review.json",
+      "bytes": 4550
+    },
+    {
+      "path": "research/zeta-video/math/audit-notes.md",
+      "bytes": 13268
+    },
+    {
+      "path": "research/zeta-video/math/audit.json",
+      "bytes": 3424
+    },
+    {
+      "path": "research/zeta-video/math/scale-check.json",
+      "bytes": 30876
+    },
+    {
+      "path": "research/zeta-video/math/scale-check.py",
+      "bytes": 8300
+    },
+    {
+      "path": "research/zeta-video/publication-description.txt",
+      "bytes": 3006
+    },
+    {
+      "path": "research/zeta-video/publication.json",
+      "bytes": 3651
+    },
+    {
+      "path": "research/zeta-video/release/audio-normalization.json",
+      "bytes": 14307
+    },
+    {
+      "path": "research/zeta-video/release/captions.en.srt",
+      "bytes": 14063
+    },
+    {
+      "path": "research/zeta-video/release/chapters.ffmetadata",
+      "bytes": 1238
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight.png",
+      "bytes": 1676120
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-chalk-1.5.png",
+      "bytes": 307641
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-chalk-5.0.png",
+      "bytes": 292486
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-computer-1.5.png",
+      "bytes": 249437
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-computer-5.0.png",
+      "bytes": 378631
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-paper-1.5.png",
+      "bytes": 399895
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-paper-5.0.png",
+      "bytes": 383002
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/runway-intro-1.5.png",
+      "bytes": 152159
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/runway-intro-5.0.png",
+      "bytes": 80241
+    },
+    {
+      "path": "research/zeta-video/release/overlays/embedded-app.png",
+      "bytes": 285102
+    },
+    {
+      "path": "research/zeta-video/release/overlays/history-badge.png",
+      "bytes": 10518
+    },
+    {
+      "path": "research/zeta-video/release/overlays/intro-title.png",
+      "bytes": 47284
+    },
+    {
+      "path": "research/zeta-video/release/thumbnail.png",
+      "bytes": 203056
+    },
+    {
+      "path": "research/zeta-video/release/timeline.json",
+      "bytes": 3112
+    },
+    {
+      "path": "research/zeta-video/release/visuals.concat.txt",
+      "bytes": 738
+    },
+    {
+      "path": "research/zeta-video/release/visuals/01_overview.mp4",
+      "bytes": 11931118
+    },
+    {
+      "path": "research/zeta-video/release/visuals/01b_history.mp4",
+      "bytes": 9026767
+    },
+    {
+      "path": "research/zeta-video/release/visuals/10_outro.mp4",
+      "bytes": 10304332
+    },
+    {
+      "path": "research/zeta-video/release/youtube-description.txt",
+      "bytes": 3006
+    },
+    {
+      "path": "research/zeta-video/render.py",
+      "bytes": 30284
+    },
+    {
+      "path": "research/zeta-video/render_batch.py",
+      "bytes": 1481
+    },
+    {
+      "path": "research/zeta-video/renders/01_overview.json",
+      "bytes": 1120
+    },
+    {
+      "path": "research/zeta-video/renders/01b_history.json",
+      "bytes": 1107
+    },
+    {
+      "path": "research/zeta-video/renders/02_geometry.json",
+      "bytes": 1122
+    },
+    {
+      "path": "research/zeta-video/renders/03_coloring.json",
+      "bytes": 1109
+    },
+    {
+      "path": "research/zeta-video/renders/04_zeros.json",
+      "bytes": 1112
+    },
+    {
+      "path": "research/zeta-video/renders/05_compression.json",
+      "bytes": 1116
+    },
+    {
+      "path": "research/zeta-video/renders/06_proof.json",
+      "bytes": 1111
+    },
+    {
+      "path": "research/zeta-video/renders/07_primes.json",
+      "bytes": 1101
+    },
+    {
+      "path": "research/zeta-video/renders/08_scale.json",
+      "bytes": 1111
+    },
+    {
+      "path": "research/zeta-video/renders/09_novelty.json",
+      "bytes": 1119
+    },
+    {
+      "path": "research/zeta-video/renders/10_outro.json",
+      "bytes": 1098
+    },
+    {
+      "path": "research/zeta-video/renders/check-coloring-80.png",
+      "bytes": 165752
+    },
+    {
+      "path": "research/zeta-video/renders/check-outro-80.png",
+      "bytes": 160053
+    },
+    {
+      "path": "research/zeta-video/renders/check-primes-95.png",
+      "bytes": 120535
+    },
+    {
+      "path": "research/zeta-video/renders/check-proof-10.png",
+      "bytes": 114381
+    },
+    {
+      "path": "research/zeta-video/renders/check-proof-60.png",
+      "bytes": 133830
+    },
+    {
+      "path": "research/zeta-video/renders/observed-01b_history.png",
+      "bytes": 612599
+    },
+    {
+      "path": "research/zeta-video/renders/observed-06_proof.png",
+      "bytes": 353456
+    },
+    {
+      "path": "research/zeta-video/renders/observed-08_scale.png",
+      "bytes": 306580
+    },
+    {
+      "path": "research/zeta-video/renders/observed-10_outro.png",
+      "bytes": 665173
+    },
+    {
+      "path": "research/zeta-video/renders/preview-coloring.png",
+      "bytes": 150116
+    },
+    {
+      "path": "research/zeta-video/renders/preview-compression.png",
+      "bytes": 161590
+    },
+    {
+      "path": "research/zeta-video/renders/preview-external.png",
+      "bytes": 165268
+    },
+    {
+      "path": "research/zeta-video/renders/preview-geometry.png",
+      "bytes": 164315
+    },
+    {
+      "path": "research/zeta-video/renders/preview-history.png",
+      "bytes": 290365
+    },
+    {
+      "path": "research/zeta-video/renders/preview-novelty.png",
+      "bytes": 159350
+    },
+    {
+      "path": "research/zeta-video/renders/preview-outro.png",
+      "bytes": 159925
+    },
+    {
+      "path": "research/zeta-video/renders/preview-overview.png",
+      "bytes": 162489
+    },
+    {
+      "path": "research/zeta-video/renders/preview-primes.png",
+      "bytes": 132633
+    },
+    {
+      "path": "research/zeta-video/renders/preview-proof.png",
+      "bytes": 132446
+    },
+    {
+      "path": "research/zeta-video/renders/preview-scale.png",
+      "bytes": 109245
+    },
+    {
+      "path": "research/zeta-video/renders/preview-zeros.png",
+      "bytes": 117755
+    },
+    {
+      "path": "research/zeta-video/renders/validation-partial.json",
+      "bytes": 916
+    },
+    {
+      "path": "research/zeta-video/renders/validation.json",
+      "bytes": 3867
+    },
+    {
+      "path": "research/zeta-video/runway-receipts.json",
+      "bytes": 4945
+    },
+    {
+      "path": "research/zeta-video/script.json",
+      "bytes": 10151
+    },
+    {
+      "path": "research/zeta-video/verify_renders.py",
+      "bytes": 2972
+    },
+    {
+      "path": "warps/main.maths.riemann.video.animation.current.md",
+      "bytes": 1120
+    },
+    {
+      "path": "warps/main.maths.riemann.video.animation.slice-0.video-baseline-20261129.warp-layer.json",
+      "bytes": 467
+    },
+    {
+      "path": "warps/main.maths.riemann.video.animation.warp-map.json",
+      "bytes": 1066
+    },
+    {
+      "path": "warps/main.maths.riemann.video.app.current.md",
+      "bytes": 583
+    },
+    {
+      "path": "warps/main.maths.riemann.video.app.slice-0.video-app-baseline-20261129.warp-layer.json",
+      "bytes": 463
+    },
+    {
+      "path": "warps/main.maths.riemann.video.app.warp-map.json",
+      "bytes": 1042
+    },
+    {
+      "path": "warps/main.maths.riemann.video.math.current.md",
+      "bytes": 1463
+    },
+    {
+      "path": "warps/main.maths.riemann.video.math.slice-0.video-baseline-20261129.warp-layer.json",
+      "bytes": 457
+    },
+    {
+      "path": "warps/main.maths.riemann.video.math.warp-map.json",
+      "bytes": 1065
+    },
+    {
+      "path": "warps/main.maths.riemann.video.production.current.md",
+      "bytes": 933
+    },
+    {
+      "path": "warps/main.maths.riemann.video.production.slice-0.video-baseline-20261129.warp-layer.json",
+      "bytes": 469
+    },
+    {
+      "path": "warps/main.maths.riemann.video.production.warp-map.json",
+      "bytes": 1048
+    },
+    {
+      "path": "windows-app/main.app.windows.entry.cs",
+      "bytes": 10480
+    },
+    {
+      "path": "windows-app/main.app.windows.graph.form.cs",
+      "bytes": 15683
+    },
+    {
+      "path": "windows-app/main.app.windows.guide.md",
+      "bytes": 4938
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.surface.launcher.cs",
+      "bytes": 3214
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.surface.viewer.cs",
+      "bytes": 7147
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.surface.viewer.smoke.cs",
+      "bytes": 5726
+    },
+    {
+      "path": "windows-app/main.app.windows.riemann.video-tour.form.cs",
+      "bytes": 5804
+    },
+    {
+      "path": "windows-app/main.app.windows.winforms.csproj",
+      "bytes": 3230
+    },
+    {
+      "path": "windows-app/zeta-video-link.json",
+      "bytes": 154
+    }
+  ],
+  "oversizedUnignoredFilesOver50MiB": [],
+  "branchObjectsOver100MiB": [],
+  "largestBranchObjectSinceMain": {
+    "sha": "3d418fd9b33e65daaabb8eee353ed30bc92d2540",
+    "bytes": 36332861,
+    "path": "research/zeta-surface/zeta-surface.html"
+  },
+  "ignorePolicy": "research/zeta-video/.gitignore excludes production clips/audio/logs/caches; preserves source, JSON receipts and small preview images.",
+  "githubConstraintSource": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github",
+  "limits": {
+    "warningMiB": 50,
+    "blockMiB": 100
+  },
+  "notes": [
+    "No staging, commit, push or history rewriting performed by this worker.",
+    "The self-contained zeta HTML is an existing tracked artifact below 50 MiB."
+  ]
+}

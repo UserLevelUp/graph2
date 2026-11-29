@@ -1,0 +1,332 @@
+{
+  "trace_id": "graph.riemann.video.production.media",
+  "validation": {
+    "trace_id": "graph.riemann.video.production.validation",
+    "utc": "2026-11-29T15:10:08.651095+00:00",
+    "video": "C:\\src\\graph2\\research\\zeta-video\\release\\graph2-zeta-in-color-and-3d.mp4",
+    "video_sha256": "d0a60fcad8cea43d5fc80e4876c54faf2f9307a0494a92165ff2ffb1a34706e6",
+    "bytes": 99257759,
+    "duration": 569.21,
+    "expected_duration": 569.2083333333334,
+    "size": [
+      1920,
+      1080
+    ],
+    "fps": 24.0,
+    "video_codec": "h264",
+    "full_video_audio_decode": "passed",
+    "chapters": 11,
+    "loudness": {
+      "input_i": "-16.07",
+      "input_tp": "-1.59",
+      "input_lra": "3.10",
+      "input_thresh": "-26.32",
+      "output_i": "-16.03",
+      "output_tp": "-1.50",
+      "output_lra": "3.00",
+      "output_thresh": "-26.28",
+      "normalization_type": "dynamic",
+      "target_offset": "0.03"
+    },
+    "subtitle_timing": "Approximate sentence weights; embedded mov_text and separate SRT.",
+    "audio_policy": "Voice only; all generated-footage source audio discarded.",
+    "visual_review": "Contact sheet exported; final human/coordinator visual review remains required."
+  },
+  "files": [
+    {
+      "path": "research/zeta-video/script.json",
+      "bytes": 10163,
+      "sha256": "20a53cab1c58ec762cfdb91c196d4df73561e3bfa6321aa254d661bb5c29aaa5"
+    },
+    {
+      "path": "research/zeta-video/assemble.py",
+      "bytes": 27791,
+      "sha256": "4b978db45f11bcadc2f5a9bb064c248bf132d1d01881ef0e6c061af860adffd5"
+    },
+    {
+      "path": "research/zeta-video/render.py",
+      "bytes": 30284,
+      "sha256": "f2cad66ee928f2592f0af21e668175990366c58c2450e0a9da0799cce51a0d81"
+    },
+    {
+      "path": "research/zeta-video/audio/receipts.json",
+      "bytes": 2307,
+      "sha256": "b3f8c1df56658345c2f5430411c6ebb45a90c21e13aa2e807b7321f92cca66dd"
+    },
+    {
+      "path": "research/zeta-video/renders/validation.json",
+      "bytes": 3878,
+      "sha256": "c51880f03a9b284b919f9cf312ef4752718c5b7f1071fc856de8c70172d2c330"
+    },
+    {
+      "path": "research/zeta-video/math/audit.json",
+      "bytes": 3424,
+      "sha256": "52dbd1750dce4431a9a4853cc044e7d3e7f39827c7ee04f6632ebf754a81d35e"
+    },
+    {
+      "path": "research/zeta-video/math/scale-check.json",
+      "bytes": 30876,
+      "sha256": "30d52a0807efcb6beff9cabe0daa1804894db6c437340401da0bf6a877247589"
+    },
+    {
+      "path": "research/zeta-surface/surface-data.json",
+      "bytes": 11282531,
+      "sha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811"
+    },
+    {
+      "path": "research/zeta-surface/output-data.json",
+      "bytes": 256369,
+      "sha256": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+    },
+    {
+      "path": "research/zeta-video/coordination/reviews.json",
+      "bytes": 2607,
+      "sha256": "aab524bd7ea44981f09d5e53d517e88eb3cbc6097d38ac31f84e14aa2dc3734f"
+    },
+    {
+      "path": "research/zeta-video/renders/runway-intro.mp4",
+      "bytes": 2154977,
+      "sha256": "bcf1bbe609671a8f0226b5fe0ed999c7c7bb674bc84c5756eb10717495c6229b"
+    },
+    {
+      "path": "research/zeta-video/app/embedded-window.png",
+      "bytes": 143137,
+      "sha256": "f94c4a9b55e94708a2b0ed75d75acbd120788757812507b16c7dbf2f169edbf9"
+    },
+    {
+      "path": "research/zeta-video/release/overlays/embedded-app.png",
+      "bytes": 285102,
+      "sha256": "1a223c4b51cc4199782bd13f6f7369f8b4f9fabae7223ba0c9b2d5c433abdcd8"
+    },
+    {
+      "path": "research/zeta-video/release/audio-timing.json",
+      "bytes": 1391,
+      "sha256": "4372bb40a0bd57d048278399e5b2c0098b7381ca28c84400e9b7b4511f069ba5"
+    },
+    {
+      "path": "research/zeta-video/release/audio-normalization.json",
+      "bytes": 14323,
+      "sha256": "1c8824c19909f4b5f3f505f921c88907eb9fc8f741461b22a8f0a1cb66191f6f"
+    },
+    {
+      "path": "research/zeta-video/renders/history-paper.mp4",
+      "bytes": 2751788,
+      "sha256": "52315c07eef8e14d1add442ee921875fd914a323420aa97ee402ecea31fb700b"
+    },
+    {
+      "path": "research/zeta-video/assets/adobe-378028503.mov",
+      "bytes": 62641083,
+      "sha256": "e36889c3be101b224bfd9490ecc208cb68a009f9763ef5d33b08fa658e28ab64"
+    },
+    {
+      "path": "research/zeta-video/assets/envato-computer.mov",
+      "bytes": 911980322,
+      "sha256": "458bb3fa03d218bb5148311a9b72b02d27c32e26412fe416c5e33f234c1bc2e6"
+    },
+    {
+      "path": "research/zeta-video/production-edits.json",
+      "bytes": 1301,
+      "sha256": "1a65f64b31a42ec821dc58347648aed87465b266dd7fb0e305b365376c7be8f3"
+    },
+    {
+      "path": "research/zeta-video/math/julia/main.maths.riemann.video.julia.results.json",
+      "bytes": 61957,
+      "sha256": "f5d7c59865d3fdb58cea46d3bce43c7f5a3aa9d46947307dc05b2c812841c144"
+    },
+    {
+      "path": "research/zeta-video/publication-source.json",
+      "bytes": 350,
+      "sha256": "6dad97c9902984d9da8d8b7b1cca30621b2a6936394f2aa88c3c89c339190512"
+    },
+    {
+      "path": "research/zeta-video/audio/01_overview.mp3",
+      "bytes": 586021,
+      "sha256": "99b60c01ef875abbdd5521d3db4a761f307eb10a95c55a96006a299ab8ff47a3"
+    },
+    {
+      "path": "research/zeta-video/audio/01b_history.mp3",
+      "bytes": 1004398,
+      "sha256": "92957b01042c1d8a46e057f480130fc5a87b9d7e5ed3dd6878ee0fc80ce9340c"
+    },
+    {
+      "path": "research/zeta-video/audio/02_geometry.mp3",
+      "bytes": 760310,
+      "sha256": "89245e33562dbd300d89341a1dadc25c468273e009a26f308b696ad22a0c071d"
+    },
+    {
+      "path": "research/zeta-video/audio/03_coloring.mp3",
+      "bytes": 762818,
+      "sha256": "9ec5dadbab0b11da88f3160a66f18fd05c4bb8c7ba6ca75386e4653f9fe2f261"
+    },
+    {
+      "path": "research/zeta-video/audio/04_zeros.mp3",
+      "bytes": 828020,
+      "sha256": "e1951265fd6ea638700aae0a1b5a7101f4f150236b1901fc91449b87c7a2dc48"
+    },
+    {
+      "path": "research/zeta-video/audio/05_compression.mp3",
+      "bytes": 626981,
+      "sha256": "25a1a808eacdadd5c61a1a301ec6d7b107300db9e3a26cbbe63cea2f62d0d77a"
+    },
+    {
+      "path": "research/zeta-video/audio/06_proof.mp3",
+      "bytes": 927912,
+      "sha256": "9a220419eec700dd6f06420229988452f68c298aaec7e3364f1f7bb37a12385f"
+    },
+    {
+      "path": "research/zeta-video/audio/07_primes.mp3",
+      "bytes": 894475,
+      "sha256": "682a25a4a66ba603f4ab067f7b9904c3168758313bec4673bc1f467f963a04a2"
+    },
+    {
+      "path": "research/zeta-video/audio/08_scale.mp3",
+      "bytes": 820078,
+      "sha256": "322cfbb694b26a4756adb66a13a803aff8e7279ebee3f37a1ab32ac01e3cdb3d"
+    },
+    {
+      "path": "research/zeta-video/audio/09_novelty.mp3",
+      "bytes": 831781,
+      "sha256": "7153c9d8bf625d0a60e40086d1c1c5d50878ec526ca85a3fdf2a8c9ad91d9a2e"
+    },
+    {
+      "path": "research/zeta-video/audio/10_outro.mp3",
+      "bytes": 720604,
+      "sha256": "9b74459d4447c335deaf63877aa7b115d21331cc7d63bd190d956fe3aa6deb7f"
+    },
+    {
+      "path": "research/zeta-video/renders/01_overview.mp4",
+      "bytes": 10987777,
+      "sha256": "0df550d4711bab9cf83af074e341603a419ad6204d926efd6faa1da4260c5fd3"
+    },
+    {
+      "path": "research/zeta-video/renders/01b_history.mp4",
+      "bytes": 5233039,
+      "sha256": "c0854ecc36b382f16d5fc907775c275763a77dae6d9266269b67ee97c76ef711"
+    },
+    {
+      "path": "research/zeta-video/renders/02_geometry.mp4",
+      "bytes": 11022864,
+      "sha256": "0cb8e7fd8ee490014d1fbd3e9d023f3297c55a5eb468ea23fe2951f554481d2a"
+    },
+    {
+      "path": "research/zeta-video/renders/03_coloring.mp4",
+      "bytes": 13274261,
+      "sha256": "fdc35417b5bfad236a768140f8687bcce71c395671e6145b8e3f8db7de58b0c5"
+    },
+    {
+      "path": "research/zeta-video/renders/04_zeros.mp4",
+      "bytes": 3653934,
+      "sha256": "22fe692b72a339d84cbdbf761b6f165383a61388d502796297b5b2580c2af62f"
+    },
+    {
+      "path": "research/zeta-video/renders/05_compression.mp4",
+      "bytes": 9470014,
+      "sha256": "15c7ea6f004694c123fda238208b95c02f6ba323badcbf79972f4c65100a877e"
+    },
+    {
+      "path": "research/zeta-video/renders/06_proof.mp4",
+      "bytes": 631215,
+      "sha256": "4ad8ff5082854c2aced6a822a3e54bf3df46fb8969957bde881b3f361d4363b0"
+    },
+    {
+      "path": "research/zeta-video/renders/07_primes.mp4",
+      "bytes": 753348,
+      "sha256": "3d8e08f5e4b3d772b109ba08ad99271fc6118c326d7ab27364194160021afa43"
+    },
+    {
+      "path": "research/zeta-video/renders/08_scale.mp4",
+      "bytes": 588693,
+      "sha256": "6afefe614dde42cbaeb6e47207e487442071dbb51b4d1973a7aa25f61c7487af"
+    },
+    {
+      "path": "research/zeta-video/renders/09_novelty.mp4",
+      "bytes": 15547108,
+      "sha256": "63dfdf1a35f399da6d35d76e0d05a1f51af14e5313c482f8d178d2311910c2fe"
+    },
+    {
+      "path": "research/zeta-video/renders/10_outro.mp4",
+      "bytes": 13346360,
+      "sha256": "5c078d38cbedeedc8c93400bbb2fcede0868b5383833212a520e1db1dc356ed1"
+    },
+    {
+      "path": "research/zeta-video/release/graph2-zeta-in-color-and-3d.mp4",
+      "bytes": 99257759,
+      "sha256": "d0a60fcad8cea43d5fc80e4876c54faf2f9307a0494a92165ff2ffb1a34706e6"
+    },
+    {
+      "path": "research/zeta-video/release/thumbnail.png",
+      "bytes": 203056,
+      "sha256": "d965c820d3d818c83faf5ce483e8219ece0fe8523604cc2eb010d65dcc40bc58"
+    },
+    {
+      "path": "research/zeta-video/release/captions.en.srt",
+      "bytes": 14076,
+      "sha256": "ce0d6deba2302f9fb2dcedd6c4e565ed0a2eedaa609d63729e6c8de9de452bf9"
+    },
+    {
+      "path": "research/zeta-video/release/youtube-description.txt",
+      "bytes": 3684,
+      "sha256": "60e83c120a3f867f1c8c7785f43f849b681bb968ba15503e53ebb39078a8f746"
+    }
+  ],
+  "illustration_intervals": [
+    {
+      "start": 0,
+      "end": 10,
+      "kind": "AI artistic opening"
+    },
+    {
+      "start": 38.583333333333336,
+      "end": 46.583333333333336,
+      "kind": "ai_generated",
+      "credit": "Runway Gen-4.5"
+    },
+    {
+      "start": 58.583333333333336,
+      "end": 66.58333333333334,
+      "kind": "licensed_stock",
+      "credit": "stokkete / Adobe Stock"
+    },
+    {
+      "start": 78.58333333333334,
+      "end": 86.58333333333334,
+      "kind": "licensed_stock",
+      "credit": "seventyfourimages / Envato"
+    }
+  ],
+  "credits": {
+    "human": "Mark Noon",
+    "tools": [
+      "Codex",
+      "Gemini Hydrogen via Antigravity",
+      "Runway",
+      "Eleven v4 Leslie via Runway"
+    ],
+    "carbon": "Attempted; timed out; no review credited",
+    "stock": [
+      {
+        "slot": "chalk",
+        "path": "assets/adobe-378028503.mov",
+        "kind": "licensed_stock",
+        "credit": "stokkete / Adobe Stock",
+        "asset_id": "378028503",
+        "license": "Enhanced",
+        "raw_distribution": false,
+        "badge": "Illustrative stock footage \u00b7 stokkete / Adobe Stock"
+      },
+      {
+        "slot": "computer",
+        "path": "assets/envato-computer.mov",
+        "kind": "licensed_stock",
+        "credit": "seventyfourimages / Envato",
+        "asset_id": "1f7eff1f-19ab-40d8-865c-8560424073ec",
+        "title": "Scientists Discussing Complex Data Analysis On Computer",
+        "license": "Automatically licensed; license list dated 2026-11-29",
+        "source_url": "https://app.envato.com/search/stock-video/1f7eff1f-19ab-40d8-865c-8560424073ec?itemType=stock-video&term=researcher+computer+graphs",
+        "raw_distribution": false,
+        "badge": "Illustrative stock footage \u00b7 seventyfourimages / Envato"
+      }
+    ]
+  },
+  "illustrative_edit": "All inserts are labelled illustrative; generated chalkboard background is defocused only if that fallback is selected."
+}

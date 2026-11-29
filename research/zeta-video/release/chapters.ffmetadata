@@ -1,0 +1,59 @@
+;FFMETADATA1
+title=A New Perspective on the Riemann Hypothesis: Zeta in Color and 3D
+artist=Mark Noon
+comment=Computed mathematical graphics; illustrative AI footage disclosed on screen.
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=38583
+title=Zeta in color and 3D
+[CHAPTER]
+TIMEBASE=1/1000
+START=38583
+END=103333
+title=How people have pictured zeta
+[CHAPTER]
+TIMEBASE=1/1000
+START=103333
+END=152792
+title=Why the surface looks like ribbons
+[CHAPTER]
+TIMEBASE=1/1000
+START=152792
+END=202417
+title=Colors measure local sensitivity
+[CHAPTER]
+TIMEBASE=1/1000
+START=202417
+END=256125
+title=What an axis crossing really means
+[CHAPTER]
+TIMEBASE=1/1000
+START=256125
+END=297250
+title=Change the scale, preserve the zeros
+[CHAPTER]
+TIMEBASE=1/1000
+START=297250
+END=357208
+title=Separate identities, computation, and proof
+[CHAPTER]
+TIMEBASE=1/1000
+START=357208
+END=415083
+title=Zeros contribute waves, not prime labels
+[CHAPTER]
+TIMEBASE=1/1000
+START=415083
+END=468292
+title=What carries to higher heights?
+[CHAPTER]
+TIMEBASE=1/1000
+START=468292
+END=522250
+title=An instrument for asking better questions
+[CHAPTER]
+TIMEBASE=1/1000
+START=522250
+END=569208
+title=Explore the same views in Graph2

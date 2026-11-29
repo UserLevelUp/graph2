@@ -1,0 +1,78 @@
+{
+  "traceId": "graph.riemann.video.math.audit",
+  "inspectedDate": "2026-11-29",
+  "status": "Scientific basis audited; final narration and rendered video require separate review.",
+  "exactIdentities": [
+    "Distance from output vertical axis equals abs(zeta).",
+    "Radial asinh map is invertible and preserves phase and zeros.",
+    "Input gradient magnitude of Im(zeta) equals abs(zeta prime).",
+    "Raw output map is immersed exactly where zeta prime is nonzero."
+  ],
+  "originalDataUnchanged": true,
+  "finiteDifferenceErrorsDecrease": true,
+  "numericalEvidence": {
+    "file": "scale-check.json",
+    "inputPoints": 20,
+    "heightMaximum": 10000,
+    "knownReferenceRootIndices": [
+      100,
+      1000
+    ],
+    "certifiedBounds": false,
+    "recommendedExperimentPolicy": "Use doubled candidate N for these greater-height probes, not fixed 128. This is an empirical policy, not an all-height guarantee.",
+    "doubledNMaximumErrors": {
+      "zeta": 4.564786318108268e-10,
+      "firstDerivative": 3.3204304619500695e-09,
+      "secondDerivative": 2.4931237454304023e-08
+    }
+  },
+  "novelty": "No theorem or priority claim. Reproducible integration and educational contribution. Prior art established; search not exhaustive.",
+  "proofProvenance": "External certification of original proof; pinned later condensed source inspected in earlier work, not locally built. Renderer independently evaluates numerical samples.",
+  "sources": [
+    {
+      "id": "rh-announcement",
+      "url": "https://alpo.ge/remark.pdf",
+      "supports": "Alpoge credits collaboration with Claude."
+    },
+    {
+      "id": "rh-certification",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "supports": "Community certification of original RH proof and statement, 21 Nov 2026."
+    },
+    {
+      "id": "rh-independent-checks",
+      "url": "https://math.mit.edu/~drew/grh/",
+      "supports": "Independent original-proof verification results and precise scope; updated 27 Nov 2026."
+    },
+    {
+      "id": "phase-prior-art",
+      "url": "https://arxiv.org/abs/1007.2295",
+      "supports": "Wegert 2010 complex-function phase plots, including zeta."
+    },
+    {
+      "id": "3d-prior-art",
+      "url": "https://journals.sagepub.com/doi/10.15388/20-INFOR434",
+      "supports": "Belovas and Sabaliauskas 2020 zeta 3D visualization."
+    },
+    {
+      "id": "animated-output-prior-art",
+      "url": "https://web.math.ucsb.edu/~stopple/zeta.html",
+      "supports": "Component contours, argument coloring and animated output paths. Do not inherit its simplicity claim."
+    },
+    {
+      "id": "explicit-formula",
+      "url": "https://personal.science.psu.edu/rcv4/personal/Publications/MNTI/16.0_pp_397_418_Explicit_formulae.pdf",
+      "supports": "Classical height-ordered explicit formula for psi0 and finite-cutoff remainder."
+    },
+    {
+      "id": "psi-definition",
+      "url": "https://dlmf.nist.gov/25.16",
+      "supports": "Chebyshev psi and prime-distribution context."
+    }
+  ],
+  "artifactSha256": {
+    "audit-notes.md": "7c2b386456cb60ae2df5d01ac51e019b2f2da549ae55637ce806c3ea2e60c02e",
+    "scale-check.py": "81ec3c391b2aa630d6a1239c7b6ceabcb4a56223950886d514a2b650dac21df4",
+    "scale-check.json": "30d52a0807efcb6beff9cabe0daa1804894db6c437340401da0bf6a877247589"
+  }
+}

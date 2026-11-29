@@ -1,0 +1,101 @@
+{
+  "traceId": "graph.riemann.video.app.embedded.runtime",
+  "passed": true,
+  "host": "Native Graph2 WinForms WebView2",
+  "buildVersion": "1.2.0\u002B950837317bb4b6d3e51806850a5ada1faa046f62",
+  "runtimeVersion": "158.0.4370.45",
+  "domContentLoaded": true,
+  "navigationEvidence": [
+    {
+      "kind": "DOMContentLoaded",
+      "navigationId": 2,
+      "source": "file:///C:/src/graph2/.artifacts/zeta-video-app-embedded/research/zeta-surface/zeta-surface.html"
+    },
+    {
+      "kind": "NavigationCompleted",
+      "success": true,
+      "error": "Unknown",
+      "source": "file:///C:/src/graph2/.artifacts/zeta-video-app-embedded/research/zeta-surface/zeta-surface.html"
+    }
+  ],
+  "localHtml": "C:\\src\\graph2\\.artifacts\\zeta-video-app-embedded\\research\\zeta-surface\\zeta-surface.html",
+  "checks": [
+    {
+      "evidenceOpen": false,
+      "focus": "all",
+      "mode": "output",
+      "neighbors": false,
+      "pairs": "29",
+      "plotCanvasCount": 1,
+      "plotVisible": true,
+      "preset": "output",
+      "primeOpen": false,
+      "primeScale": "error",
+      "scale": "asinh",
+      "status": "52,530 output samples \u00B7 29 independently found zeros",
+      "window": "100"
+    },
+    {
+      "evidenceOpen": false,
+      "focus": "all",
+      "mode": "output",
+      "neighbors": false,
+      "pairs": "29",
+      "plotCanvasCount": 1,
+      "plotVisible": true,
+      "preset": "raw",
+      "primeOpen": false,
+      "primeScale": "error",
+      "scale": "raw",
+      "status": "52,530 output samples \u00B7 29 independently found zeros",
+      "window": "100"
+    },
+    {
+      "evidenceOpen": false,
+      "focus": "0",
+      "mode": "output",
+      "neighbors": true,
+      "pairs": "29",
+      "plotCanvasCount": 1,
+      "plotVisible": true,
+      "preset": "zeros",
+      "primeOpen": false,
+      "primeScale": "error",
+      "scale": "raw",
+      "status": "2,601 output samples \u00B7 1 independently found zeros",
+      "window": "5"
+    },
+    {
+      "evidenceOpen": false,
+      "focus": "all",
+      "mode": "output",
+      "neighbors": false,
+      "pairs": "29",
+      "plotCanvasCount": 1,
+      "plotVisible": true,
+      "preset": "primes",
+      "primeOpen": true,
+      "primeScale": "error",
+      "scale": "asinh",
+      "status": "52,530 output samples \u00B7 29 independently found zeros",
+      "window": "100"
+    },
+    {
+      "evidenceOpen": true,
+      "focus": "all",
+      "mode": "output",
+      "neighbors": false,
+      "pairs": "29",
+      "plotCanvasCount": 1,
+      "plotVisible": true,
+      "preset": "evidence",
+      "primeOpen": false,
+      "primeScale": "error",
+      "scale": "asinh",
+      "status": "52,530 output samples \u00B7 29 independently found zeros",
+      "window": "100"
+    }
+  ],
+  "preview": "C:\\src\\graph2\\research\\zeta-video\\app\\main.app.windows.zeta.embedded.runtime.png",
+  "scope": "Actual packaged-page navigation, WebGL canvas and five preset DOM states in the embedded runtime. Human/CUA input and appearance checks are separate."
+}

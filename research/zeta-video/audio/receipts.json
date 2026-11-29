@@ -1,0 +1,90 @@
+[
+  {
+    "id": "01_overview",
+    "taskId": "ec068f98-a2e8-431b-8237-cce17cbfec0e",
+    "audio_duration": 36.56,
+    "video_duration": 38.583333333333336,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  },
+  {
+    "id": "02_geometry",
+    "taskId": "e544977f-059f-458f-8eae-66d784dcceb8",
+    "audio_duration": 47.44,
+    "video_duration": 49.458333333333336,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  },
+  {
+    "id": "03_coloring",
+    "taskId": "3b04e783-5f20-411a-8d90-3212dcd5c8a7",
+    "audio_duration": 47.6,
+    "video_duration": 49.625,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  },
+  {
+    "id": "04_zeros",
+    "taskId": "9eba89f4-2ef0-4b47-85d8-c3db971dbf1e",
+    "audio_duration": 51.68,
+    "video_duration": 53.708333333333336,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  },
+  {
+    "id": "05_compression",
+    "taskId": "cd64ff57-a3af-4a51-b861-6b4fa4ae0047",
+    "audio_duration": 39.12,
+    "video_duration": 41.125,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  },
+  {
+    "id": "06_proof",
+    "taskId": "1a5fda6c-6334-4eea-9b48-98485a8ea0a4",
+    "audio_duration": 57.92,
+    "video_duration": 59.958333333333336,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  },
+  {
+    "id": "07_primes",
+    "taskId": "6723925f-11aa-42ba-8d68-5da70b14829e",
+    "audio_duration": 55.84,
+    "video_duration": 57.875,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  },
+  {
+    "id": "08_scale",
+    "taskId": "c60fe24b-88d9-45ff-96ee-1ad0cf3ea2f0",
+    "audio_duration": 51.2,
+    "video_duration": 53.208333333333336,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  },
+  {
+    "id": "09_novelty",
+    "taskId": "62df99c5-df19-4f48-a109-ad1db745df25",
+    "audio_duration": 51.92,
+    "video_duration": 53.958333333333336,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  },
+  {
+    "id": "10_outro",
+    "taskId": "dba7fd3f-e733-4e7f-a3ab-f9939443f2d3",
+    "audio_duration": 44.96,
+    "video_duration": 46.958333333333336,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  },
+  {
+    "id": "01b_history",
+    "taskId": "63f2a14d-58b8-4a0c-96be-2a02e9d0505b",
+    "audio_duration": 62.72,
+    "video_duration": 64.75,
+    "model": "eleven_v4",
+    "voice": "Leslie"
+  }
+]

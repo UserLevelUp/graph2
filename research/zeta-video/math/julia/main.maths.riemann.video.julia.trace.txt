@@ -1,0 +1,5 @@
+trace-id 'graph.riemann.video.math.julia' -> 4 role sites in 2 files
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.check.jl:3:[define] # defines: graph.riemann.video.math.julia
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.check.jl:4:[produce] # publish: graph.riemann.video.math.julia
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.check.jl:109:[define]         traceId="graph.riemann.video.math.julia",passed=passed,completedUtc=string(now(UTC)),
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.results.json:2:[define]     "traceId": "graph.riemann.video.math.julia",

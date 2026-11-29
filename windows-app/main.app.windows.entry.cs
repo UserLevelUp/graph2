@@ -14,6 +14,11 @@ namespace Graphics
         [STAThread]
         static void Main(string[] args)
         {
+            if (args.Length == 2 && args[0] == "--zeta-tour-info")
+            {
+                ZetaVideoTourForm.ExportInfo(args[1]);
+                return;
+            }
             // publish: graph.riemann.zero_index.grid.export
             if (args.Length == 3 && args[0] == "--zeta-zero-index-grids")
             {
@@ -148,12 +153,23 @@ namespace Graphics
             Application.SetHighDpiMode(HighDpiMode.SystemAware);
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            if (args.Length == 1 && args[0] == "--zeta-surface-lab")
+            if (args.Length == 2 && args[0] == "--zeta-viewer-smoke")
             {
-                if (!ZetaSurfaceLauncher.Open()) Environment.ExitCode = 1;
+                Application.Run(new ZetaSurfaceViewer(smokePath: args[1]));
                 return;
             }
-            Application.Run(args.Length == 1 && args[0] == "--continuation-lab" ? (Form)new ZetaContinuationForm()
+            if (args.Length >= 1 && args.Length <= 2 && args[0] == "--zeta-surface-lab")
+            {
+                if (args.Length == 2 && Array.IndexOf(ZetaSurfaceLauncher.TourPresets, args[1]) < 0)
+                {
+                    Environment.ExitCode = 2;
+                    return;
+                }
+                Application.Run(new ZetaSurfaceViewer(preset: args.Length == 2 ? args[1] : null));
+                return;
+            }
+            Application.Run(args.Length == 1 && args[0] == "--zeta-video-tour" ? (Form)new ZetaVideoTourForm()
+                : args.Length == 1 && args[0] == "--continuation-lab" ? (Form)new ZetaContinuationForm()
                 : args.Length == 1 && args[0] == "--switch-lab" ? (Form)new ZetaSwitchForm()
                 : args.Length == 1 && args[0] == "--zero-lab" ? (Form)new ZeroMotionForm()
                 : args.Length == 1 && args[0] == "--prime-lab" ? (Form)new PrimePhaseForm()

@@ -1,0 +1,22 @@
+trace-id 'graph.riemann.video.math.**' -> 32 role sites in 7 files
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.check.jl:3:[define] # defines: graph.riemann.video.math.julia
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.check.jl:4:[produce] # publish: graph.riemann.video.math.julia
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.check.jl:109:[define]         traceId="graph.riemann.video.math.julia",passed=passed,completedUtc=string(now(UTC)),
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.results.json:2:[define]     "traceId": "graph.riemann.video.math.julia",
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.trace.txt:1:[define] trace-id 'graph.riemann.video.math.julia' -> 4 role sites in 2 files
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.trace.txt:2:[define] C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.check.jl:3:[define] # defines: graph.riemann.video.math.julia
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.trace.txt:3:[produce] C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.check.jl:4:[produce] # publish: graph.riemann.video.math.julia
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.trace.txt:4:[define] C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.check.jl:109:[define]         traceId="graph.riemann.video.math.julia",passed=passed,completedUtc=string(now(UTC)),
+C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.trace.txt:5:[define] C:/src/graph2\research\zeta-video\math\julia\main.maths.riemann.video.julia.results.json:2:[define]     "traceId": "graph.riemann.video.math.julia",
+C:/src/graph2\research\zeta-video\math\main.maths.riemann.video.math.acceptance.json:3:[define]   "traceId": "graph.riemann.video.math.acceptance",
+C:/src/graph2\research\zeta-video\math\main.maths.riemann.video.math.handoff.complete.md:1:[produce] publish: graph.riemann.video.math.acceptance
+C:/src/graph2\research\zeta-video\math\main.maths.riemann.video.math.handoff.complete.md:2:[consume] consumer: graph.riemann.video.math.audit
+C:/src/graph2\research\zeta-video\math\main.maths.riemann.video.math.handoff.complete.md:3:[consume] consumer: graph.riemann.video.math.scale
+C:/src/graph2\research\zeta-video\math\main.maths.riemann.video.math.handoff.complete.md:4:[consume] consumer: graph.riemann.video.math.julia
+C:/src/graph2\warps\main.maths.riemann.video.math.complete.md:2:[define] defines: graph.riemann.video.math
+C:/src/graph2\warps\main.maths.riemann.video.math.complete.md:3:[consume] consumer: graph.riemann.video.math.audit
+C:/src/graph2\warps\main.maths.riemann.video.math.complete.md:4:[consume] consumer: graph.riemann.video.math.carbon
+C:/src/graph2\warps\main.maths.riemann.video.math.complete.md:5:[consume] consumer: graph.riemann.video.math.julia
+C:/src/graph2\warps\main.maths.riemann.video.math.complete.md:6:[consume] consumer: graph.riemann.video.math.scale
+C:/src/graph2\warps\main.maths.riemann.video.math.complete.md:7:[produce] publish: graph.riemann.video.math.acceptance
+C:/src/graph2\warps\main.maths.riemann.video.production.current.md:3:[consume] consumer: graph.riemann.video.math

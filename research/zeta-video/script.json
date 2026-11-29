@@ -1,0 +1,52 @@
+{
+  "title": "A New Perspective on the Riemann Hypothesis: Zeta in Color and 3D",
+  "subtitle": "Following zeros, visualizing slopes, and connecting to primes",
+  "trace_id": "graph.riemann.video.production.script",
+  "author": "Mark Noon, independent researcher",
+  "chapters": [
+    {
+      "id": "01_overview", "visual_kind": "overview", "title": "Zeta in color and 3D",
+      "narration": "What happens when a complex function becomes a shape we can walk around? This is Graph Two, an exploratory visualization of the Riemann zeta function. The opening ribbons are an artistic introduction. The scientific scenes that follow come from computed zeta values. We will explore a strip of inputs, follow its zeros, explain exactly what the colors measure, and connect the picture to prime numbers. The aim is a reproducible way to inspect mathematics. A beautiful image can suggest questions. Equations and independent checks tell us which interpretations survive."
+    },
+    {
+      "id": "01b_history", "visual_kind": "history", "title": "How people have pictured zeta",
+      "narration": "There is a long visual tradition behind this experiment. Equations and paper sketches organize the problem; contour plots trace equal real or imaginary values. Where the two zero contours meet, both parts vanish. Phase plots instead use hue for the angle of the complex output. Elias Wegert's twenty ten paper explains this approach and includes zeta. Jeffrey Stopple's teaching pages show level curves, argument colors, and animated output curves. N I S T also presents magnitude surfaces in three dimensions and Hardy Z graphs along the critical line. These are complementary views, each preserving some information and emphasizing different features. Graph Two builds on that tradition. Here, two output components become spatial directions, color measures derivative magnitude, and linked panels expose inputs, residuals, and prime power comparisons. The people shown are illustrative scenes, not archival footage of these authors."
+    },
+    {
+      "id": "02_geometry", "visual_kind": "geometry", "title": "Why the surface looks like ribbons",
+      "narration": "Write the input as sigma plus i times t. Sigma runs from zero to one, and t runs from one to one hundred and one. At each input, zeta returns a real part and an imaginary part. We place those two outputs horizontally around a vertical axis, while height records t. Holding sigma fixed draws a curve. Joining neighboring curves makes the ribbon-like surface. It can twist, turn, and overlap in this display. The input coordinate sigma is still available in a linked view, because the output picture alone can hide which input produced a point. These are actual function values, rather than a prescribed spiral. A fold in the image is something to investigate, not automatically a new singularity or a prime number."
+    },
+    {
+      "id": "03_coloring", "visual_kind": "coloring", "title": "Colors measure local sensitivity",
+      "narration": "The colors answer a different question from the shape. How quickly does the imaginary part change when we move through the input plane? Its two partial derivatives form a gradient. For an analytic function, the Cauchy Riemann equations make the magnitude of this gradient equal to the magnitude of zeta prime. Cool colors indicate slower local change, and warm colors faster change. We keep one color scale across these scenes, so colors remain comparable. An optional grayscale layer uses the same derivative magnitude to adjust brightness. This measures sensitivity in the original sigma and t coordinates. It is not the apparent steepness caused by stretching an axis, changing the camera, or compressing the displayed radius. Color alone is not a primality test."
+    },
+    {
+      "id": "04_zeros", "visual_kind": "zeros", "title": "What an axis crossing really means",
+      "narration": "In the raw output view, distance from the vertical axis is the magnitude of zeta. The reason is simple: square the real and imaginary outputs, add them, and take the square root. Therefore, reaching that axis means both parts vanish. Crossing only one coordinate plane does not suffice. We refined twenty nine candidate zeros in this finite window, allowing both sigma and t to move. Their sigma coordinates agree numerically with one half. At the stored floating point coordinates, the largest high precision residual is about two times ten to the minus fourteen. Separate Hardy Z sign checks provide another numerical cross-check. These are finite numerical checks, not interval-certified completeness. The linked input view shows the critical line at sigma equals one half without forcing points onto it."
+    },
+    {
+      "id": "05_compression", "visual_kind": "compression", "title": "Change the scale, preserve the zeros",
+      "narration": "Large excursions can hide the small details near an axis crossing. Graph Two can replace radius r with inverse hyperbolic sine of r, while preserving the direction of the complex value. This compresses large radii smoothly. Its inverse is hyperbolic sine, so zero radius remains zero, and every positive radius remains positive. Phase and zero locations are preserved. Distances, curvature, and the apparent width of a ribbon change. Toggle between raw and compressed views before interpreting a feature. Our colors continue to use the original derivative, rather than a derivative of the compressed picture."
+    },
+    {
+      "id": "06_proof", "visual_kind": "proof", "title": "Separate identities, computation, and proof",
+      "narration": "There are three kinds of evidence here. First, elementary identities prove why the output axis detects zeros and why the gradient color equals the magnitude of zeta prime. Second, independent high precision calculations test the numerical implementation over a stated finite range. Third, an external theorem addresses all nontrivial zeros. In November twenty twenty six, Levent Alpoge, working with Claude, announced a proof of the Riemann Hypothesis. The Lean community and Mathlib statement, with independent verification documented by Andrew Sutherland at M I T, reports certification of the formal proof. We cite those sources explicitly. We have not rebuilt that formal proof locally. It constrains where zeros may occur; it does not calculate this mesh or change the zeta function. Our visualization illustrates the consequence and records its own numerical evidence."
+    },
+    {
+      "id": "07_primes", "visual_kind": "primes", "title": "Zeros contribute waves, not prime labels",
+      "narration": "The connection to primes comes through the classical explicit formula. Its target here is the Chebyshev psi function: a staircase that jumps at prime powers, with weight equal to the logarithm of the underlying prime. At a jump, the zero sum targets the midpoint of the two sides. Every conjugate pair of zeros contributes an oscillation whose phase involves the zero height times the logarithm of x. One zero affects the whole curve; it does not label one prime. Compare zero, five, ten, and twenty nine pairs against an independently calculated reference through one hundred. Across ninety eight half integer sample points, the root mean square error falls from about one point five four to zero point six five with twenty nine pairs. Improvement need not be monotone at every point. The finite sum is an approximation, not an instant prime detector."
+    },
+    {
+      "id": "08_scale", "visual_kind": "scale", "title": "What carries to higher heights?",
+      "narration": "The exact coordinate and color identities continue to hold wherever zeta is analytic. Numerical settings do not automatically carry over. We tested five sigma values at several larger heights against fifty digit reference calculations. Keeping the original one hundred and twenty eight summation terms eventually fails badly. At height ten thousand, raising the summation cutoff to five thousand and sixty four reduced the largest zeta error in those five probes to about five times ten to the minus ten. That is encouraging, but it is a sparse test, not validation of an entire high altitude surface. Higher scale work needs adaptive evaluation, precision checks, and finer sampling where geometry changes rapidly. A smoother movie is not evidence of a more accurate calculation."
+    },
+    {
+      "id": "09_novelty", "visual_kind": "novelty", "title": "An instrument for asking better questions",
+      "narration": "Phase coloring, three dimensional zeta plots, and zero based explicit formulas have substantial prior work. We do not claim to have invented those methods or discovered a new theorem. This project's contribution is their reproducible integration: actual complex output geometry, derivative colors, reversible radial compression, linked input coordinates, zero residuals, and a prime power comparison. That combination helps turn a visual impression into a testable question. Does a ribbon persist when the mesh is refined? Does it survive a change of camera or scale? Does a dark region correspond to a small derivative, or just lighting? Other researchers and students can reuse the data, change the experiment, and challenge the interpretation. Keeping those checks close to the picture is the useful part."
+    },
+    {
+      "id": "10_outro", "visual_kind": "outro", "title": "Explore the same views in Graph2",
+      "narration": "Open the Graph Two Windows application and choose Zeta three D surface to explore the same mathematics. Compare raw and compressed geometry, switch the color treatment, inspect an individual zero, and open the prime comparison. The public project, branch information, source references, and numerical receipts accompany this video. Mark Noon, an independent researcher, guided the exploration. A I tools assisted coding, analysis, writing, narration, and production. The scientific graphics come from recorded numerical data. Artistic scenes and stock footage are labeled separately. The result is a tool for seeing and checking relationships, and an invitation to build more careful experiments."
+    }
+  ]
+}

@@ -1,0 +1,1645 @@
+{
+    "traceId": "graph.riemann.video.math.julia",
+    "passed": true,
+    "completedUtc": "2026-11-29T15:06:11.432",
+    "environment": {
+        "julia": "1.12.0",
+        "specialFunctions": "2.9.2",
+        "json3": "1.14.3",
+        "arithmetic": "ComplexF64 / binary64"
+    },
+    "independentImplementation": {
+        "library": "SpecialFunctions.jl",
+        "method": "Independent library zeta implementation with reflection and its own finite sum/Stirling tail. It shares asymptotic-summation ideas with Euler–Maclaurin; this is implementation independence, not independence of every mathematical ingredient.",
+        "gradient": "Cauchy-circle discrete Fourier derivative using only SpecialFunctions.zeta values; 32 versus 64 nodes, radius .15.",
+        "pythonCalled": false,
+        "mpmathCalled": false
+    },
+    "serializedGridRounding": {
+        "decimalPlaces": 10,
+        "componentHalfUnit": 5.0e-11,
+        "complexEuclideanRoundingScale": 7.071067811865477e-11,
+        "interpretation": "Grid matrices are rounded to 10 decimals before JSON export. Reported discrepancies include this quantization as well as evaluator/roundoff differences; they are not raw evaluator-error estimates. Refined roots retain float64 values."
+    },
+    "thresholds": {
+        "value": 1.0e-9,
+        "gradient": 2.0e-8,
+        "derivativeCircleDoubling": 2.0e-8,
+        "rootResidual": 1.0e-9,
+        "control": 1.0e-13
+    },
+    "grid": {
+        "pointCount": 102051,
+        "sigmaColumns": 51,
+        "heightRows": 2001,
+        "maxAbsoluteDiscrepancy": 7.073957465744071e-11,
+        "maxScaledDiscrepancy": 7.065791326657302e-11,
+        "allFinite": true,
+        "worstPoint": {
+            "sigma": 0,
+            "t": 90.55000000000001,
+            "julia": {
+                "re": 9.06221376234981,
+                "im": 3.309680229650231
+            },
+            "recorded": {
+                "re": 9.0622137623,
+                "im": 3.3096802296
+            },
+            "absoluteError": 7.073957465744071e-11
+        },
+        "elapsedSeconds": 1.957222
+    },
+    "gradients": {
+        "probeCount": 55,
+        "maxComponentOrMagnitudeDiscrepancy": 5.005418302062026e-11,
+        "maxCircleDoublingDifference": 4.354792321283889e-13,
+        "probes": [
+            {
+                "sigma": 0,
+                "t": 1,
+                "juliaDerivative": {
+                    "re": 0.0834061573392407,
+                    "im": -0.5068470171675675
+                },
+                "inputGradient": {
+                    "dsigma": -0.5068470171675675,
+                    "dt": 0.0834061573392407,
+                    "magnitude": 0.5136637868234033
+                },
+                "absoluteErrors": {
+                    "dsigma": 3.243250112916485e-11,
+                    "dt": 3.924069402749808e-11,
+                    "magnitude": 2.3403279314493375e-11
+                },
+                "circleDoublingDifference": 2.7336071744532853e-16
+            },
+            {
+                "sigma": 0.2,
+                "t": 1,
+                "juliaDerivative": {
+                    "re": 0.21559959399548786,
+                    "im": -0.6026035973583528
+                },
+                "inputGradient": {
+                    "dsigma": -0.6026035973583528,
+                    "dt": 0.21559959399548786,
+                    "magnitude": 0.6400111565279523
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.1647241211251185e-11,
+                    "dt": 4.5121406611059456e-12,
+                    "magnitude": 2.795230713559249e-11
+                },
+                "circleDoublingDifference": 8.125323285481904e-16
+            },
+            {
+                "sigma": 0.5,
+                "t": 1,
+                "juliaDerivative": {
+                    "re": 0.558982477475462,
+                    "im": -0.648808213692399
+                },
+                "inputGradient": {
+                    "dsigma": -0.648808213692399,
+                    "dt": 0.558982477475462,
+                    "magnitude": 0.8563956493813635
+                },
+                "absoluteErrors": {
+                    "dsigma": 7.60091989349121e-12,
+                    "dt": 2.4537927245660285e-11,
+                    "magnitude": 1.8636536758265265e-11
+                },
+                "circleDoublingDifference": 1.336885555457667e-15
+            },
+            {
+                "sigma": 0.8,
+                "t": 1,
+                "juliaDerivative": {
+                    "re": 0.9635194261599447,
+                    "im": -0.3794704789595787
+                },
+                "inputGradient": {
+                    "dsigma": -0.3794704789595787,
+                    "dt": 0.9635194261599447,
+                    "magnitude": 1.0355517992787233
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.042133294746009e-11,
+                    "dt": 4.005529241624117e-11,
+                    "magnitude": 2.127675813312635e-11
+                },
+                "circleDoublingDifference": 2.2887833992611187e-16
+            },
+            {
+                "sigma": 1,
+                "t": 1,
+                "juliaDerivative": {
+                    "re": 1.0738089761157075,
+                    "im": -0.010079844187632522
+                },
+                "inputGradient": {
+                    "dsigma": -0.010079844187632522,
+                    "dt": 1.0738089761157075,
+                    "magnitude": 1.0738562848191144
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.2367478569030865e-11,
+                    "dt": 1.5707435352396715e-11,
+                    "magnitude": 1.9114487770366395e-11
+                },
+                "circleDoublingDifference": 1.0857539863889182e-15
+            },
+            {
+                "sigma": 0,
+                "t": 2,
+                "juliaDerivative": {
+                    "re": 0.21025099930755933,
+                    "im": -0.1768184780839166
+                },
+                "inputGradient": {
+                    "dsigma": -0.1768184780839166,
+                    "dt": 0.21025099930755933,
+                    "magnitude": 0.2747185048403908
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.6083412379686024e-11,
+                    "dt": 7.559342041218997e-12,
+                    "magnitude": 4.0390801814282895e-11
+                },
+                "circleDoublingDifference": 5.117875266520903e-16
+            },
+            {
+                "sigma": 0.2,
+                "t": 2,
+                "juliaDerivative": {
+                    "re": 0.2436980147553503,
+                    "im": -0.16708950964443
+                },
+                "inputGradient": {
+                    "dsigma": -0.16708950964443,
+                    "dt": 0.2436980147553503,
+                    "magnitude": 0.29547863988605844
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.443001522247414e-11,
+                    "dt": 4.464970060347184e-11,
+                    "magnitude": 1.3941570120579172e-11
+                },
+                "circleDoublingDifference": 1.4946834900704541e-16
+            },
+            {
+                "sigma": 0.5,
+                "t": 2,
+                "juliaDerivative": {
+                    "re": 0.29112134073055906,
+                    "im": -0.1311510453965931
+                },
+                "inputGradient": {
+                    "dsigma": -0.1311510453965931,
+                    "dt": 0.29112134073055906,
+                    "magnitude": 0.3192995955797274
+                },
+                "absoluteErrors": {
+                    "dsigma": 3.4068858845159866e-12,
+                    "dt": 3.055905528626113e-11,
+                    "magnitude": 2.0272561407352896e-11
+                },
+                "circleDoublingDifference": 3.7238012298709097e-16
+            },
+            {
+                "sigma": 0.8,
+                "t": 2,
+                "juliaDerivative": {
+                    "re": 0.32185894255038855,
+                    "im": -0.07086792425257496
+                },
+                "inputGradient": {
+                    "dsigma": -0.07086792425257496,
+                    "dt": 0.32185894255038855,
+                    "magnitude": 0.32956856887076325
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.742503612042981e-11,
+                    "dt": 4.9611426078399745e-11,
+                    "magnitude": 2.9236779663932566e-11
+                },
+                "circleDoublingDifference": 1.0980128164946024e-15
+            },
+            {
+                "sigma": 1,
+                "t": 2,
+                "juliaDerivative": {
+                    "re": 0.3263480563992307,
+                    "im": -0.022535667957613595
+                },
+                "inputGradient": {
+                    "dsigma": -0.022535667957613595,
+                    "dt": 0.3263480563992307,
+                    "magnitude": 0.32712522104822683
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.238640341491795e-11,
+                    "dt": 7.69273533762771e-13,
+                    "magnitude": 4.822681143323848e-11
+                },
+                "circleDoublingDifference": 2.2679146054755153e-16
+            },
+            {
+                "sigma": 0,
+                "t": 6,
+                "juliaDerivative": {
+                    "re": 0.1176912106995906,
+                    "im": -0.1849002033321446
+                },
+                "inputGradient": {
+                    "dsigma": -0.1849002033321446,
+                    "dt": 0.1176912106995906,
+                    "magnitude": 0.21917870851933555
+                },
+                "absoluteErrors": {
+                    "dsigma": 3.214459254330393e-11,
+                    "dt": 4.094086181183343e-13,
+                    "magnitude": 1.9335533174569264e-11
+                },
+                "circleDoublingDifference": 1.2412670766236366e-15
+            },
+            {
+                "sigma": 0.2,
+                "t": 6,
+                "juliaDerivative": {
+                    "re": 0.10464951458869198,
+                    "im": -0.17502459070563214
+                },
+                "inputGradient": {
+                    "dsigma": -0.17502459070563214,
+                    "dt": 0.10464951458869198,
+                    "magnitude": 0.2039243199211975
+                },
+                "absoluteErrors": {
+                    "dsigma": 5.6321336483478035e-12,
+                    "dt": 1.1308010083865838e-11,
+                    "magnitude": 2.1197488209168114e-11
+                },
+                "circleDoublingDifference": 1.813110537742962e-15
+            },
+            {
+                "sigma": 0.5,
+                "t": 6,
+                "juliaDerivative": {
+                    "re": 0.08794486060254639,
+                    "im": -0.159669864480787
+                },
+                "inputGradient": {
+                    "dsigma": -0.159669864480787,
+                    "dt": 0.08794486060254639,
+                    "magnitude": 0.1822875863291689
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.9213020063801878e-11,
+                    "dt": 2.5463936514924512e-12,
+                    "magnitude": 2.916888952597674e-11
+                },
+                "circleDoublingDifference": 3.0988202114215594e-15
+            },
+            {
+                "sigma": 0.8,
+                "t": 6,
+                "juliaDerivative": {
+                    "re": 0.07417254405995492,
+                    "im": -0.14415581932102925
+                },
+                "inputGradient": {
+                    "dsigma": -0.14415581932102925,
+                    "dt": 0.07417254405995492,
+                    "magnitude": 0.1621186804055695
+                },
+                "absoluteErrors": {
+                    "dsigma": 2.1029261665361787e-11,
+                    "dt": 4.004507836441462e-11,
+                    "magnitude": 5.569517069758945e-12
+                },
+                "circleDoublingDifference": 2.665835984225005e-16
+            },
+            {
+                "sigma": 1,
+                "t": 6,
+                "juliaDerivative": {
+                    "re": 0.06636377626311094,
+                    "im": -0.1339426374512348
+                },
+                "inputGradient": {
+                    "dsigma": -0.1339426374512348,
+                    "dt": 0.06636377626311094,
+                    "magnitude": 0.14948170766783866
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.8765186333454835e-11,
+                    "dt": 3.6889061250100497e-11,
+                    "magnitude": 3.2161329155400153e-11
+                },
+                "circleDoublingDifference": 3.11864493316497e-16
+            },
+            {
+                "sigma": 0,
+                "t": 14.15,
+                "juliaDerivative": {
+                    "re": 1.1636011865311717,
+                    "im": 0.2755704788587374
+                },
+                "inputGradient": {
+                    "dsigma": 0.2755704788587374,
+                    "dt": 1.1636011865311717,
+                    "magnitude": 1.1957871090270142
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.12626044443698e-11,
+                    "dt": 3.117173186240052e-11,
+                    "magnitude": 2.7014168679784234e-11
+                },
+                "circleDoublingDifference": 3.2524987315186165e-15
+            },
+            {
+                "sigma": 0.2,
+                "t": 14.15,
+                "juliaDerivative": {
+                    "re": 0.9955825851524,
+                    "im": 0.1981850232647096
+                },
+                "inputGradient": {
+                    "dsigma": 0.1981850232647096,
+                    "dt": 0.9955825851524,
+                    "magnitude": 1.015116735801932
+                },
+                "absoluteErrors": {
+                    "dsigma": 3.529040948357931e-11,
+                    "dt": 4.760003502468635e-11,
+                    "magnitude": 1.9320101074526974e-12
+                },
+                "circleDoublingDifference": 1.2412670766236366e-15
+            },
+            {
+                "sigma": 0.5,
+                "t": 14.15,
+                "juliaDerivative": {
+                    "re": 0.7867512977437012,
+                    "im": 0.1152776025830755
+                },
+                "inputGradient": {
+                    "dsigma": 0.1152776025830755,
+                    "dt": 0.7867512977437012,
+                    "magnitude": 0.7951518912501557
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.6924503465354235e-11,
+                    "dt": 4.370126482911019e-11,
+                    "magnitude": 4.984423984666364e-11
+                },
+                "circleDoublingDifference": 1.1379786002407855e-15
+            },
+            {
+                "sigma": 0.8,
+                "t": 14.15,
+                "juliaDerivative": {
+                    "re": 0.6209473093308098,
+                    "im": 0.061073883683721714
+                },
+                "inputGradient": {
+                    "dsigma": 0.061073883683721714,
+                    "dt": 0.6209473093308098,
+                    "magnitude": 0.62394357135352
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.6278284276083355e-11,
+                    "dt": 3.080979915637272e-11,
+                    "magnitude": 4.648004203744449e-11
+                },
+                "circleDoublingDifference": 6.473657049138938e-16
+            },
+            {
+                "sigma": 1,
+                "t": 14.15,
+                "juliaDerivative": {
+                    "re": 0.5300854522103947,
+                    "im": 0.03627224080473534
+                },
+                "inputGradient": {
+                    "dsigma": 0.03627224080473534,
+                    "dt": 0.5300854522103947,
+                    "magnitude": 0.531325006091465
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.7353371224190255e-12,
+                    "dt": 1.0394685112657953e-11,
+                    "magnitude": 8.534950524108353e-12
+                },
+                "circleDoublingDifference": 1.1295700899707568e-16
+            },
+            {
+                "sigma": 0,
+                "t": 21,
+                "juliaDerivative": {
+                    "re": 2.034979036988708,
+                    "im": -0.47720710434926955
+                },
+                "inputGradient": {
+                    "dsigma": -0.47720710434926955,
+                    "dt": 2.034979036988708,
+                    "magnitude": 2.090183317660177
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.926953289796643e-11,
+                    "dt": 1.1291856338857542e-11,
+                    "magnitude": 3.9823255804094515e-11
+                },
+                "circleDoublingDifference": 4.119810118670014e-15
+            },
+            {
+                "sigma": 0.2,
+                "t": 21,
+                "juliaDerivative": {
+                    "re": 1.5990122396520687,
+                    "im": -0.356762067788709
+                },
+                "inputGradient": {
+                    "dsigma": -0.356762067788709,
+                    "dt": 1.5990122396520687,
+                    "magnitude": 1.6383282075243655
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.1291023671589073e-11,
+                    "dt": 4.7931214552932033e-11,
+                    "magnitude": 2.4365398587633535e-11
+                },
+                "circleDoublingDifference": 2.010699415441723e-15
+            },
+            {
+                "sigma": 0.5,
+                "t": 21,
+                "juliaDerivative": {
+                    "re": 1.1181013637610713,
+                    "im": -0.21966587222351125
+                },
+                "inputGradient": {
+                    "dsigma": -0.21966587222351125,
+                    "dt": 1.1181013637610713,
+                    "magnitude": 1.1394752103771646
+                },
+                "absoluteErrors": {
+                    "dsigma": 2.351124850363817e-11,
+                    "dt": 3.8928638090851564e-11,
+                    "magnitude": 2.283551125970007e-11
+                },
+                "circleDoublingDifference": 1.1133411481696098e-15
+            },
+            {
+                "sigma": 0.8,
+                "t": 21,
+                "juliaDerivative": {
+                    "re": 0.7859661803869813,
+                    "im": -0.12397285319758664
+                },
+                "inputGradient": {
+                    "dsigma": -0.12397285319758664,
+                    "dt": 0.7859661803869813,
+                    "magnitude": 0.7956834201125792
+                },
+                "absoluteErrors": {
+                    "dsigma": 2.413361177566742e-12,
+                    "dt": 1.301869723135951e-11,
+                    "magnitude": 1.2579159935910411e-11
+                },
+                "circleDoublingDifference": 1.4304896245381992e-15
+            },
+            {
+                "sigma": 1,
+                "t": 21,
+                "juliaDerivative": {
+                    "re": 0.6233999547960624,
+                    "im": -0.07790886926956826
+                },
+                "inputGradient": {
+                    "dsigma": -0.07790886926956826,
+                    "dt": 0.6233999547960624,
+                    "magnitude": 0.6282493896141844
+                },
+                "absoluteErrors": {
+                    "dsigma": 3.043174046091224e-11,
+                    "dt": 3.937628001438043e-12,
+                    "magnitude": 1.4184431407215925e-11
+                },
+                "circleDoublingDifference": 1.1866928732135989e-15
+            },
+            {
+                "sigma": 0,
+                "t": 36,
+                "juliaDerivative": {
+                    "re": -3.5093262579479356,
+                    "im": 4.128946327557506
+                },
+                "inputGradient": {
+                    "dsigma": 4.128946327557506,
+                    "dt": -3.5093262579479356,
+                    "magnitude": 5.418816158587914
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.249400831213279e-11,
+                    "dt": 4.793543340042561e-11,
+                    "magnitude": 1.2086331935279304e-11
+                },
+                "circleDoublingDifference": 3.552713678800501e-15
+            },
+            {
+                "sigma": 0.2,
+                "t": 36,
+                "juliaDerivative": {
+                    "re": -2.5869762116994117,
+                    "im": 2.9987467070106413
+                },
+                "inputGradient": {
+                    "dsigma": 2.9987467070106413,
+                    "dt": -2.5869762116994117,
+                    "magnitude": 3.960420145982722
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.06412656464272e-11,
+                    "dt": 5.88418203051333e-13,
+                    "magnitude": 1.7278178887636386e-11
+                },
+                "circleDoublingDifference": 2.9962037816902763e-14
+            },
+            {
+                "sigma": 0.5,
+                "t": 36,
+                "juliaDerivative": {
+                    "re": -1.664908433951782,
+                    "im": 1.861179555476522
+                },
+                "inputGradient": {
+                    "dsigma": 1.861179555476522,
+                    "dt": -1.664908433951782,
+                    "magnitude": 2.497180296087481
+                },
+                "absoluteErrors": {
+                    "dsigma": 2.3477886301748185e-11,
+                    "dt": 4.8218096182495174e-11,
+                    "magnitude": 1.2518874825673265e-11
+                },
+                "circleDoublingDifference": 4.083327234985902e-14
+            },
+            {
+                "sigma": 0.8,
+                "t": 36,
+                "juliaDerivative": {
+                    "re": -1.0951545427254226,
+                    "im": 1.1592849998950074
+                },
+                "inputGradient": {
+                    "dsigma": 1.1592849998950074,
+                    "dt": -1.0951545427254226,
+                    "magnitude": 1.5947743362098905
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.992450897134404e-12,
+                    "dt": 2.542255295168161e-11,
+                    "magnitude": 9.89053283717567e-12
+                },
+                "circleDoublingDifference": 3.155846784686366e-15
+            },
+            {
+                "sigma": 1,
+                "t": 36,
+                "juliaDerivative": {
+                    "re": -0.839085501923577,
+                    "im": 0.8472711308053951
+                },
+                "inputGradient": {
+                    "dsigma": 0.8472711308053951,
+                    "dt": -0.839085501923577,
+                    "magnitude": 1.1924482582630551
+                },
+                "absoluteErrors": {
+                    "dsigma": 5.395017765863486e-12,
+                    "dt": 2.3577029217847212e-11,
+                    "magnitude": 3.6944891590451334e-11
+                },
+                "circleDoublingDifference": 3.937771853250327e-15
+            },
+            {
+                "sigma": 0,
+                "t": 51,
+                "juliaDerivative": {
+                    "re": -1.4575780853296052,
+                    "im": -5.530079131848506
+                },
+                "inputGradient": {
+                    "dsigma": -5.530079131848506,
+                    "dt": -1.4575780853296052,
+                    "magnitude": 5.7189430036799145
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.850608803508294e-11,
+                    "dt": 2.9605207174654424e-11,
+                    "magnitude": 2.0085266783098632e-11
+                },
+                "circleDoublingDifference": 3.32392689686251e-14
+            },
+            {
+                "sigma": 0.2,
+                "t": 51,
+                "juliaDerivative": {
+                    "re": -1.0713700379346864,
+                    "im": -3.669655895940188
+                },
+                "inputGradient": {
+                    "dsigma": -3.669655895940188,
+                    "dt": -1.0713700379346864,
+                    "magnitude": 3.8228534045648095
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.0187853045381416e-11,
+                    "dt": 3.468647591375884e-11,
+                    "magnitude": 3.519051716693866e-11
+                },
+                "circleDoublingDifference": 5.5688503603976495e-15
+            },
+            {
+                "sigma": 0.5,
+                "t": 51,
+                "juliaDerivative": {
+                    "re": -0.6621705486766086,
+                    "im": -2.013499757160985
+                },
+                "inputGradient": {
+                    "dsigma": -2.013499757160985,
+                    "dt": -0.6621705486766086,
+                    "magnitude": 2.119587485248492
+                },
+                "absoluteErrors": {
+                    "dsigma": 3.90150134421674e-11,
+                    "dt": 2.3391399928129886e-11,
+                    "magnitude": 4.849232126957759e-11
+                },
+                "circleDoublingDifference": 6.311693569372732e-15
+            },
+            {
+                "sigma": 0.8,
+                "t": 51,
+                "juliaDerivative": {
+                    "re": -0.398446484908503,
+                    "im": -1.1341424795876354
+                },
+                "inputGradient": {
+                    "dsigma": -1.1341424795876354,
+                    "dt": -0.398446484908503,
+                    "magnitude": 1.202097652165219
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.2364553825250368e-11,
+                    "dt": 8.502976100999149e-12,
+                    "magnitude": 3.4781066915456904e-11
+                },
+                "circleDoublingDifference": 3.451079653686751e-15
+            },
+            {
+                "sigma": 1,
+                "t": 51,
+                "juliaDerivative": {
+                    "re": -0.2785735776671834,
+                    "im": -0.7890984394471589
+                },
+                "inputGradient": {
+                    "dsigma": -0.7890984394471589,
+                    "dt": -0.2785735776671834,
+                    "magnitude": 0.8368270940357009
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.715883239470031e-11,
+                    "dt": 3.281663829568515e-11,
+                    "magnitude": 3.5700886691358846e-11
+                },
+                "circleDoublingDifference": 2.7844251801988247e-15
+            },
+            {
+                "sigma": 0,
+                "t": 71,
+                "juliaDerivative": {
+                    "re": -8.402170631313968,
+                    "im": 0.3661106565184938
+                },
+                "inputGradient": {
+                    "dsigma": 0.3661106565184938,
+                    "dt": -8.402170631313968,
+                    "magnitude": 8.41014318133356
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.849376207729847e-11,
+                    "dt": 1.396749382820417e-11,
+                    "magnitude": 3.355893340994953e-11
+                },
+                "circleDoublingDifference": 3.270035600691108e-14
+            },
+            {
+                "sigma": 0.2,
+                "t": 71,
+                "juliaDerivative": {
+                    "re": -5.127699669509496,
+                    "im": 0.30828503560844595
+                },
+                "inputGradient": {
+                    "dsigma": 0.30828503560844595,
+                    "dt": -5.127699669509496,
+                    "magnitude": 5.136958590826667
+                },
+                "absoluteErrors": {
+                    "dsigma": 8.445966148684647e-12,
+                    "dt": 9.495515485014039e-12,
+                    "magnitude": 2.666666887307656e-11
+                },
+                "circleDoublingDifference": 1.0159142786630247e-13
+            },
+            {
+                "sigma": 0.5,
+                "t": 71,
+                "juliaDerivative": {
+                    "re": -2.4251642368797794,
+                    "im": 0.18233678788096824
+                },
+                "inputGradient": {
+                    "dsigma": 0.18233678788096824,
+                    "dt": -2.4251642368797794,
+                    "magnitude": 2.4320091036127787
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.9031748399456205e-11,
+                    "dt": 2.02207139921029e-11,
+                    "magnitude": 1.2778667013435552e-11
+                },
+                "circleDoublingDifference": 2.3417565181227142e-14
+            },
+            {
+                "sigma": 0.8,
+                "t": 71,
+                "juliaDerivative": {
+                    "re": -1.133008175149136,
+                    "im": 0.07391130771272543
+                },
+                "inputGradient": {
+                    "dsigma": 0.07391130771272543,
+                    "dt": -1.133008175149136,
+                    "magnitude": 1.1354164021902189
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.2725431819404776e-11,
+                    "dt": 4.913602857925525e-11,
+                    "magnitude": 9.781064846947629e-12
+                },
+                "circleDoublingDifference": 2.0053283331865004e-15
+            },
+            {
+                "sigma": 1,
+                "t": 71,
+                "juliaDerivative": {
+                    "re": -0.6766073357988055,
+                    "im": 0.021034261436027747
+                },
+                "inputGradient": {
+                    "dsigma": 0.021034261436027747,
+                    "dt": -0.6766073357988055,
+                    "magnitude": 0.6769342117302957
+                },
+                "absoluteErrors": {
+                    "dsigma": 3.602774675814935e-11,
+                    "dt": 1.194488952194206e-12,
+                    "magnitude": 3.029565487366881e-11
+                },
+                "circleDoublingDifference": 1.4475537224895361e-15
+            },
+            {
+                "sigma": 0,
+                "t": 91,
+                "juliaDerivative": {
+                    "re": -14.538852809689844,
+                    "im": 9.373083914113154
+                },
+                "inputGradient": {
+                    "dsigma": 9.373083914113154,
+                    "dt": -14.538852809689844,
+                    "magnitude": 17.298350877549947
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.3153922395758855e-11,
+                    "dt": 1.0155432050851232e-11,
+                    "magnitude": 5.005418302062026e-11
+                },
+                "circleDoublingDifference": 4.354792321283889e-13
+            },
+            {
+                "sigma": 0.2,
+                "t": 91,
+                "juliaDerivative": {
+                    "re": -9.43069687495731,
+                    "im": 5.869567216650803
+                },
+                "inputGradient": {
+                    "dsigma": 5.869567216650803,
+                    "dt": -9.43069687495731,
+                    "magnitude": 11.108098975887431
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.9197090845609637e-11,
+                    "dt": 4.269118392130622e-11,
+                    "magnitude": 1.2569500995596172e-11
+                },
+                "circleDoublingDifference": 1.1580429779916287e-13
+            },
+            {
+                "sigma": 0.5,
+                "t": 91,
+                "juliaDerivative": {
+                    "re": -5.08909082516813,
+                    "im": 2.9520893031756867
+                },
+                "inputGradient": {
+                    "dsigma": 2.9520893031756867,
+                    "dt": -5.08909082516813,
+                    "magnitude": 5.883338905819955
+                },
+                "absoluteErrors": {
+                    "dsigma": 2.4313440150081078e-11,
+                    "dt": 3.1869618055679894e-11,
+                    "magnitude": 1.9955592733822414e-11
+                },
+                "circleDoublingDifference": 1.6574525446794192e-13
+            },
+            {
+                "sigma": 0.8,
+                "t": 91,
+                "juliaDerivative": {
+                    "re": -2.867572778025848,
+                    "im": 1.514471823342255
+                },
+                "inputGradient": {
+                    "dsigma": 1.514471823342255,
+                    "dt": -2.867572778025848,
+                    "magnitude": 3.2429305482807513
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.225486627262853e-11,
+                    "dt": 2.5848212459322895e-11,
+                    "magnitude": 1.9248602711741114e-11
+                },
+                "circleDoublingDifference": 1.0367366991496098e-14
+            },
+            {
+                "sigma": 1,
+                "t": 91,
+                "juliaDerivative": {
+                    "re": -2.0070265895602404,
+                    "im": 0.9824069978560828
+                },
+                "inputGradient": {
+                    "dsigma": 0.9824069978560828,
+                    "dt": -2.0070265895602404,
+                    "magnitude": 2.2345646646804407
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.391720320739978e-11,
+                    "dt": 3.9759751047085956e-11,
+                    "magnitude": 1.9559465158636158e-11
+                },
+                "circleDoublingDifference": 4.637756528637165e-15
+            },
+            {
+                "sigma": 0,
+                "t": 100,
+                "juliaDerivative": {
+                    "re": -13.73419049290399,
+                    "im": -0.7056474120178591
+                },
+                "inputGradient": {
+                    "dsigma": -0.7056474120178591,
+                    "dt": -13.73419049290399,
+                    "magnitude": 13.752306234427076
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.7859047574120268e-11,
+                    "dt": 3.9896974612929625e-12,
+                    "magnitude": 2.7075230946138618e-11
+                },
+                "circleDoublingDifference": 1.5690813861196977e-13
+            },
+            {
+                "sigma": 0.2,
+                "t": 100,
+                "juliaDerivative": {
+                    "re": -8.11492275381359,
+                    "im": -0.43180780491508136
+                },
+                "inputGradient": {
+                    "dsigma": -0.43180780491508136,
+                    "dt": -8.11492275381359,
+                    "magnitude": 8.126403219182956
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.508138058881059e-11,
+                    "dt": 1.3589129821411916e-11,
+                    "magnitude": 1.7044143874045403e-11
+                },
+                "circleDoublingDifference": 2.476195599169572e-14
+            },
+            {
+                "sigma": 0.5,
+                "t": 100,
+                "juliaDerivative": {
+                    "re": -3.7273127096446665,
+                    "im": -0.19422870257382316
+                },
+                "inputGradient": {
+                    "dsigma": -0.19422870257382316,
+                    "dt": -3.7273127096446665,
+                    "magnitude": 3.732369867039195
+                },
+                "absoluteErrors": {
+                    "dsigma": 2.617683847461194e-11,
+                    "dt": 4.46664927267193e-11,
+                    "magnitude": 3.9194869572156676e-11
+                },
+                "circleDoublingDifference": 1.2410624989508195e-13
+            },
+            {
+                "sigma": 0.8,
+                "t": 100,
+                "juliaDerivative": {
+                    "re": -1.7502087044012091,
+                    "im": -0.07286626995611221
+                },
+                "inputGradient": {
+                    "dsigma": -0.07286626995611221,
+                    "dt": -1.7502087044012091,
+                    "magnitude": 1.751724864885772
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.388778229724721e-11,
+                    "dt": 1.2090328738167955e-12,
+                    "magnitude": 1.4227952149781231e-11
+                },
+                "circleDoublingDifference": 5.2240240535402524e-15
+            },
+            {
+                "sigma": 1,
+                "t": 100,
+                "juliaDerivative": {
+                    "re": -1.0783401468872176,
+                    "im": -0.02798204004463197
+                },
+                "inputGradient": {
+                    "dsigma": -0.02798204004463197,
+                    "dt": -1.0783401468872176,
+                    "magnitude": 1.0787031412551857
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.463197172954736e-11,
+                    "dt": 1.2782441771719277e-11,
+                    "magnitude": 4.4814152388994444e-11
+                },
+                "circleDoublingDifference": 4.771719477035306e-15
+            },
+            {
+                "sigma": 0,
+                "t": 101,
+                "juliaDerivative": {
+                    "re": 11.12025092575882,
+                    "im": 6.56656624142062
+                },
+                "inputGradient": {
+                    "dsigma": 6.56656624142062,
+                    "dt": 11.12025092575882,
+                    "magnitude": 12.914324328233546
+                },
+                "absoluteErrors": {
+                    "dsigma": 2.0619950191758107e-11,
+                    "dt": 4.1181280607816007e-11,
+                    "magnitude": 3.354649891207373e-11
+                },
+                "circleDoublingDifference": 1.4134320791860542e-13
+            },
+            {
+                "sigma": 0.2,
+                "t": 101,
+                "juliaDerivative": {
+                    "re": 6.3912700138853324,
+                    "im": 3.9743135142126214
+                },
+                "inputGradient": {
+                    "dsigma": 3.9743135142126214,
+                    "dt": 6.3912700138853324,
+                    "magnitude": 7.526187633831812
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.262145943314863e-11,
+                    "dt": 1.4667378422927868e-11,
+                    "magnitude": 3.1811886458399385e-11
+                },
+                "circleDoublingDifference": 8.379058453350832e-15
+            },
+            {
+                "sigma": 0.5,
+                "t": 101,
+                "juliaDerivative": {
+                    "re": 2.7617805409306104,
+                    "im": 1.9074326361455338
+                },
+                "inputGradient": {
+                    "dsigma": 1.9074326361455338,
+                    "dt": 2.7617805409306104,
+                    "magnitude": 3.3564461887085386
+                },
+                "absoluteErrors": {
+                    "dsigma": 4.553379895355647e-11,
+                    "dt": 3.0610625145754966e-11,
+                    "magnitude": 8.538503237787154e-12
+                },
+                "circleDoublingDifference": 3.350225599433224e-14
+            },
+            {
+                "sigma": 0.8,
+                "t": 101,
+                "juliaDerivative": {
+                    "re": 1.1692555840101215,
+                    "im": 0.9466776058015242
+                },
+                "inputGradient": {
+                    "dsigma": 0.9466776058015242,
+                    "dt": 1.1692555840101215,
+                    "magnitude": 1.5044457816966872
+                },
+                "absoluteErrors": {
+                    "dsigma": 1.5241141682054149e-12,
+                    "dt": 1.0121459226297702e-11,
+                    "magnitude": 3.312905505481467e-12
+                },
+                "circleDoublingDifference": 4.637756528637165e-15
+            },
+            {
+                "sigma": 1,
+                "t": 101,
+                "juliaDerivative": {
+                    "re": 0.6444038380639562,
+                    "im": 0.6095912115090745
+                },
+                "inputGradient": {
+                    "dsigma": 0.6095912115090745,
+                    "dt": 0.6444038380639562,
+                    "magnitude": 0.8870500277101955
+                },
+                "absoluteErrors": {
+                    "dsigma": 9.07451891407618e-12,
+                    "dt": 3.604383458366556e-11,
+                    "magnitude": 1.01955111020402e-11
+                },
+                "circleDoublingDifference": 2.7420485960113413e-15
+            }
+        ]
+    },
+    "roots": {
+        "count": 29,
+        "maxResidual": 5.890459651681838e-14,
+        "hardySignChanges": 29,
+        "checks": [
+            {
+                "index": 1,
+                "sigma": 0.5,
+                "t": 14.134725141734695,
+                "juliaValue": {
+                    "re": 1.5684068627175307e-15,
+                    "im": 2.7807617319908218e-15
+                },
+                "residual": 3.1925751200440125e-15,
+                "recordedValueDifference": 2.7025225598677667e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.015836977681794377,
+                    "zPlus": 0.015889108328600233,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 2,
+                "sigma": 0.5,
+                "t": 21.022039638771556,
+                "juliaValue": {
+                    "re": 4.328785593865625e-15,
+                    "im": 3.1537272793258353e-15
+                },
+                "residual": 5.35578009910998e-15,
+                "recordedValueDifference": 4.548415771519477e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.022760183714115607,
+                    "zPlus": -0.02271217873752701,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 3,
+                "sigma": 0.5,
+                "t": 25.01085758014569,
+                "juliaValue": {
+                    "re": 6.142655828433874e-15,
+                    "im": 8.305856002976952e-15
+                },
+                "residual": 1.0330511341108963e-14,
+                "recordedValueDifference": 9.875763638880821e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.02736250261089057,
+                    "zPlus": 0.027504753616767,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 4,
+                "sigma": 0.5,
+                "t": 30.424876125859512,
+                "juliaValue": {
+                    "re": -6.435824095873954e-16,
+                    "im": 4.126907149348824e-15
+                },
+                "residual": 4.176788351984902e-15,
+                "recordedValueDifference": 5.036633673259818e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.02619631745007042,
+                    "zPlus": -0.02595898131021577,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 5,
+                "sigma": 0.5,
+                "t": 32.93506158773919,
+                "juliaValue": {
+                    "re": -2.2863655413374318e-15,
+                    "im": 8.297182385597068e-15
+                },
+                "residual": 8.606433810149095e-15,
+                "recordedValueDifference": 6.041099868221259e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.027493647596159784,
+                    "zPlus": 0.027788676100519268,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 6,
+                "sigma": 0.5,
+                "t": 37.586178158825675,
+                "juliaValue": {
+                    "re": 6.201636426617085e-16,
+                    "im": 2.5032059758345326e-15
+                },
+                "residual": 2.578884080592448e-15,
+                "recordedValueDifference": 4.093535032756918e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.03880561820826066,
+                    "zPlus": -0.0386509829156551,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 7,
+                "sigma": 0.5,
+                "t": 40.9187190121475,
+                "juliaValue": {
+                    "re": 2.2013640910145682e-15,
+                    "im": 9.10556352540226e-15
+                },
+                "residual": 9.367886153041381e-15,
+                "recordedValueDifference": 4.578519845571427e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.029878539640486465,
+                    "zPlus": 0.02974161770610288,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 8,
+                "sigma": 0.5,
+                "t": 43.327073280915,
+                "juliaValue": {
+                    "re": 8.961581476896185e-15,
+                    "im": 8.376979665492001e-15
+                },
+                "residual": 1.2267181048762398e-14,
+                "recordedValueDifference": 1.2567483452775636e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.03645148134095536,
+                    "zPlus": -0.03688515669920339,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 9,
+                "sigma": 0.5,
+                "t": 48.00515088116716,
+                "juliaValue": {
+                    "re": 2.1597307275911248e-16,
+                    "im": 2.6142282782970483e-15
+                },
+                "residual": 2.6231343578255693e-15,
+                "recordedValueDifference": 1.8265323975859335e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.03164064362671097,
+                    "zPlus": 0.031076754890928288,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 10,
+                "sigma": 0.5,
+                "t": 49.7738324776723,
+                "juliaValue": {
+                    "re": -1.3078080285389149e-14,
+                    "im": -1.5724400947991768e-14
+                },
+                "residual": 2.045221183941455e-14,
+                "recordedValueDifference": 1.9627319531289042e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.028191670554014794,
+                    "zPlus": -0.028560565775502936,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 11,
+                "sigma": 0.5,
+                "t": 52.970321477714464,
+                "juliaValue": {
+                    "re": -5.093148125467906e-15,
+                    "im": 2.1429906460479486e-14
+                },
+                "residual": 2.2026825661743855e-14,
+                "recordedValueDifference": 1.4485287330557426e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.04843236050790635,
+                    "zPlus": 0.04862442774936782,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 12,
+                "sigma": 0.5,
+                "t": 56.44624769706339,
+                "juliaValue": {
+                    "re": -6.022959908591474e-15,
+                    "im": 6.989200884710556e-15
+                },
+                "residual": 9.226319692452621e-15,
+                "recordedValueDifference": 1.465800609494908e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.04747931423870646,
+                    "zPlus": -0.04723133746958061,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 13,
+                "sigma": 0.5,
+                "t": 59.34704400260235,
+                "juliaValue": {
+                    "re": 6.2155142144249e-15,
+                    "im": -3.2578106878844437e-15
+                },
+                "residual": 7.017545684055936e-15,
+                "recordedValueDifference": 7.031906978632126e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.028038808584186645,
+                    "zPlus": 0.02762682121653874,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 14,
+                "sigma": 0.5,
+                "t": 60.83177852460981,
+                "juliaValue": {
+                    "re": 1.0071804501521342e-14,
+                    "im": -1.0690233420707074e-15
+                },
+                "residual": 1.0128378785509436e-14,
+                "recordedValueDifference": 9.945351062936928e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.03267597111843567,
+                    "zPlus": -0.03348578669322497,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 15,
+                "sigma": 0.5,
+                "t": 65.1125440480816,
+                "juliaValue": {
+                    "re": -6.104491911962384e-15,
+                    "im": -9.927822453015267e-15
+                },
+                "residual": 1.1654461813477628e-14,
+                "recordedValueDifference": 3.032022185237272e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.046100843174156136,
+                    "zPlus": 0.04540370834349507,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 16,
+                "sigma": 0.5,
+                "t": 67.07981052949417,
+                "juliaValue": {
+                    "re": 1.280052452923286e-14,
+                    "im": 1.1721092846306291e-14
+                },
+                "residual": 1.7356193296204805e-14,
+                "recordedValueDifference": 2.537406112255521e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.0355967085581105,
+                    "zPlus": -0.03573804129215492,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 17,
+                "sigma": 0.5,
+                "t": 69.54640171117398,
+                "juliaValue": {
+                    "re": -6.912873051767576e-15,
+                    "im": 9.384854005034526e-15
+                },
+                "residual": 1.165604128877669e-14,
+                "recordedValueDifference": 4.5440888431291046e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.04363832489293019,
+                    "zPlus": 0.04380527961635074,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 18,
+                "sigma": 0.5,
+                "t": 72.0671576744819,
+                "juliaValue": {
+                    "re": -3.452099717193846e-15,
+                    "im": 6.629245763445368e-15
+                },
+                "residual": 7.474215132681705e-15,
+                "recordedValueDifference": 1.537824080861923e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.05907798939399553,
+                    "zPlus": -0.05949377088097611,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 19,
+                "sigma": 0.5,
+                "t": 75.70469069908393,
+                "juliaValue": {
+                    "re": 1.9149612451307974e-14,
+                    "im": -3.894454203567932e-15
+                },
+                "residual": 1.9541607676416425e-14,
+                "recordedValueDifference": 2.9788957325811624e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.03601950969006475,
+                    "zPlus": 0.03515679985994134,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 20,
+                "sigma": 0.5,
+                "t": 77.1448400688748,
+                "juliaValue": {
+                    "re": -1.9397677908372657e-14,
+                    "im": 3.112093915902392e-15
+                },
+                "residual": 1.964573838720157e-14,
+                "recordedValueDifference": 2.497606188850132e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.028967863263454345,
+                    "zPlus": -0.029324615875135372,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 21,
+                "sigma": 0.5,
+                "t": 79.33737502024937,
+                "juliaValue": {
+                    "re": 2.045065505829058e-14,
+                    "im": -1.596812959636651e-15
+                },
+                "residual": 2.0512900914820643e-14,
+                "recordedValueDifference": 2.0974553439028434e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.052389642260673885,
+                    "zPlus": 0.0531172525214305,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 22,
+                "sigma": 0.5,
+                "t": 82.91038085408603,
+                "juliaValue": {
+                    "re": 3.8066771956835055e-14,
+                    "im": -4.4951889432987e-14
+                },
+                "residual": 5.890459651681838e-14,
+                "recordedValueDifference": 5.833317356258226e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.052931113327394655,
+                    "zPlus": -0.0521342380472688,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 23,
+                "sigma": 0.5,
+                "t": 84.73549298051705,
+                "juliaValue": {
+                    "re": 2.179159630522065e-14,
+                    "im": 2.989969383193625e-14
+                },
+                "residual": 3.699818050625237e-14,
+                "recordedValueDifference": 3.497545326902624e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.04310304108252249,
+                    "zPlus": 0.043356968084563886,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 24,
+                "sigma": 0.5,
+                "t": 87.42527461312523,
+                "juliaValue": {
+                    "re": -2.4504703821648377e-14,
+                    "im": -1.875648074356473e-14
+                },
+                "residual": 3.085913283406426e-14,
+                "recordedValueDifference": 2.5052204213385283e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.03625960495354742,
+                    "zPlus": -0.03574721226267243,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 25,
+                "sigma": 0.5,
+                "t": 88.80911120763446,
+                "juliaValue": {
+                    "re": 2.1984150611054076e-14,
+                    "im": -9.825473767932635e-15
+                },
+                "residual": 2.4079925515952946e-14,
+                "recordedValueDifference": 9.686950223771176e-15,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.04296745163614768,
+                    "zPlus": 0.04408361035343649,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 26,
+                "sigma": 0.5,
+                "t": 92.49189927055849,
+                "juliaValue": {
+                    "re": 9.341214867591985e-15,
+                    "im": 3.244453317119422e-14
+                },
+                "residual": 3.3762494396878375e-14,
+                "recordedValueDifference": 1.800267591526745e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.060526377269507964,
+                    "zPlus": -0.05966654758751206,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 27,
+                "sigma": 0.5,
+                "t": 94.65134404051989,
+                "juliaValue": {
+                    "re": 1.1700709845463564e-15,
+                    "im": 2.4855117963795692e-14
+                },
+                "residual": 2.488264365181233e-14,
+                "recordedValueDifference": 2.3783761626915084e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.029856247496033033,
+                    "zPlus": 0.0293090982580599,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 28,
+                "sigma": 0.5,
+                "t": 95.87063422824531,
+                "juliaValue": {
+                    "re": 1.1698107760249599e-14,
+                    "im": 4.484260185400046e-15
+                },
+                "residual": 1.2528140906805604e-14,
+                "recordedValueDifference": 1.1103651875743e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": 0.033395095344689686,
+                    "zPlus": -0.03433960856208823,
+                    "signChange": true
+                }
+            },
+            {
+                "index": 29,
+                "sigma": 0.5,
+                "t": 98.83119421819369,
+                "juliaValue": {
+                    "re": -9.851494620072287e-15,
+                    "im": -3.651592916931179e-15
+                },
+                "residual": 1.0506477862742356e-14,
+                "recordedValueDifference": 1.7784494120655695e-14,
+                "hardyBracket": {
+                    "halfWidth": 0.02,
+                    "zMinus": -0.07033238493294673,
+                    "zPlus": 0.07028335324620248,
+                    "signChange": true
+                }
+            }
+        ]
+    },
+    "controls": [
+        {
+            "name": "zeta(2)=pi^2/6",
+            "error": 8.881784197001252e-16
+        },
+        {
+            "name": "zeta(0)=-1/2",
+            "error": 0
+        },
+        {
+            "name": "zeta(-2)=0",
+            "error": 0
+        }
+    ],
+    "originalDataUnchanged": true,
+    "hashes": {
+        "input": {
+            "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+            "output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+        },
+        "script": "64a17b4e4a7079342e9f8d5d8e10afee485991135064afd3b0b125fd31cd9d79",
+        "project": "e7fe7a1ca35cba56b28912aba96d6268b06be84c5b520e667c2e8a3875519ff4",
+        "manifest": "b2e6db51afa07ffa1e7186ab0c06330d2d036adce7a8e3ddd8944628a2aa4a42",
+        "specialFunctionsGammaSource": "774aa9f8cc8681c84d23fb761d1a0bae6a46f22e8c38486e71574d1d9d8f8cef"
+    },
+    "sources": [
+        "https://github.com/JuliaMath/SpecialFunctions.jl/tree/v2.9.2",
+        "https://specialfunctions.juliamath.org/latest/functions_list/",
+        "https://dlmf.nist.gov/25.10"
+    ],
+    "limitations": [
+        "This is floating-point comparison, not interval-certified arithmetic or a proof of RH.",
+        "The value comparison covers all stored original-grid nodes, not the continuum between them or the inserted refined-root rows away from sigma=.5.",
+        "Gradient checks cover 55 selected input points; circle-node doubling is empirical and not a certified quadrature bound.",
+        "The 29 root coordinates are existing candidates, not roots independently discovered by this Julia run.",
+        "Root checks use binary64 coordinates. This run does not verify the separate 50-digit decimal-root residual claims.",
+        "Numerical Hardy Z sign changes are cross-checks, not a complete or interval-certified zero census.",
+        "The current Julia audit covers t=1..101; it does not validate an entire higher-height mesh."
+    ],
+    "elapsedSeconds": 2.1594308
+}

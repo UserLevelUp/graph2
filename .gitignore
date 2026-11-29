@@ -3,3 +3,15 @@
 /windows-app/.vs/
 /.recur/watch/
 /research/zeta-surface/__pycache__/
+/research/zeta-video/assets/*.mov
+/research/zeta-video/assets/*confirmation.png
+/research/zeta-video/__pycache__/
+/research/zeta-video/release/visuals/
+/research/zeta-video/release/illustration-preflight/
+/research/zeta-video/release/illustration-preflight.png
+/research/zeta-video/release/contact-sheet.png
+/research/zeta-video/release/qa/
+/research/zeta-video/coordination/carbon/
+/research/zeta-video/coordination/hydrogen/
+/research/zeta-video/coordination/*prompt*.txt
+/research/zeta-video/coordination/script-review-input.json

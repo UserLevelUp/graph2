@@ -1,0 +1,11 @@
+{
+  "verifiedUtc": "2026-11-29T15:09:14.3719535Z",
+  "historyAudit": "release/publication-safety-audit.json",
+  "isPrivate": false,
+  "repository": "https://github.com/UserLevelUp/graph2",
+  "traceId": "graph.riemann.video.production.public_source",
+  "verifiedBy": "gh repo view --json isPrivate",
+  "visibility": "public",
+  "authorization": "User explicitly approved public Graph2 source",
+  "status": "visibility verified; release commit pending"
+}

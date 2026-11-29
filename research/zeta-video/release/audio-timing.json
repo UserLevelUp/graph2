@@ -1,0 +1,64 @@
+{
+  "trace_id": "graph.riemann.video.production.audio",
+  "sample_rate": 48000,
+  "total_samples": 27322000,
+  "duration": 569.2083333333334,
+  "chapters": [
+    {
+      "id": "01_overview",
+      "samples": 1852000,
+      "initial_silent_samples": 24000
+    },
+    {
+      "id": "01b_history",
+      "samples": 3108000,
+      "initial_silent_samples": 24000
+    },
+    {
+      "id": "02_geometry",
+      "samples": 2374000,
+      "initial_silent_samples": 24000
+    },
+    {
+      "id": "03_coloring",
+      "samples": 2382000,
+      "initial_silent_samples": 24000
+    },
+    {
+      "id": "04_zeros",
+      "samples": 2578000,
+      "initial_silent_samples": 24000
+    },
+    {
+      "id": "05_compression",
+      "samples": 1974000,
+      "initial_silent_samples": 24000
+    },
+    {
+      "id": "06_proof",
+      "samples": 2878000,
+      "initial_silent_samples": 24000
+    },
+    {
+      "id": "07_primes",
+      "samples": 2778000,
+      "initial_silent_samples": 24000
+    },
+    {
+      "id": "08_scale",
+      "samples": 2554000,
+      "initial_silent_samples": 24000
+    },
+    {
+      "id": "09_novelty",
+      "samples": 2590000,
+      "initial_silent_samples": 24000
+    },
+    {
+      "id": "10_outro",
+      "samples": 2254000,
+      "initial_silent_samples": 24000
+    }
+  ],
+  "narration_delay_seconds": 0.5
+}

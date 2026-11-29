@@ -1,0 +1,19 @@
+{
+  "traceId": "graph.riemann.video.app.native.qa",
+  "reportedBy": "root coordinator",
+  "scope": "Earlier 1.1.0 external-browser integration, before the user's correction to an embedded-only Windows viewer.",
+  "browserChecks": {
+    "zeroPreset": "Passed: raw first-root neighborhood, five-unit height window, sigma .4/.6 neighbors.",
+    "primePreset": "Passed: 29-pair psi-minus-x comparison opened.",
+    "evidencePanel": "Passed: content and limits displayed correctly.",
+    "screenshots": ["zero-preset.jpg", "primes-preset.jpg"]
+  },
+  "nativeChecks": {
+    "mainAppAccessibilityTree": "Correct controls rendered.",
+    "tourAccessibilityTree": "Correct controls and build version rendered.",
+    "buttonLaunch": "Not fully verified. CUA clicks and keyboard actions returned unchanged state, followed by a foreground-window/process error.",
+    "cause": "Undetermined; coordinator suspected automation difficulty. No claim of a successful native button launch."
+  },
+  "supersededBy": "The user required all scientific views to stay inside Graph2. Embedded implementation and runtime checks have separate graph.riemann.video.app.embedded evidence.",
+  "acceptance": "Not final acceptance of the revised embedded workflow."
+}

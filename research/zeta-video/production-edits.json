@@ -1,0 +1,35 @@
+{
+  "trace_id": "graph.riemann.video.production.media",
+  "history_clips": [
+    {
+      "slot": "paper",
+      "path": "renders/history-paper.mp4",
+      "kind": "ai_generated",
+      "credit": "Runway Gen-4.5",
+      "task_id": "36ca8c75-e0cf-4bf0-8cd7-237ae4e22a52",
+      "badge": "Illustrative recreation · AI-generated · not archival"
+    },
+    {
+      "slot": "chalk",
+      "path": "assets/adobe-378028503.mov",
+      "kind": "licensed_stock",
+      "credit": "stokkete / Adobe Stock",
+      "asset_id": "378028503",
+      "license": "Enhanced",
+      "raw_distribution": false,
+      "badge": "Illustrative stock footage · stokkete / Adobe Stock"
+    },
+    {
+      "slot": "computer",
+      "path": "assets/envato-computer.mov",
+      "kind": "licensed_stock",
+      "credit": "seventyfourimages / Envato",
+      "asset_id": "1f7eff1f-19ab-40d8-865c-8560424073ec",
+      "title": "Scientists Discussing Complex Data Analysis On Computer",
+      "license": "Automatically licensed; license list dated 2026-11-29",
+      "source_url": "https://app.envato.com/search/stock-video/1f7eff1f-19ab-40d8-865c-8560424073ec?itemType=stock-video&term=researcher+computer+graphs",
+      "raw_distribution": false,
+      "badge": "Illustrative stock footage · seventyfourimages / Envato"
+    }
+  ]
+}

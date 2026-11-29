@@ -1,0 +1,32 @@
+{
+  "trace_id": "graph.riemann.video.production.validation",
+  "utc": "2026-11-29T15:10:08.651095+00:00",
+  "video": "C:\\src\\graph2\\research\\zeta-video\\release\\graph2-zeta-in-color-and-3d.mp4",
+  "video_sha256": "d0a60fcad8cea43d5fc80e4876c54faf2f9307a0494a92165ff2ffb1a34706e6",
+  "bytes": 99257759,
+  "duration": 569.21,
+  "expected_duration": 569.2083333333334,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 24.0,
+  "video_codec": "h264",
+  "full_video_audio_decode": "passed",
+  "chapters": 11,
+  "loudness": {
+    "input_i": "-16.07",
+    "input_tp": "-1.59",
+    "input_lra": "3.10",
+    "input_thresh": "-26.32",
+    "output_i": "-16.03",
+    "output_tp": "-1.50",
+    "output_lra": "3.00",
+    "output_thresh": "-26.28",
+    "normalization_type": "dynamic",
+    "target_offset": "0.03"
+  },
+  "subtitle_timing": "Approximate sentence weights; embedded mov_text and separate SRT.",
+  "audio_policy": "Voice only; all generated-footage source audio discarded.",
+  "visual_review": "Contact sheet exported; final human/coordinator visual review remains required."
+}

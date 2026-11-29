@@ -1,19 +1,27 @@
 // recur-trace-v1
 // consumer: graph.riemann.surface.viewer
+// consumer: graph.riemann.video.app.embedded
 using System;
 using System.Collections.Generic;
-using System.Diagnostics;
 using System.IO;
 using System.Windows.Forms;
 
 namespace Graphics
 {
-    /// <summary>Opens the generated WebGL lab in the system's HTML application.</summary>
+    /// <summary>Opens the generated WebGL lab inside a Graph2 window.</summary>
     internal static class ZetaSurfaceLauncher
     {
         private static readonly string RelativeHtml = Path.Combine("research", "zeta-surface", "zeta-surface.html");
 
-        public static bool Open(IWin32Window owner = null)
+        internal static readonly string[] TourPresets = { "output", "raw", "zeros", "primes", "evidence" };
+
+        internal static string TourUrl(string html, string preset)
+        {
+            if (Array.IndexOf(TourPresets, preset) < 0) throw new ArgumentException("Unknown zeta tour view.", nameof(preset));
+            return new Uri(Path.GetFullPath(html)).AbsoluteUri + "#tour=" + preset;
+        }
+
+        public static bool Open(IWin32Window owner = null, string preset = null)
         {
             string html = FindHtml();
             if (html == null)
@@ -23,18 +31,19 @@ namespace Graphics
                     "Generate research/zeta-surface/zeta-surface.html using the instructions in " +
                     "research/zeta-surface/README.md, then rebuild Graph2. " +
                     "You can also run Graph2 from the repository after generation.\n\n" +
-                    "The lab opens in your default browser; it needs WebGL support.");
+                    "The lab opens inside Graph2 using the Microsoft WebView2 Runtime.");
             }
 
             try
             {
-                Process.Start(new ProcessStartInfo(html) { UseShellExecute = true });
+                var viewer = new ZetaSurfaceViewer(preset: preset);
+                if (owner is Form parent) viewer.Show(parent); else viewer.Show();
                 return true;
             }
             catch (Exception error) when (error is System.ComponentModel.Win32Exception ||
                 error is InvalidOperationException || error is IOException || error is UnauthorizedAccessException)
             {
-                return Report(owner, "Could not open the 3D zeta lab. Open this file in a WebGL-capable browser:\n\n" +
+                return Report(owner, "Could not open the embedded 3D zeta lab:\n\n" +
                     html + "\n\n" + error.Message);
             }
         }

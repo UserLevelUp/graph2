@@ -7,6 +7,8 @@
     <NoWin32Manifest>true</NoWin32Manifest>
     <AssemblyName>Graph2</AssemblyName>
     <RootNamespace>Graphics</RootNamespace>
+    <Version>1.2.0</Version>
+    <Description>Graph2 with the reproducible zeta video tour</Description>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
@@ -38,6 +40,18 @@
     </None>
   </ItemGroup>
 
+  <ItemGroup>
+    <Content Include="zeta-video-link.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="..\research\zeta-surface\guided-video-help.html">
+      <Link>research\zeta-surface\guided-video-help.html</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
   <!-- Optional generated artifact: ordinary source builds do not require Python.
        Generate the self-contained lab before building/publishing to bundle it. -->
   <ItemGroup Condition="Exists('..\research\zeta-surface\zeta-surface.html')">
@@ -47,5 +61,15 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
     </Content>
   </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+  </ItemGroup>
+
+  <!-- The SDK adds both desktop adapters; this application uses WinForms only. -->
+  <Target Name="Graph2ExcludeUnusedWebView2Wpf" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <Reference Remove="@(Reference)" Condition="'%(Reference.Filename)' == 'Microsoft.Web.WebView2.Wpf'" />
+    </ItemGroup>
+  </Target>
 
 </Project>

@@ -1,0 +1,955 @@
+{
+  "traceId": "graph.riemann.video.production.publication_audit",
+  "utc": "2026-11-29T15:06:43.085280+00:00",
+  "scope": "all refs reachable Git blobs and commit/tag messages plus tracked/untracked nonignored worktree candidates",
+  "commitCount": 99,
+  "reachableObjects": 494,
+  "historyBlobs": 287,
+  "gitMetadataObjects": 99,
+  "commitAuthorMetadata": "Ordinary Git author/committer identity fields are retained; not emitted in this report.",
+  "worktreeFiles": 360,
+  "textInstancesScanned": 618,
+  "bytesConsidered": 1258690813,
+  "rules": [
+    "private_key",
+    "github_token",
+    "openai_style_key",
+    "google_api_key",
+    "aws_access_key",
+    "slack_token",
+    "jwt_literal",
+    "credential_assignment",
+    "credential_url",
+    "signed_download_url",
+    "personal_email",
+    "personal_machine_path"
+  ],
+  "findings": [
+    {
+      "scope": "history",
+      "path": "research/zeta-surface/zeta-surface.html",
+      "object": "3d418fd9b33e65daaabb8eee353ed30bc92d2540",
+      "rule": "personal_email",
+      "count": 1,
+      "lines": [
+        3613
+      ],
+      "placeholderLike": 0,
+      "secretValue": "PERSONAL VALUE REDACTED"
+    },
+    {
+      "scope": "history",
+      "path": "research/zeta-surface/zeta-surface.html",
+      "object": "8d23bf80ec6ab882baf4ec3f568bd4512723d56b",
+      "rule": "personal_email",
+      "count": 1,
+      "lines": [
+        3612
+      ],
+      "placeholderLike": 0,
+      "secretValue": "PERSONAL VALUE REDACTED"
+    },
+    {
+      "scope": "history",
+      "path": "research/zeta-surface/zeta-surface.html",
+      "object": "85051108bf0cddd9c2575450bd295d8a1471f799",
+      "rule": "personal_email",
+      "count": 1,
+      "lines": [
+        3612
+      ],
+      "placeholderLike": 0,
+      "secretValue": "PERSONAL VALUE REDACTED"
+    },
+    {
+      "scope": "worktree",
+      "path": "research/zeta-surface/zeta-surface.html",
+      "object": null,
+      "rule": "personal_email",
+      "count": 1,
+      "lines": [
+        3613
+      ],
+      "placeholderLike": 0,
+      "secretValue": "PERSONAL VALUE REDACTED"
+    }
+  ],
+  "binaryInstances": [
+    {
+      "path": "research/zeta-surface/surface.npz",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 13283772
+    },
+    {
+      "path": "research/zeta-surface/zeta-browser-proof.jpg",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 66832
+    },
+    {
+      "path": "research/zeta-surface/zeta-camera-overview.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 435574
+    },
+    {
+      "path": "research/zeta-surface/zeta-color-gray.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 226892
+    },
+    {
+      "path": "research/zeta-surface/zeta-color-hue.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 228187
+    },
+    {
+      "path": "research/zeta-surface/zeta-cone-perspective.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 355057
+    },
+    {
+      "path": "research/zeta-surface/zeta-cone-rotation.mp4",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 3257330
+    },
+    {
+      "path": "research/zeta-surface/zeta-detail.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 281125
+    },
+    {
+      "path": "research/zeta-surface/zeta-front.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 116349
+    },
+    {
+      "path": "research/zeta-surface/zeta-geometry-browser-proof.jpg",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 84635
+    },
+    {
+      "path": "research/zeta-surface/zeta-output-browser-proof.jpg",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 89369
+    },
+    {
+      "path": "research/zeta-surface/zeta-output-root-browser-proof.jpg",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 77215
+    },
+    {
+      "path": "research/zeta-surface/zeta-perspective.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 434594
+    },
+    {
+      "path": "research/zeta-surface/zeta-prime97-browser-proof.jpg",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 78873
+    },
+    {
+      "path": "research/zeta-surface/zeta-primes-browser-proof.jpg",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 96232
+    },
+    {
+      "path": "research/zeta-surface/zeta-rh-mode-browser-proof.jpg",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 78453
+    },
+    {
+      "path": "research/zeta-surface/zeta-root-checks-centered.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 115333
+    },
+    {
+      "path": "research/zeta-surface/zeta-root-checks.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 118086
+    },
+    {
+      "path": "research/zeta-surface/zeta-rotation.mp4",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 3769717
+    },
+    {
+      "path": "research/zeta-surface/zeta-side.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 185441
+    },
+    {
+      "path": "research/zeta-surface/zeta-strip-detail.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 349989
+    },
+    {
+      "path": "research/zeta-surface/zeta-strip-perspective.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 487296
+    },
+    {
+      "path": "research/zeta-surface/zeta-strip-rotation.mp4",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 4130970
+    },
+    {
+      "path": "research/zeta-surface/zeta-symmetry-centered.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 252288
+    },
+    {
+      "path": "research/zeta-surface/zeta-symmetry-checks.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 256708
+    },
+    {
+      "path": "research/zeta-surface/zeta-top.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 208451
+    },
+    {
+      "path": "research/zeta-surface/zeta-winding-detail.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 292768
+    },
+    {
+      "path": "research/zeta-surface/zeta-winding-end-on.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 381644
+    },
+    {
+      "path": "research/zeta-surface/zeta-winding-perspective.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 397265
+    },
+    {
+      "path": "research/zeta-surface/zeta-winding-rotation.mp4",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 3336234
+    },
+    {
+      "path": "research/zeta-surface/zeta-winding-video-proof.png",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 363908
+    },
+    {
+      "path": "windows-app/main.app.windows.assets.icon.ico",
+      "scope": "history",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 82126
+    },
+    {
+      "path": "research/zeta-video/app/embedded-window.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 143137
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.runtime.final.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 140434
+    },
+    {
+      "path": "research/zeta-video/app/main.app.windows.zeta.embedded.runtime.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 140434
+    },
+    {
+      "path": "research/zeta-video/app/primes-preset.jpg",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 103557
+    },
+    {
+      "path": "research/zeta-video/app/zero-preset.jpg",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 78958
+    },
+    {
+      "path": "research/zeta-video/assets/adobe-378028503.mov",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 62641083
+    },
+    {
+      "path": "research/zeta-video/assets/adobe-license-confirmation.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 78554
+    },
+    {
+      "path": "research/zeta-video/assets/envato-computer.mov",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 911980322
+    },
+    {
+      "path": "research/zeta-video/assets/envato-license-confirmation.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 75927
+    },
+    {
+      "path": "research/zeta-video/release/contact-sheet.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 1812740
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 1676120
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-chalk-1.5.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 307641
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-chalk-5.0.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 292486
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-computer-1.5.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 249437
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-computer-5.0.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 378631
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-paper-1.5.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 399895
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/history-paper-5.0.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 383002
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/runway-intro-1.5.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 152159
+    },
+    {
+      "path": "research/zeta-video/release/illustration-preflight/runway-intro-5.0.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 80241
+    },
+    {
+      "path": "research/zeta-video/release/overlays/embedded-app.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 285102
+    },
+    {
+      "path": "research/zeta-video/release/overlays/history-badge.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 10518
+    },
+    {
+      "path": "research/zeta-video/release/overlays/intro-title.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 47284
+    },
+    {
+      "path": "research/zeta-video/release/qa/01_overview.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 110190
+    },
+    {
+      "path": "research/zeta-video/release/qa/02_geometry.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 114207
+    },
+    {
+      "path": "research/zeta-video/release/qa/03_coloring.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 111836
+    },
+    {
+      "path": "research/zeta-video/release/qa/04_zeros.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 70579
+    },
+    {
+      "path": "research/zeta-video/release/qa/05_compression.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 108684
+    },
+    {
+      "path": "research/zeta-video/release/qa/06_proof.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 68608
+    },
+    {
+      "path": "research/zeta-video/release/qa/07_primes.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 89711
+    },
+    {
+      "path": "research/zeta-video/release/qa/08_scale.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 63681
+    },
+    {
+      "path": "research/zeta-video/release/qa/09_novelty.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 114353
+    },
+    {
+      "path": "research/zeta-video/release/qa/10_outro.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 103832
+    },
+    {
+      "path": "research/zeta-video/release/qa/art-intro.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 135840
+    },
+    {
+      "path": "research/zeta-video/release/qa/history-chalk.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 134724
+    },
+    {
+      "path": "research/zeta-video/release/qa/history-computer.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 184069
+    },
+    {
+      "path": "research/zeta-video/release/qa/history-native.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 110835
+    },
+    {
+      "path": "research/zeta-video/release/qa/history-paper.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 190018
+    },
+    {
+      "path": "research/zeta-video/release/qa/outro-embedded-app.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 86480
+    },
+    {
+      "path": "research/zeta-video/release/qa/outro-final.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 105141
+    },
+    {
+      "path": "research/zeta-video/release/thumbnail.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 203056
+    },
+    {
+      "path": "research/zeta-video/release/visuals/01_overview.mp4",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 11931118
+    },
+    {
+      "path": "research/zeta-video/release/visuals/01b_history.mp4",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 9026767
+    },
+    {
+      "path": "research/zeta-video/release/visuals/10_outro.mp4",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 10304332
+    },
+    {
+      "path": "research/zeta-video/renders/check-coloring-80.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 165752
+    },
+    {
+      "path": "research/zeta-video/renders/check-outro-80.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 160053
+    },
+    {
+      "path": "research/zeta-video/renders/check-primes-95.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 120535
+    },
+    {
+      "path": "research/zeta-video/renders/check-proof-10.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 114381
+    },
+    {
+      "path": "research/zeta-video/renders/check-proof-60.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 133830
+    },
+    {
+      "path": "research/zeta-video/renders/observed-01b_history.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 612599
+    },
+    {
+      "path": "research/zeta-video/renders/observed-06_proof.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 353456
+    },
+    {
+      "path": "research/zeta-video/renders/observed-08_scale.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 306580
+    },
+    {
+      "path": "research/zeta-video/renders/observed-10_outro.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 665173
+    },
+    {
+      "path": "research/zeta-video/renders/preview-coloring.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 150116
+    },
+    {
+      "path": "research/zeta-video/renders/preview-compression.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 161590
+    },
+    {
+      "path": "research/zeta-video/renders/preview-external.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 165268
+    },
+    {
+      "path": "research/zeta-video/renders/preview-geometry.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 164315
+    },
+    {
+      "path": "research/zeta-video/renders/preview-history.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 290365
+    },
+    {
+      "path": "research/zeta-video/renders/preview-novelty.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 159350
+    },
+    {
+      "path": "research/zeta-video/renders/preview-outro.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 159925
+    },
+    {
+      "path": "research/zeta-video/renders/preview-overview.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 162489
+    },
+    {
+      "path": "research/zeta-video/renders/preview-primes.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 132633
+    },
+    {
+      "path": "research/zeta-video/renders/preview-proof.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 132446
+    },
+    {
+      "path": "research/zeta-video/renders/preview-scale.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 109245
+    },
+    {
+      "path": "research/zeta-video/renders/preview-zeros.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 117755
+    },
+    {
+      "path": "research/zeta-surface/surface.npz",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 13283772
+    },
+    {
+      "path": "research/zeta-surface/zeta-browser-proof.jpg",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 66832
+    },
+    {
+      "path": "research/zeta-surface/zeta-camera-overview.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 435574
+    },
+    {
+      "path": "research/zeta-surface/zeta-color-gray.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 226892
+    },
+    {
+      "path": "research/zeta-surface/zeta-color-hue.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 228187
+    },
+    {
+      "path": "research/zeta-surface/zeta-cone-perspective.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 355057
+    },
+    {
+      "path": "research/zeta-surface/zeta-cone-rotation.mp4",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 3257330
+    },
+    {
+      "path": "research/zeta-surface/zeta-detail.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 281125
+    },
+    {
+      "path": "research/zeta-surface/zeta-front.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 116349
+    },
+    {
+      "path": "research/zeta-surface/zeta-geometry-browser-proof.jpg",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 84635
+    },
+    {
+      "path": "research/zeta-surface/zeta-output-browser-proof.jpg",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 89369
+    },
+    {
+      "path": "research/zeta-surface/zeta-output-root-browser-proof.jpg",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 77215
+    },
+    {
+      "path": "research/zeta-surface/zeta-perspective.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 434594
+    },
+    {
+      "path": "research/zeta-surface/zeta-prime97-browser-proof.jpg",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 78873
+    },
+    {
+      "path": "research/zeta-surface/zeta-primes-browser-proof.jpg",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 96232
+    },
+    {
+      "path": "research/zeta-surface/zeta-rh-mode-browser-proof.jpg",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 78453
+    },
+    {
+      "path": "research/zeta-surface/zeta-root-checks-centered.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 115333
+    },
+    {
+      "path": "research/zeta-surface/zeta-root-checks.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 118086
+    },
+    {
+      "path": "research/zeta-surface/zeta-rotation.mp4",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 3769717
+    },
+    {
+      "path": "research/zeta-surface/zeta-side.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 185441
+    },
+    {
+      "path": "research/zeta-surface/zeta-strip-detail.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 349989
+    },
+    {
+      "path": "research/zeta-surface/zeta-strip-perspective.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 487296
+    },
+    {
+      "path": "research/zeta-surface/zeta-strip-rotation.mp4",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 4130970
+    },
+    {
+      "path": "research/zeta-surface/zeta-symmetry-centered.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 252288
+    },
+    {
+      "path": "research/zeta-surface/zeta-symmetry-checks.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 256708
+    },
+    {
+      "path": "research/zeta-surface/zeta-top.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 208451
+    },
+    {
+      "path": "research/zeta-surface/zeta-winding-detail.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 292768
+    },
+    {
+      "path": "research/zeta-surface/zeta-winding-end-on.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 381644
+    },
+    {
+      "path": "research/zeta-surface/zeta-winding-perspective.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 397265
+    },
+    {
+      "path": "research/zeta-surface/zeta-winding-rotation.mp4",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 3336234
+    },
+    {
+      "path": "research/zeta-surface/zeta-winding-video-proof.png",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 363908
+    },
+    {
+      "path": "windows-app/main.app.windows.assets.icon.ico",
+      "scope": "worktree",
+      "reason": "binary content; metadata/path audit only",
+      "bytes": 82126
+    }
+  ],
+  "largeFiles": [
+    {
+      "scope": "history",
+      "path": "research/zeta-surface/surface-data.json",
+      "bytes": 11282531
+    },
+    {
+      "scope": "history",
+      "path": "research/zeta-surface/surface.npz",
+      "bytes": 13283772
+    },
+    {
+      "scope": "history",
+      "path": "research/zeta-surface/zeta-surface.html",
+      "bytes": 36332861
+    },
+    {
+      "scope": "history",
+      "path": "research/zeta-surface/zeta-surface.html",
+      "bytes": 36053294
+    },
+    {
+      "scope": "history",
+      "path": "research/zeta-surface/zeta-surface.html",
+      "bytes": 36040382
+    },
+    {
+      "scope": "worktree",
+      "path": "research/zeta-video/assets/adobe-378028503.mov",
+      "bytes": 62641083
+    },
+    {
+      "scope": "worktree",
+      "path": "research/zeta-video/assets/envato-computer.mov",
+      "bytes": 911980322
+    },
+    {
+      "scope": "worktree",
+      "path": "research/zeta-video/release/visuals/01_overview.mp4",
+      "bytes": 11931118
+    },
+    {
+      "scope": "worktree",
+      "path": "research/zeta-video/release/visuals/10_outro.mp4",
+      "bytes": 10304332
+    },
+    {
+      "scope": "worktree",
+      "path": "research/zeta-surface/surface-data.json",
+      "bytes": 11282531
+    },
+    {
+      "scope": "worktree",
+      "path": "research/zeta-surface/surface.npz",
+      "bytes": 13283772
+    },
+    {
+      "scope": "worktree",
+      "path": "research/zeta-surface/zeta-surface.html",
+      "bytes": 36338423
+    }
+  ],
+  "pathFlags": [
+    "research/zeta-video/assets/adobe-378028503.mov",
+    "research/zeta-video/assets/adobe-license-confirmation.png",
+    "research/zeta-video/assets/envato-computer.mov",
+    "research/zeta-video/assets/envato-license-confirmation.png",
+    "research/zeta-video/audio/receipts.json",
+    "research/zeta-video/runway-receipts.json",
+    "windows-app/main.app.windows.license.txt"
+  ],
+  "limitations": [
+    "Pattern audit can miss unknown secret formats.",
+    "Binary contents are not OCR-scanned; media require visual/provenance review.",
+    "Reachable Git objects only; no credential values are emitted.",
+    "Matches include public citations, machine paths and code examples; coordinator triage is required."
+  ],
+  "triage": {
+    "credentialFindings": 0,
+    "emailFinding": "Public MIT-licensed browser Buffer author attribution inside bundled Plotly; preserve license notice.",
+    "visualMediaReview": {
+      "images": 37,
+      "scope": "all reachable historical PNG/JPEG blobs plus current app and overlay candidates",
+      "result": "No account/checkout/private desktop content observed",
+      "index": "publication-visuals/index.json"
+    },
+    "historyConclusion": "No blocking finding in existing reachable source history from this scoped audit.",
+    "currentExclusionChecks": [
+      {
+        "path": "research/zeta-video/assets/adobe-378028503.mov",
+        "ignored": true
+      },
+      {
+        "path": "research/zeta-video/assets/envato-computer.mov",
+        "ignored": true
+      },
+      {
+        "path": "research/zeta-video/assets/adobe-license-confirmation.png",
+        "ignored": true
+      },
+      {
+        "path": "research/zeta-video/assets/envato-license-confirmation.png",
+        "ignored": true
+      }
+    ],
+    "remainingRecommendation": "Exclude release/visuals/ intermediate composite MP4s from source Git; production worker notified.",
+    "notGuarantee": "Heuristic secret patterns and sampled visual review cannot guarantee absence of every sensitive datum."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "bubble_uuid": "01a227bd-4eed-7208-b31f-341e9645cfed",
+  "current_slice": "slice-0",
+  "goal": "Assemble and verify a five to ten minute explainer and report publication evidence",
+  "intelligence_baseline": "host-current",
+  "invariants": [],
+  "required_slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.video.production.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a227bd-4eed-7aa6-b7ab-02bd4f894b32"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.video.production.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a227bd-4eed-701d-91aa-5226bc6fc855"
+    }
+  ],
+  "schema": "warp-bubble-map-v1",
+  "warp_id": "main.maths.riemann.video.production"
+}

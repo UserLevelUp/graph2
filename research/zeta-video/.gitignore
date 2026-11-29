@@ -1,0 +1,12 @@
+__pycache__/
+audio/*.mp3
+renders/*.mp4
+renders/*.log
+renders/benchmark.*
+release/*.mp4
+release/*.log
+*.log
+*.wav
+release/audio/
+release/logs/
+app/adobe-credit-choice.jpg

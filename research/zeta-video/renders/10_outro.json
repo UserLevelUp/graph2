@@ -1,0 +1,33 @@
+{
+  "traceId": "graph.riemann.video.animation",
+  "chapter": "10_outro",
+  "kind": "outro",
+  "frames": 1127,
+  "fps": 24,
+  "duration": 46.958333333333336,
+  "size": [
+    1920,
+    1080
+  ],
+  "renderSeconds": 31.30456940003205,
+  "sourceHashes": {
+    "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+  },
+  "rendererSha256": "f2cad66ee928f2592f0af21e668175990366c58c2450e0a9da0799cce51a0d81",
+  "output": {
+    "path": "C:\\src\\graph2\\research\\zeta-video\\renders\\10_outro.mp4",
+    "bytes": 13346360,
+    "sha256": "5c078d38cbedeedc8c93400bbb2fcede0868b5383833212a520e1db1dc356ed1"
+  },
+  "display": {
+    "geometryFramesPerSecond": 12,
+    "tMeshStep": 0.25,
+    "sigmaMeshStep": 0.04,
+    "criticalSigmaRetained": true,
+    "refinedRootRows": 29,
+    "projection": "orthographic; aspect ratios stretched",
+    "markersAndCriticalTrace": "foreground guides",
+    "source": "computed zeta samples, not generated mathematical evidence"
+  }
+}

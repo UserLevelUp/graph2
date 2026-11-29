@@ -1,0 +1,11 @@
+trace-id 'graph.riemann.video.app.**' -> 16 role sites in 4 files
+C:/src/graph2\windows-app\main.app.windows.riemann.surface.launcher.cs:3:[consume] // consumer: graph.riemann.video.app.embedded
+C:/src/graph2\windows-app\main.app.windows.riemann.surface.viewer.cs:2:[consume] // consumer: graph.riemann.video.app.presets
+C:/src/graph2\windows-app\main.app.windows.riemann.surface.viewer.cs:3:[define] // defines: graph.riemann.video.app.embedded
+C:/src/graph2\windows-app\main.app.windows.riemann.surface.viewer.cs:4:[produce] // publish: graph.riemann.video.app.embedded
+C:/src/graph2\windows-app\main.app.windows.riemann.surface.viewer.smoke.cs:1:[consume] // consumer: graph.riemann.video.app.embedded
+C:/src/graph2\windows-app\main.app.windows.riemann.surface.viewer.smoke.cs:2:[produce] // publish: graph.riemann.video.app.embedded.runtime
+C:/src/graph2\windows-app\main.app.windows.riemann.surface.viewer.smoke.cs:64:[define]                     traceId = "graph.riemann.video.app.embedded.runtime", passed = true,
+C:/src/graph2\windows-app\main.app.windows.riemann.surface.viewer.smoke.cs:79:[define]                 traceId = "graph.riemann.video.app.embedded.runtime", passed = false,
+C:/src/graph2\windows-app\main.app.windows.riemann.video-tour.form.cs:3:[produce] // publish: graph.riemann.video.app
+C:/src/graph2\windows-app\main.app.windows.riemann.video-tour.form.cs:93:[define]                 traceId = "graph.riemann.video.app.verification", buildVersion = BuildVersion,

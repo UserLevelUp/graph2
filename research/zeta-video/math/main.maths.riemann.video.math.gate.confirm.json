@@ -1,0 +1,15 @@
+{
+  "schema": "recur-warp-complete-v1",
+  "warp_id": "main.maths.riemann.video.math",
+  "slice_id": "slice-final",
+  "attempt_id": "math-julia-audit-20261129",
+  "state": "written",
+  "path": "warps/main.maths.riemann.video.math.slice-final.math-julia-audit-20261129.warp-layer.json",
+  "contract_hash": "contract:main.maths.riemann.video.math.slice-final:v1",
+  "result_hash": "ba15c4b92c761b964769719eab5375b2ea7dff915af33c36185653bc7a22e74e",
+  "evidence": {
+    "acceptance": [
+      "research/zeta-video/math/main.maths.riemann.video.math.acceptance.json"
+    ]
+  }
+}

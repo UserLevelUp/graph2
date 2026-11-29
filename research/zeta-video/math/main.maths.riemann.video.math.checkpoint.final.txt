@@ -1,0 +1,11 @@
+
+== Checkpoint Snapshot ==
+git.branch: graph/zeta-spiral-versions-20261129
+git.head: 9508373 Render actual zeta geometry and compare zero sums with prime powers
+git.worktree: dirty=35
+lane.state.julia-tests.current: none
+lane.state.warps.current: warps/main.maths.riemann.priority.todo.current.md, warps/main.maths.riemann.video.animation.current.md, warps/main.maths.riemann.video.app.current.md, warps/main.maths.riemann.video.production.assembly.current.md, warps/main.maths.riemann.video.production.captions.current.md, warps/main.maths.riemann.video.production.current.md, warps/main.maths.riemann.video.production.media.current.md, warps/main.maths.riemann.video.production.publish.current.md
+lane.state.tests.passed: none
+lane.state.tests.failed: none
+lane.separator.julia-tests: .
+lane.separator.warps: .

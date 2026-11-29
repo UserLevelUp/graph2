@@ -1,0 +1,4 @@
+{
+  "videoUrl": "",
+  "note": "Set videoUrl to the verified final HTTPS YouTube URL after publication. An empty value keeps the watch button disabled."
+}

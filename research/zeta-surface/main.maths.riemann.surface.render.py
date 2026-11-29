@@ -90,6 +90,7 @@ __CHECKS_SCRIPT__
 __PROOF_SCRIPT__
 __OUTPUT_SCRIPT__
 __PRIMES_SCRIPT__
+__GUIDED_VIDEO_SCRIPT__
 function interval(){let w=+el('window').value,c=+el('center').value;let lo=Math.max(1,Math.min(101-w,c-w/2));return[lo,lo+w]}
 function line(kind,name,color,visible,lo,hi,dash){let x=[],y=[],z=[];for(const c of D.contours.filter(c=>c.kind===kind)){for(const p of c.points){if(p[1]>=lo&&p[1]<=hi){x.push(p[0]);y.push(p[1]);z.push(p[2]);}else{x.push(null);y.push(null);z.push(null);}}x.push(null);y.push(null);z.push(null);}return{type:'scatter3d',mode:'lines',x,y,z,name,visible,line:{color,width:3,dash:dash||'solid'},hoverinfo:'skip',showlegend:false}}
 function traces(){if(el('viewMode').value==='output')return outputTraces();if(el('viewMode').value==='proof')return proofTraces();if(el('viewMode').value==='strip')return stripTraces();if(el('viewMode').value!=='surface')return curveTraces();const[lo,hi]=interval(),stride=el('full').checked?1:2,rows=[];D.t.forEach((v,i)=>{if(v>=lo&&v<=hi&&i%stride===0)rows.push(i)});if(!rows.length)return[];const mode=el('colorMode').value;let custom=rows.map(i=>D.sigma.map((s,j)=>[D.re[i][j],D.gradient[i][j],D.dsigma[i][j],D.dt[i][j],D.k[i][j],D.h[i][j],D.curvatureChange[i][j],slopeBrightness(D.gradient[i][j])]));
@@ -129,7 +130,7 @@ document.querySelectorAll('[data-camera]').forEach(b=>b.addEventListener('click'
 graph.on?.('plotly_relayout',()=>{});
 el('playRotation').addEventListener('click',()=>{el('rotationTitle').textContent=el('viewTitle').textContent+' · full range · combined colors';el('rotationVideo').src=videos[el('viewMode').value];el('rotationDialog').showModal();el('rotationVideo').play().catch(()=>{})});el('closeRotation').addEventListener('click',()=>el('rotationDialog').close());el('rotationDialog').addEventListener('close',()=>el('rotationVideo').pause());
 el('viewMode').addEventListener('change',()=>{if(el('viewMode').value==='output'){enterOutputMode();return}if(el('viewMode').value==='proof'){enterProofMode();return}cameraMode='perspective';currentCamera=selectedCamera();updateViewLabels();document.querySelectorAll('[data-camera]').forEach(b=>b.classList.toggle('active',b.dataset.camera==='perspective'));draw()});
-setupOutput();setupPrimes();updateViewLabels();setupChecks();setupProof();currentCamera=selectedCamera();draw().catch(e=>{el('status').textContent='Render error: '+e.message});
+setupOutput();setupPrimes();updateViewLabels();setupChecks();setupProof();currentCamera=selectedCamera();draw().then(setupGuidedVideo).catch(e=>{el('status').textContent='Render error: '+e.message});
 </script></body></html>'''
 
 
@@ -140,6 +141,7 @@ def build_html(data):
     text = HTML.replace('__PLOTLY__', get_plotlyjs()).replace('__DATA__', json.dumps(data, separators=(',', ':'))).replace('__SLOPE_SCALES__', json.dumps(slope_palettes(float(np.max(data['gradient']))))).replace('__VIDEO__',video('zeta-rotation.mp4')).replace('__WINDING_VIDEO__',video('zeta-winding-rotation.mp4')).replace('__CONE_VIDEO__',video('zeta-cone-rotation.mp4')).replace('__STRIP_VIDEO__',video('zeta-strip-rotation.mp4')).replace('__CURVE_SCRIPT__',(ROOT/'main.maths.riemann.surface.curves.js').read_text(encoding='utf-8')).replace('__STRIP_SCRIPT__',(ROOT/'main.maths.riemann.surface.strip.js').read_text(encoding='utf-8'))
     text=text.replace('__PROOF__', (ROOT/'rh-proof-source.json').read_text(encoding='utf-8')).replace('__PROOF_SCRIPT__',(ROOT/'main.maths.riemann.surface.proof.js').read_text(encoding='utf-8'))
     text=text.replace('__OUTPUT_DATA__',(ROOT/'output-data.json').read_text(encoding='utf-8')).replace('__OUTPUT_SCRIPT__',(ROOT/'main.maths.riemann.surface.output.js').read_text(encoding='utf-8')).replace('__PRIMES_SCRIPT__',(ROOT/'main.maths.riemann.surface.primes.js').read_text(encoding='utf-8'))
+    text=text.replace('__GUIDED_VIDEO_SCRIPT__',(ROOT/'main.maths.riemann.surface.guided-video.js').read_text(encoding='utf-8'))
     checks={key:json.loads((ROOT/name).read_text(encoding='utf-8')) for key,name in [('root','root-checks.json'),('symmetry','symmetry-checks.json')] if (ROOT/name).exists()}
     check_images={key:'data:image/png;base64,'+base64.b64encode((ROOT/name).read_bytes()).decode('ascii') for key,name in [('root','zeta-root-checks.png'),('symmetry','zeta-symmetry-checks.png')] if (ROOT/name).exists()}
     text=text.replace('__CHECKS__',json.dumps(checks,separators=(',',':'))).replace('__CHECK_IMAGES__',json.dumps(check_images)).replace('__CHECKS_SCRIPT__',(ROOT/'main.maths.riemann.surface.checks.js').read_text(encoding='utf-8'))
@@ -249,6 +251,8 @@ def main():
             'checksScriptSha256':hashlib.sha256((ROOT/'main.maths.riemann.surface.checks.js').read_bytes()).hexdigest(),
             'outputScriptSha256':hashlib.sha256((ROOT/'main.maths.riemann.surface.output.js').read_bytes()).hexdigest(),
             'primesScriptSha256':hashlib.sha256((ROOT/'main.maths.riemann.surface.primes.js').read_bytes()).hexdigest(),
+            'guidedVideoScriptSha256':hashlib.sha256((ROOT/'main.maths.riemann.surface.guided-video.js').read_bytes()).hexdigest(),
+            'guidedVideoHelpSha256':hashlib.sha256((ROOT/'guided-video-help.html').read_bytes()).hexdigest(),
             'outputDataSha256':hashlib.sha256((ROOT/'output-data.json').read_bytes()).hexdigest(),
             'proofScriptSha256':hashlib.sha256((ROOT/'main.maths.riemann.surface.proof.js').read_bytes()).hexdigest(),
             'proofSourceSha256':hashlib.sha256((ROOT/'rh-proof-source.json').read_bytes()).hexdigest(),

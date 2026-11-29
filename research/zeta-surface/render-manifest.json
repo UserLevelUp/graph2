@@ -1,12 +1,14 @@
 {
   "traceId": "graph.riemann.surface.viewer",
   "sourceDataSha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
-  "rendererSha256": "3259ffbd4eb2ab0b3a1ab15eca6658a899ce17c86ce8396e18f3a25ad480f57c",
+  "rendererSha256": "807f8087f6c8ce7769d95e0812088c3de6764eaa95f61eed1b9f7a7a3093b497",
   "curveScriptSha256": "3c972e527775336655994f2c4cd672edba4c07d64d991136f70ab99a392b5f77",
   "stripScriptSha256": "6310674a9712ea3ba309053ed3b1bfd3ed4d8f86ac15757439cb71728ef859ad",
   "checksScriptSha256": "28f18cdc9795b0c18c4f1c2c1d06f8972520b1ab5648bb85fdcf1dfe32c05dcf",
   "outputScriptSha256": "5e94edbba6c6ed1762fc664b9e69583d7573df973a7f2b1733a026c1d20cf91e",
   "primesScriptSha256": "143b7ba5ff0bc5ff44bd16923da5dd5a9ce5d01caa0d5408ab3eca2996e7b433",
+  "guidedVideoScriptSha256": "cb4e2c057f29a548983a0e53618fe1affba26ca0917423af6ed98c20a5c6aa4d",
+  "guidedVideoHelpSha256": "bb207f0544ffe956f2d9083fb4cbdb50b0f3faa61d0cd818f16fcf7f392d2cc0",
   "outputDataSha256": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0",
   "proofScriptSha256": "f70cbf6cd2913935f6f1b389a313314620017eca20f647b73b67838da0c12cf5",
   "proofSourceSha256": "3b4612bf45abdd71a8567857b8ab375ba5e288a39c873a32602cb02fb4db2150",
@@ -51,8 +53,8 @@
   "outputs": [
     {
       "path": "zeta-surface.html",
-      "sha256": "35781a576e5c20a38f33a9cc4e34f5e4d2c744249c048341fa3f3f2f44350284",
-      "bytes": 36332861
+      "sha256": "772b02a7eab1839d889b3dce6b187a26bc040cef9ca0326ef482ec753f4f28d6",
+      "bytes": 36338423
     },
     {
       "path": "zeta-camera-overview.png",

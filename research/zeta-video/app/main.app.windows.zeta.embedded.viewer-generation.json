@@ -1,0 +1,175 @@
+{
+  "traceId": "graph.riemann.surface.viewer",
+  "sourceDataSha256": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+  "rendererSha256": "807f8087f6c8ce7769d95e0812088c3de6764eaa95f61eed1b9f7a7a3093b497",
+  "curveScriptSha256": "3c972e527775336655994f2c4cd672edba4c07d64d991136f70ab99a392b5f77",
+  "stripScriptSha256": "6310674a9712ea3ba309053ed3b1bfd3ed4d8f86ac15757439cb71728ef859ad",
+  "checksScriptSha256": "28f18cdc9795b0c18c4f1c2c1d06f8972520b1ab5648bb85fdcf1dfe32c05dcf",
+  "outputScriptSha256": "5e94edbba6c6ed1762fc664b9e69583d7573df973a7f2b1733a026c1d20cf91e",
+  "primesScriptSha256": "143b7ba5ff0bc5ff44bd16923da5dd5a9ce5d01caa0d5408ab3eca2996e7b433",
+  "guidedVideoScriptSha256": "cb4e2c057f29a548983a0e53618fe1affba26ca0917423af6ed98c20a5c6aa4d",
+  "guidedVideoHelpSha256": "bb207f0544ffe956f2d9083fb4cbdb50b0f3faa61d0cd818f16fcf7f392d2cc0",
+  "outputDataSha256": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0",
+  "proofScriptSha256": "f70cbf6cd2913935f6f1b389a313314620017eca20f647b73b67838da0c12cf5",
+  "proofSourceSha256": "3b4612bf45abdd71a8567857b8ab375ba5e288a39c873a32602cb02fb4db2150",
+  "display": {
+    "defaultView": "output",
+    "views": [
+      "output",
+      "strip",
+      "proof",
+      "input",
+      "surface",
+      "winding",
+      "cone"
+    ],
+    "inputPlane": "Default x=sigma, y=t, critical line at .5; optional u=sigma-.5 with literal -.5,0,+.5 lines",
+    "defaultColorMode": "hue",
+    "defaultZeroContours": false,
+    "interactiveDefaultDt": 0.1,
+    "interactiveFullDt": 0.05,
+    "staticDt": 0.1,
+    "videoDt": 0.25,
+    "curveDt": 0.05,
+    "insertedCurveZeroParameters": 29,
+    "sigmaStep": 0.02,
+    "axesStretched": true,
+    "staticMarkersForeground": true,
+    "colorRange": [
+      0,
+      17.4268371959
+    ],
+    "paletteStops": 256,
+    "brightness": "0.35 + 0.65*(2/pi)*atan(|zeta prime|)",
+    "colorModes": [
+      "combined",
+      "hue",
+      "gray"
+    ],
+    "stripGeometry": "u=sigma-.5,R=t/20,phi=2*pi*(t-1)/10; X=2Ru*cos(phi),Y=t,Z=2Ru*sin(phi)",
+    "coneGeometry": "R=.05*(t-1), phi=2*pi*(t-1)/10; x=.5+R*cos(phi), y=t, z=R*sin(phi)",
+    "windingGeometry": "x=.5+Re(zeta(.5+it)), y=t, z=Im(zeta(.5+it))"
+  },
+  "outputs": [
+    {
+      "path": "zeta-surface.html",
+      "sha256": "772b02a7eab1839d889b3dce6b187a26bc040cef9ca0326ef482ec753f4f28d6",
+      "bytes": 36338423
+    },
+    {
+      "path": "zeta-camera-overview.png",
+      "sha256": "486c0903bd5d2b824c45477800f813114dbee7bf90d6a7e143b5d87ae6ee7731",
+      "bytes": 435574
+    },
+    {
+      "path": "zeta-color-gray.png",
+      "sha256": "7c8b5564a3655dbfbedce8efd77d3fae24bc907e0c161d952224dfd3dfeedea2",
+      "bytes": 226892
+    },
+    {
+      "path": "zeta-color-hue.png",
+      "sha256": "13610361e6d7bf35530a8ac2669b808ac4eee6cf7bb176e8fb6997e943c64c24",
+      "bytes": 228187
+    },
+    {
+      "path": "zeta-cone-perspective.png",
+      "sha256": "d7f0b18bd4a473882c1223460e2e82481babe07d4f091e0a523c29d4a5af2966",
+      "bytes": 355057
+    },
+    {
+      "path": "zeta-detail.png",
+      "sha256": "a19d4a3083d31d8897ef4c8ec69db6482088c77242abc3eca3df4a48b2ae5467",
+      "bytes": 281125
+    },
+    {
+      "path": "zeta-front.png",
+      "sha256": "ae834bba7bc31640b58b25932217d45500eac6eea5a2117585a62e55f9d1dd6b",
+      "bytes": 116349
+    },
+    {
+      "path": "zeta-perspective.png",
+      "sha256": "267eade764925aa720d1ce70f07a7dc38ba99816ec581acf36f5d8e6353ca835",
+      "bytes": 434594
+    },
+    {
+      "path": "zeta-root-checks-centered.png",
+      "sha256": "9b86f3cb066a8572619d81771b8b769386e548a3ef406b5f8c5246ade93e19c4",
+      "bytes": 115333
+    },
+    {
+      "path": "zeta-root-checks.png",
+      "sha256": "5c557339bc234818fd5061513ed36301d98fa38460080efa84c43c3313f07b0a",
+      "bytes": 118086
+    },
+    {
+      "path": "zeta-side.png",
+      "sha256": "d324be5887b306ee090693b532f21fd04501f148f21f6627ae23f5e83e13e147",
+      "bytes": 185441
+    },
+    {
+      "path": "zeta-strip-detail.png",
+      "sha256": "e42388c92154d0681373caa526c0ba6e51c3c7b769f257bd2c0a9395cca28250",
+      "bytes": 349989
+    },
+    {
+      "path": "zeta-strip-perspective.png",
+      "sha256": "9b7c094255e6b801812cc79446b356449fc9bfc124a7822f079637edb4c7ba60",
+      "bytes": 487296
+    },
+    {
+      "path": "zeta-symmetry-centered.png",
+      "sha256": "1e6f4780b7098b422c6f493289a89fd0108be172f82d16a66a5b653e50c590e8",
+      "bytes": 252288
+    },
+    {
+      "path": "zeta-symmetry-checks.png",
+      "sha256": "8663e2a4369fecaebae886334bd65bd1c99c4fb46e381bea3f728f3369ea47e1",
+      "bytes": 256708
+    },
+    {
+      "path": "zeta-top.png",
+      "sha256": "33e5a0a28b4960cd0a8fc273c21fe4b7e0cbec7ff195021233046acf3335d3f9",
+      "bytes": 208451
+    },
+    {
+      "path": "zeta-winding-detail.png",
+      "sha256": "0ccf04d93deee104e43aa751af5b6162e30003247dce0faf42e00f81fc0149fc",
+      "bytes": 292768
+    },
+    {
+      "path": "zeta-winding-end-on.png",
+      "sha256": "e2475b7d2fa52873e87a61ad26588053d81548b6a445423ee2a9445f051f9667",
+      "bytes": 381644
+    },
+    {
+      "path": "zeta-winding-perspective.png",
+      "sha256": "ec845f0799f0779718bed237211d789448fa89e9793b4fa5b964bb03f8245ec1",
+      "bytes": 397265
+    },
+    {
+      "path": "zeta-winding-video-proof.png",
+      "sha256": "de84264efeaf9632fe66b0679ef1b6002abd4492d347fe433db2b7be3ea65f61",
+      "bytes": 363908
+    },
+    {
+      "path": "zeta-cone-rotation.mp4",
+      "sha256": "1831bf90ce3fe60516dab4a7b9c4fbe02f9a06bcbfa6b721521df4dfb25d568e",
+      "bytes": 3257330
+    },
+    {
+      "path": "zeta-rotation.mp4",
+      "sha256": "e810957cf98fa454aa2b88438035b69e73666df71e2df7d23227b83141e41a5d",
+      "bytes": 3769717
+    },
+    {
+      "path": "zeta-strip-rotation.mp4",
+      "sha256": "470d8e7dc0982d26ae55523e2686332e42a9dc5509dc5c88f9381c4557532973",
+      "bytes": 4130970
+    },
+    {
+      "path": "zeta-winding-rotation.mp4",
+      "sha256": "68a43c2ed877ef52f604ea020ef1639c41f312806e2287544103863d0bf6eb1f",
+      "bytes": 3336234
+    }
+  ]
+}

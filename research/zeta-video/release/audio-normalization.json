@@ -1,0 +1,423 @@
+{
+  "chapters": [
+    {
+      "id": "01_overview",
+      "input": {
+        "source_sha256": "99b60c01ef875abbdd5521d3db4a761f307eb10a95c55a96006a299ab8ff47a3",
+        "duration": 38.583333333333336,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-23.53",
+        "input_tp": "-6.25",
+        "input_lra": "3.50",
+        "input_thresh": "-33.74",
+        "output_i": "-16.47",
+        "output_tp": "-1.80",
+        "output_lra": "2.40",
+        "output_thresh": "-26.69",
+        "normalization_type": "dynamic",
+        "target_offset": "0.47"
+      },
+      "normalization": {
+        "input_i": "-23.53",
+        "input_tp": "-6.25",
+        "input_lra": "3.50",
+        "input_thresh": "-33.74",
+        "output_i": "-16.03",
+        "output_tp": "-1.80",
+        "output_lra": "2.50",
+        "output_thresh": "-26.24",
+        "normalization_type": "dynamic",
+        "target_offset": "0.03"
+      },
+      "normalized_sha256": "e9e533e0fa0a59cd5435e9e253a0678094fd1d3b25d7758f8d0c0f4e34052d54",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    },
+    {
+      "id": "01b_history",
+      "input": {
+        "source_sha256": "92957b01042c1d8a46e057f480130fc5a87b9d7e5ed3dd6878ee0fc80ce9340c",
+        "duration": 64.75,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-23.40",
+        "input_tp": "-6.94",
+        "input_lra": "2.20",
+        "input_thresh": "-33.60",
+        "output_i": "-16.29",
+        "output_tp": "-1.80",
+        "output_lra": "2.20",
+        "output_thresh": "-26.52",
+        "normalization_type": "dynamic",
+        "target_offset": "0.29"
+      },
+      "normalization": {
+        "input_i": "-23.40",
+        "input_tp": "-6.94",
+        "input_lra": "2.20",
+        "input_thresh": "-33.60",
+        "output_i": "-16.02",
+        "output_tp": "-1.80",
+        "output_lra": "2.20",
+        "output_thresh": "-26.25",
+        "normalization_type": "dynamic",
+        "target_offset": "0.02"
+      },
+      "normalized_sha256": "98815d09c11c5321ba470cadc5bac5ca894ec6a500978a71a82365f767f8d554",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    },
+    {
+      "id": "02_geometry",
+      "input": {
+        "source_sha256": "89245e33562dbd300d89341a1dadc25c468273e009a26f308b696ad22a0c071d",
+        "duration": 49.458333333333336,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-23.17",
+        "input_tp": "-5.96",
+        "input_lra": "3.10",
+        "input_thresh": "-33.37",
+        "output_i": "-16.31",
+        "output_tp": "-1.80",
+        "output_lra": "2.90",
+        "output_thresh": "-26.55",
+        "normalization_type": "dynamic",
+        "target_offset": "0.31"
+      },
+      "normalization": {
+        "input_i": "-23.17",
+        "input_tp": "-5.96",
+        "input_lra": "3.10",
+        "input_thresh": "-33.37",
+        "output_i": "-16.02",
+        "output_tp": "-1.80",
+        "output_lra": "2.90",
+        "output_thresh": "-26.25",
+        "normalization_type": "dynamic",
+        "target_offset": "0.02"
+      },
+      "normalized_sha256": "c34585aaee65edadf8cfad5691608750b38a3c49c74ac604e0b7aa0f76b91b17",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    },
+    {
+      "id": "03_coloring",
+      "input": {
+        "source_sha256": "9ec5dadbab0b11da88f3160a66f18fd05c4bb8c7ba6ca75386e4653f9fe2f261",
+        "duration": 49.625,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-23.32",
+        "input_tp": "-7.11",
+        "input_lra": "2.40",
+        "input_thresh": "-33.55",
+        "output_i": "-15.99",
+        "output_tp": "-1.80",
+        "output_lra": "2.40",
+        "output_thresh": "-26.21",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.01"
+      },
+      "normalization": {
+        "input_i": "-23.32",
+        "input_tp": "-7.11",
+        "input_lra": "2.40",
+        "input_thresh": "-33.55",
+        "output_i": "-16.00",
+        "output_tp": "-1.80",
+        "output_lra": "2.40",
+        "output_thresh": "-26.22",
+        "normalization_type": "dynamic",
+        "target_offset": "0.00"
+      },
+      "normalized_sha256": "3ce78471201b74846cc2c901452336743985a5a391fde799eb86c8247bae136a",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    },
+    {
+      "id": "04_zeros",
+      "input": {
+        "source_sha256": "e1951265fd6ea638700aae0a1b5a7101f4f150236b1901fc91449b87c7a2dc48",
+        "duration": 53.708333333333336,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-23.33",
+        "input_tp": "-5.38",
+        "input_lra": "3.10",
+        "input_thresh": "-33.55",
+        "output_i": "-16.41",
+        "output_tp": "-1.80",
+        "output_lra": "3.10",
+        "output_thresh": "-26.62",
+        "normalization_type": "dynamic",
+        "target_offset": "0.41"
+      },
+      "normalization": {
+        "input_i": "-23.33",
+        "input_tp": "-5.38",
+        "input_lra": "3.10",
+        "input_thresh": "-33.55",
+        "output_i": "-16.02",
+        "output_tp": "-1.80",
+        "output_lra": "3.10",
+        "output_thresh": "-26.24",
+        "normalization_type": "dynamic",
+        "target_offset": "0.02"
+      },
+      "normalized_sha256": "8f3bbb0546ab66fc9705eb56fb11bb289148cc9cc83dd443eaf72e9c9a77d47f",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    },
+    {
+      "id": "05_compression",
+      "input": {
+        "source_sha256": "25a1a808eacdadd5c61a1a301ec6d7b107300db9e3a26cbbe63cea2f62d0d77a",
+        "duration": 41.125,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-22.87",
+        "input_tp": "-6.34",
+        "input_lra": "2.30",
+        "input_thresh": "-33.18",
+        "output_i": "-16.28",
+        "output_tp": "-1.80",
+        "output_lra": "1.90",
+        "output_thresh": "-26.59",
+        "normalization_type": "dynamic",
+        "target_offset": "0.28"
+      },
+      "normalization": {
+        "input_i": "-22.87",
+        "input_tp": "-6.34",
+        "input_lra": "2.30",
+        "input_thresh": "-33.18",
+        "output_i": "-16.01",
+        "output_tp": "-1.80",
+        "output_lra": "1.90",
+        "output_thresh": "-26.32",
+        "normalization_type": "dynamic",
+        "target_offset": "0.01"
+      },
+      "normalized_sha256": "094ddec80492f710c6025c442548be0252c9b521f741c2a5df901b11a89782e2",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    },
+    {
+      "id": "06_proof",
+      "input": {
+        "source_sha256": "9a220419eec700dd6f06420229988452f68c298aaec7e3364f1f7bb37a12385f",
+        "duration": 59.958333333333336,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-23.30",
+        "input_tp": "-7.14",
+        "input_lra": "3.20",
+        "input_thresh": "-33.51",
+        "output_i": "-16.49",
+        "output_tp": "-1.80",
+        "output_lra": "2.50",
+        "output_thresh": "-26.72",
+        "normalization_type": "dynamic",
+        "target_offset": "0.49"
+      },
+      "normalization": {
+        "input_i": "-23.30",
+        "input_tp": "-7.14",
+        "input_lra": "3.20",
+        "input_thresh": "-33.51",
+        "output_i": "-16.02",
+        "output_tp": "-1.80",
+        "output_lra": "2.50",
+        "output_thresh": "-26.25",
+        "normalization_type": "dynamic",
+        "target_offset": "0.02"
+      },
+      "normalized_sha256": "7bc81a971e664fd012b0c5d1fede4ce780b679069a6334f71116d1e6b5407440",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    },
+    {
+      "id": "07_primes",
+      "input": {
+        "source_sha256": "682a25a4a66ba603f4ab067f7b9904c3168758313bec4673bc1f467f963a04a2",
+        "duration": 57.875,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-23.50",
+        "input_tp": "-6.48",
+        "input_lra": "2.00",
+        "input_thresh": "-33.70",
+        "output_i": "-16.10",
+        "output_tp": "-1.80",
+        "output_lra": "1.70",
+        "output_thresh": "-26.29",
+        "normalization_type": "dynamic",
+        "target_offset": "0.10"
+      },
+      "normalization": {
+        "input_i": "-23.50",
+        "input_tp": "-6.48",
+        "input_lra": "2.00",
+        "input_thresh": "-33.70",
+        "output_i": "-16.01",
+        "output_tp": "-1.80",
+        "output_lra": "1.70",
+        "output_thresh": "-26.20",
+        "normalization_type": "dynamic",
+        "target_offset": "0.01"
+      },
+      "normalized_sha256": "69e3f89ca4f7dd63269fefd3901b8511ef8f3daa7b786f1744cd4b2be388dae1",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    },
+    {
+      "id": "08_scale",
+      "input": {
+        "source_sha256": "322cfbb694b26a4756adb66a13a803aff8e7279ebee3f37a1ab32ac01e3cdb3d",
+        "duration": 53.208333333333336,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-23.17",
+        "input_tp": "-5.93",
+        "input_lra": "3.10",
+        "input_thresh": "-33.41",
+        "output_i": "-16.51",
+        "output_tp": "-1.80",
+        "output_lra": "2.50",
+        "output_thresh": "-26.76",
+        "normalization_type": "dynamic",
+        "target_offset": "0.51"
+      },
+      "normalization": {
+        "input_i": "-23.17",
+        "input_tp": "-5.93",
+        "input_lra": "3.10",
+        "input_thresh": "-33.41",
+        "output_i": "-16.03",
+        "output_tp": "-1.80",
+        "output_lra": "2.40",
+        "output_thresh": "-26.29",
+        "normalization_type": "dynamic",
+        "target_offset": "0.03"
+      },
+      "normalized_sha256": "72f316b11c43d51907f38ee31a82f535faa606d18ad2fe570f00b9a12c7581d0",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    },
+    {
+      "id": "09_novelty",
+      "input": {
+        "source_sha256": "7153c9d8bf625d0a60e40086d1c1c5d50878ec526ca85a3fdf2a8c9ad91d9a2e",
+        "duration": 53.958333333333336,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-23.99",
+        "input_tp": "-5.67",
+        "input_lra": "3.50",
+        "input_thresh": "-34.19",
+        "output_i": "-16.56",
+        "output_tp": "-1.80",
+        "output_lra": "2.00",
+        "output_thresh": "-26.77",
+        "normalization_type": "dynamic",
+        "target_offset": "0.56"
+      },
+      "normalization": {
+        "input_i": "-23.99",
+        "input_tp": "-5.67",
+        "input_lra": "3.50",
+        "input_thresh": "-34.19",
+        "output_i": "-16.02",
+        "output_tp": "-1.80",
+        "output_lra": "2.00",
+        "output_thresh": "-26.24",
+        "normalization_type": "dynamic",
+        "target_offset": "0.02"
+      },
+      "normalized_sha256": "7caa769aa095ce98db5641fbde8d884cec68790926cc72e5b58faa49d9e8a661",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    },
+    {
+      "id": "10_outro",
+      "input": {
+        "source_sha256": "9b74459d4447c335deaf63877aa7b115d21331cc7d63bd190d956fe3aa6deb7f",
+        "duration": 46.958333333333336,
+        "target_lufs": -16,
+        "true_peak_ceiling": -1.5,
+        "delay": 0.5,
+        "sample_clock_version": 2
+      },
+      "measurement": {
+        "input_i": "-23.54",
+        "input_tp": "-5.57",
+        "input_lra": "3.30",
+        "input_thresh": "-33.73",
+        "output_i": "-16.34",
+        "output_tp": "-1.80",
+        "output_lra": "2.40",
+        "output_thresh": "-26.56",
+        "normalization_type": "dynamic",
+        "target_offset": "0.34"
+      },
+      "normalization": {
+        "input_i": "-23.54",
+        "input_tp": "-5.57",
+        "input_lra": "3.30",
+        "input_thresh": "-33.73",
+        "output_i": "-16.01",
+        "output_tp": "-1.80",
+        "output_lra": "2.40",
+        "output_thresh": "-26.23",
+        "normalization_type": "dynamic",
+        "target_offset": "0.01"
+      },
+      "normalized_sha256": "aad980426ed5c7f8b6c450c4032de533ee976c0170a94b106361f93a60dcc16b",
+      "codec": "PCM s16le 48000 Hz stereo",
+      "note": "-1.8 dBTP processing target reserves 0.3 dB for AAC; delivery ceiling -1.5 dBTP."
+    }
+  ],
+  "continuous_narration_sha256": "a6e63bccabcd60b6c66deefee995b09b49842f0c59dbb95d2b5e3813db5ce1b6"
+}

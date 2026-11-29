@@ -1,0 +1,15 @@
+{
+  "schema": "warp-slice-layer-v1",
+  "warp_id": "main.maths.riemann.video.math",
+  "slice_id": "slice-0",
+  "contract_hash": "contract:main.maths.riemann.video.math.slice-0:v1",
+  "attempt_id": "video-baseline-20261129",
+  "result_state": "accepted",
+  "result_hash": "27343077a0c42eb6053ecf17eeb6dfdbfe36f490230654bb4f441d966c3f3a74",
+  "evidence": {
+    "baseline": [
+      "research/zeta-video/coordination/baseline.json"
+    ]
+  },
+  "reason": null
+}
