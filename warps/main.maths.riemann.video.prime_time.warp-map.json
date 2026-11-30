@@ -1,0 +1,35 @@
+{
+  "bubble_uuid": "01a22de0-080b-71bb-a2f9-616dc1885c88",
+  "current_slice": "slice-0",
+  "goal": "Explore prime-based height coordinates and zero-to-prime alignment for t in 1..101; independently verify with Julia and render a clearly labeled portrait short",
+  "intelligence_baseline": "host-current",
+  "invariants": [],
+  "required_slices": [
+    {
+      "contract_hash": "contract:main.maths.riemann.video.prime_time.slice-0:v1",
+      "depends_on": [],
+      "evidence_gates": [
+        "baseline"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-0",
+      "slice_uuid": "01a22de0-080b-7fa4-a249-e5b7258d66b4"
+    },
+    {
+      "contract_hash": "contract:main.maths.riemann.video.prime_time.slice-final:v1",
+      "depends_on": [
+        "slice-0"
+      ],
+      "evidence_gates": [
+        "acceptance"
+      ],
+      "evidence_mode": "declared",
+      "intelligence_tick": 0,
+      "slice_id": "slice-final",
+      "slice_uuid": "01a22de0-080b-7147-a864-b55f67acf05d"
+    }
+  ],
+  "schema": "warp-bubble-map-v1",
+  "warp_id": "main.maths.riemann.video.prime_time"
+}

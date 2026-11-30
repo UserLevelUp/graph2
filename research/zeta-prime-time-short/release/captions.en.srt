@@ -1,0 +1,63 @@
+1
+00:00:00,700 --> 00:00:06,025
+What happens if we give the zeta ribbons a prime based height scale?
+
+2
+00:00:06,025 --> 00:00:10,530
+Here, gold marks prime heights, and pink marks numerical zeta zeros.
+
+3
+00:00:10,530 --> 00:00:12,988
+We keep the complex values unchanged.
+
+4
+00:00:14,408 --> 00:00:21,918
+First, map each prime height to its position in the prime list, with straight interpolation between primes.
+
+5
+00:00:21,918 --> 00:00:24,127
+Wide prime gaps compress more.
+
+6
+00:00:24,127 --> 00:00:28,544
+Watch the ribbons move vertically, while their colors stay attached.
+
+7
+00:00:29,950 --> 00:00:34,422
+There are twenty six primes, but twenty nine zeros in this window.
+
+8
+00:00:34,422 --> 00:00:37,404
+None of the prime height samples is zero.
+
+9
+00:00:37,404 --> 00:00:42,622
+The closest is fifty three, with magnitude about zero point zero seven two two.
+
+10
+00:00:44,033 --> 00:00:49,539
+We can also stretch the first twenty six zero heights onto the twenty six primes.
+
+11
+00:00:49,539 --> 00:00:53,577
+The dots line up because we defined the mapping that way.
+
+12
+00:00:53,577 --> 00:00:56,513
+Three zeros remain unpaired in the original window.
+
+13
+00:00:57,950 --> 00:01:01,411
+The result compares prime gaps with zero spacing.
+
+14
+00:01:01,411 --> 00:01:04,873
+The changed slopes come from the new ruler.
+
+15
+00:01:04,873 --> 00:01:09,200
+This is a reproducible visualization experiment, not a prime predictor.
+
+16
+00:01:09,200 --> 00:01:13,094
+The samples and maps were independently checked in Julia.

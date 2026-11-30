@@ -1,0 +1,153 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "start": 0,
+      "duration": 13.708333333333334,
+      "voiceStart": 0.7,
+      "voiceDuration": 12.288,
+      "title": "Zeta on prime time?",
+      "sub": "A coordinate experiment \u2022 heights 1\u2013101",
+      "voice": "What happens if we give the zeta ribbons a prime based height scale? Here, gold marks prime heights, and pink marks numerical zeta zeros. We keep the complex values unchanged."
+    },
+    {
+      "index": 1,
+      "start": 13.708333333333334,
+      "duration": 15.541666666666666,
+      "voiceStart": 14.408333333333333,
+      "voiceDuration": 14.136,
+      "title": "Change the ruler",
+      "sub": "Same values. Same colors. Different heights.",
+      "voice": "First, map each prime height to its position in the prime list, with straight interpolation between primes. Wide prime gaps compress more. Watch the ribbons move vertically, while their colors stay attached."
+    },
+    {
+      "index": 2,
+      "start": 29.25,
+      "duration": 14.083333333333334,
+      "voiceStart": 29.95,
+      "voiceDuration": 12.672,
+      "title": "Do prime heights hit zero?",
+      "sub": "Test the original function before aligning it",
+      "voice": "There are twenty six primes, but twenty nine zeros in this window. None of the prime height samples is zero. The closest is fifty three, with magnitude about zero point zero seven two two."
+    },
+    {
+      "index": 3,
+      "start": 43.333333333333336,
+      "duration": 13.916666666666666,
+      "voiceStart": 44.03333333333334,
+      "voiceDuration": 12.48,
+      "title": "We can force a match",
+      "sub": "A constructed alignment \u2014 not a discovery",
+      "voice": "We can also stretch the first twenty six zero heights onto the twenty six primes. The dots line up because we defined the mapping that way. Three zeros remain unpaired in the original window."
+    },
+    {
+      "index": 4,
+      "start": 57.25,
+      "duration": 16.583333333333332,
+      "voiceStart": 57.95,
+      "voiceDuration": 15.144,
+      "title": "A useful visual comparison",
+      "sub": "Spacing changes; the zeta values do not",
+      "voice": "The result compares prime gaps with zero spacing. The changed slopes come from the new ruler. This is a reproducible visualization experiment, not a prime predictor. The samples and maps were independently checked in Julia."
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.7,
+      "end": 6.0248,
+      "text": "What happens if we give the zeta ribbons a prime based height scale?",
+      "scene": 0
+    },
+    {
+      "start": 6.0248,
+      "end": 10.5304,
+      "text": "Here, gold marks prime heights, and pink marks numerical zeta zeros.",
+      "scene": 0
+    },
+    {
+      "start": 10.5304,
+      "end": 12.988,
+      "text": "We keep the complex values unchanged.",
+      "scene": 0
+    },
+    {
+      "start": 14.408333333333333,
+      "end": 21.918083333333332,
+      "text": "First, map each prime height to its position in the prime list, with straight interpolation between primes.",
+      "scene": 1
+    },
+    {
+      "start": 21.918083333333332,
+      "end": 24.12683333333333,
+      "text": "Wide prime gaps compress more.",
+      "scene": 1
+    },
+    {
+      "start": 24.12683333333333,
+      "end": 28.54433333333333,
+      "text": "Watch the ribbons move vertically, while their colors stay attached.",
+      "scene": 1
+    },
+    {
+      "start": 29.95,
+      "end": 34.42247058823529,
+      "text": "There are twenty six primes, but twenty nine zeros in this window.",
+      "scene": 2
+    },
+    {
+      "start": 34.42247058823529,
+      "end": 37.404117647058825,
+      "text": "None of the prime height samples is zero.",
+      "scene": 2
+    },
+    {
+      "start": 37.404117647058825,
+      "end": 42.622,
+      "text": "The closest is fifty three, with magnitude about zero point zero seven two two.",
+      "scene": 2
+    },
+    {
+      "start": 44.03333333333334,
+      "end": 49.53921568627452,
+      "text": "We can also stretch the first twenty six zero heights onto the twenty six primes.",
+      "scene": 3
+    },
+    {
+      "start": 49.53921568627452,
+      "end": 53.57686274509805,
+      "text": "The dots line up because we defined the mapping that way.",
+      "scene": 3
+    },
+    {
+      "start": 53.57686274509805,
+      "end": 56.51333333333334,
+      "text": "Three zeros remain unpaired in the original window.",
+      "scene": 3
+    },
+    {
+      "start": 57.95,
+      "end": 61.41148571428572,
+      "text": "The result compares prime gaps with zero spacing.",
+      "scene": 4
+    },
+    {
+      "start": 61.41148571428572,
+      "end": 64.87297142857143,
+      "text": "The changed slopes come from the new ruler.",
+      "scene": 4
+    },
+    {
+      "start": 64.87297142857143,
+      "end": 69.19982857142857,
+      "text": "This is a reproducible visualization experiment, not a prime predictor.",
+      "scene": 4
+    },
+    {
+      "start": 69.19982857142857,
+      "end": 73.094,
+      "text": "The samples and maps were independently checked in Julia.",
+      "scene": 4
+    }
+  ],
+  "captionMethod": "Approximate sentence timing weighted by word count"
+}

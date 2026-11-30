@@ -1,0 +1,50 @@
+{
+  "traceId": "graph.riemann.video.prime_time.acceptance",
+  "status": "passed",
+  "video": "graph2-zeta-prime-time-short.mp4",
+  "videoSha256": "61a7b9bbb4f0c63952453c4b817e167de5b49864da0a5c3b72bdc0c07dbc0c8a",
+  "durationSeconds": 73.83333333333333,
+  "frames": 1772,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "fullDecode": "passed",
+  "loudnessLUFS": -16.23,
+  "truePeakDbTP": -1.43,
+  "encodedFrameChecks": [
+    {
+      "scene": 1,
+      "frame": 247,
+      "pixelMeanAbsoluteError": 1.7284220679012345
+    },
+    {
+      "scene": 2,
+      "frame": 609,
+      "pixelMeanAbsoluteError": 1.6769192065329217
+    },
+    {
+      "scene": 3,
+      "frame": 956,
+      "pixelMeanAbsoluteError": 0.528809799382716
+    },
+    {
+      "scene": 4,
+      "frame": 1290,
+      "pixelMeanAbsoluteError": 1.5714732831790124
+    },
+    {
+      "scene": 5,
+      "frame": 1672,
+      "pixelMeanAbsoluteError": 1.6698643261316872
+    }
+  ],
+  "captionBottom": 1744,
+  "sourceDataAndEdition2MasterUnchanged": true,
+  "mathEvidence": "../julia-validation.json",
+  "productionScriptSha256": "c526cb00620c76b5254c4c8f86a6fb70989b78e6fab93cecf3791af7ae07cc20",
+  "reviewScope": "Five actual encoded frames compared to deterministic references; all five scene stills visually reviewed; full technical decode. Not a full-duration audiovisual audition.",
+  "captionMethod": "Approximate sentence timing weighted by word count",
+  "publication": "not uploaded; new short created locally"
+}

@@ -1,0 +1,9 @@
+{
+  "traceId": "graph.riemann.video.prime_time",
+  "sourceSha256": {
+    "surface-data.json": "562c57563c3262cf3beffd54f7c92b7f2901f2a3c0ccdf3a601aeb922a55d811",
+    "output-data.json": "a5881db0c5764754bc449e671bc7a62ff4b1c8315301b86d37735e19f6bd6be0"
+  },
+  "edition2MasterSha256": "0ac1b224df30c1c984bcafc79882f4a909ead2b336641e4bc9a3ef78b1271838",
+  "scope": "New standalone experiment; accepted Edition 1 and Edition 2 outputs are not edited"
+}

@@ -1,0 +1,6 @@
+__pycache__/
+release/*.mp4
+release/*.wav
+release/*.mp3
+release/*.log
+release/audio/

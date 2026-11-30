@@ -2,3 +2,4 @@
 julia-tests/*.jl -text
 warps/julia-verification/result.json -text
 warps/main.maths.riemann.video.rotation.* -text
+warps/main.maths.riemann.video.prime_time.* -text

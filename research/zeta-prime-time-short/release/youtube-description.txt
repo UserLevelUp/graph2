@@ -1,0 +1,21 @@
+Zeta on Prime Time: What Changes When We Use a Prime-Based Height Scale?
+
+What happens if the Riemann zeta ribbons use a height scale based on primes from 1 to 101?
+
+This Graph2 short compares the original height t with a continuous prime-rank coordinate: q(1)=0 and q(p_k)=k, with straight interpolation between anchors. Equivalently, evaluate F(sigma,u)=zeta(sigma+iP(u)), where P(k)=p_k. It also shows actual prime-height samples and a deliberately constructed zero-to-prime alignment. The input values and original derivative colors are preserved; the spacing and apparent slopes change.
+
+There are 26 primes and 29 numerically located zeta zeros in this height window. The closest prime sample is t=53, with |zeta(1/2+53i)| approximately 0.0722; it is not a zero. Julia independently checked the finite evaluations and mappings. This is a visualization experiment, not a prime predictor or an RH proof. The forced alignment is built from known primes and zeros.
+
+Color: original |zeta'(s)| with a fixed cool-to-warm palette.
+White: critical-line trajectory. Pink: numerical zeros. Gold: prime heights or explicitly labeled target primes.
+Radial display: asinh compression, preserving phase. 0 <= sigma <= 1.
+
+Directed by Mark Noon. AI assisted the code, explanation, narration and video production. Original computed graphics and synthesized transition cues; no stock music.
+
+Source and reproducibility notes:
+https://github.com/UserLevelUp/graph2/tree/main/research/zeta-prime-time-short
+
+Full rotation movie:
+https://youtu.be/YTLX0il9wKI
+
+#RiemannZeta #PrimeNumbers #MathVisualization #Shorts

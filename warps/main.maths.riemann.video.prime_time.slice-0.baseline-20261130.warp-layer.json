@@ -1,0 +1,15 @@
+{
+  "schema": "warp-slice-layer-v1",
+  "warp_id": "main.maths.riemann.video.prime_time",
+  "slice_id": "slice-0",
+  "contract_hash": "contract:main.maths.riemann.video.prime_time.slice-0:v1",
+  "attempt_id": "baseline-20261130",
+  "result_state": "accepted",
+  "result_hash": "sha256:d4caa2d52dbb32d151069b87485933de9c0eb101569a786ccf9b470a8a6434b4",
+  "evidence": {
+    "baseline": [
+      "../research/zeta-prime-time-short/baseline.json"
+    ]
+  },
+  "reason": null
+}
